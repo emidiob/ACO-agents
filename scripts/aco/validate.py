@@ -27,7 +27,8 @@ def _routing_catalog_sha(path: Path) -> str:
     data = read_json(path)
     data.pop('aco_version', None)
     shortcuts = {'aco', 'aco-genjutsu', 'aco-video', 'aco-image',
-                 'aco-capture', 'aco-skills', 'aco-help', 'aco-motion', 'aco-webdesign', 'aco-taste'}
+                 'aco-capture', 'aco-skills', 'aco-help', 'aco-motion', 'aco-webdesign', 'aco-taste',
+                 'aco-code-foundations', 'aco-interface-skills'}
     present = shortcuts.intersection(data['skills'])
     data['skills'] = [name for name in data['skills'] if name not in shortcuts]
     data['skill_count'] -= len(present)
@@ -212,7 +213,12 @@ def validate() -> dict:
     bootstrap_gate=bootstrap_check(ROOT)
     if bootstrap_gate.get('status')!='valid': errors.append('ACO 1.0 bootstrap gate failed')
     skill_registry_gate=skill_registry_check(ROOT)
-    if skill_registry_gate.get('status')!='valid' or skill_registry_gate.get('active_skills')!=34 or skill_registry_gate.get('candidate_skills')!=30: errors.append('ACO 1.0 skill registry gate failed')
+    from .skills import load_skill_registry
+    native_cards=[row for row in load_skill_registry().get('skills',[]) if row.get('pack')=='aco-111']
+    if (skill_registry_gate.get('status')!='valid' or skill_registry_gate.get('active_skills')!=68
+            or skill_registry_gate.get('candidate_skills')!=30 or len(native_cards)!=34
+            or any(row.get('status')!='active' for row in native_cards)):
+        errors.append('ACO 1.1.1 expanded skill registry gate failed')
     skill_gate=skill_benchmark(ROOT/'config/skill-benchmark.json',ROOT)
     if skill_gate.get('status')!='passed' or skill_gate.get('critical_failures')!=0 or skill_gate.get('score')!=100.0: errors.append('ACO 1.0 skill benchmark failed')
     from professional_skill_validation import run as validate_professional_skills
@@ -241,7 +247,7 @@ def validate() -> dict:
     for rel,expected in final_sem.get('files',{}).items():
         if rel=='registry/skills.json':
             current=read_json(ROOT/rel).get('skills',[])
-            legacy=[x for x in current if not str(x.get('skill_id','')).startswith(('video.seedance.','image.','professional.'))]
+            legacy=[x for x in current if not str(x.get('skill_id','')).startswith(('video.seedance.','image.','professional.','engineering.','interface.'))]
             canonical=hashlib.sha256(json.dumps(legacy,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
             if canonical!='9e33b4eabd566db04659e56909ea82003c23bd769cf07e3bac72d776680ebe6d':errors.append('ACO 1.0 original skills changed in 1.0.1')
         elif rel in {'config/skill-policy.json', 'registry/bootstrap.json', 'config/token-policy.json'}:
@@ -298,6 +304,12 @@ def validate() -> dict:
             target=target.split('#')[0]
             if not target:continue
             links_checked+=1
+            if target.startswith('${CLAUDE_PLUGIN_ROOT}/'):
+                upstream_root=next((parent for parent in doc.parents if (parent/'.claude-plugin').is_dir()),None)
+                external_rel=target.removeprefix('${CLAUDE_PLUGIN_ROOT}/')
+                if upstream_root is None or not (upstream_root/external_rel).is_file():
+                    errors.append('Unresolved upstream plugin link in '+str(doc.relative_to(ROOT))+': '+target)
+                continue
             if not (doc.parent/unquote(target)).exists():errors.append('Broken relative link in '+str(doc.relative_to(ROOT))+': '+target)
     process=subprocess.run([sys.executable,str(ROOT/'scripts/generate.py'),'--check'],text=True,capture_output=True)
     if process.returncode:errors.append(process.stdout+process.stderr)

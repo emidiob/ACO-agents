@@ -1,0 +1,41 @@
+{
+  "skill_id": "engineering.performance_optimization",
+  "title": "Performance",
+  "version": "1.1.1",
+  "status": "active",
+  "source_status": "verified_primary",
+  "inputs": [
+    "authorized task brief and existing project evidence",
+    "applicable constraints and real host capabilities"
+  ],
+  "method": [
+    "Measure a representative baseline, determine the actual bottleneck and constraints, compare algorithm/data/architecture choices before tuning, re-measure correctness and performance under equivalent conditions.",
+    "Output: measured delta, cost and rollback criterion."
+  ],
+  "when_to_use": [
+    "Applies measure-first performance optimization: profiles to find hot spots, applies algorithm and data-structure improvements before micro-optimizations, and validates each change prevents regression. For single-process code tuning; not for correctness bugs (use cc-debugging) or concurrency, distributed, and real-time tuning (explicitly out of scope).",
+    "Use the engineering procedure for matching task symptoms."
+  ],
+  "output_contract": {
+    "must_include": [
+      "result",
+      "evidence",
+      "verification",
+      "limitations"
+    ],
+    "type": "aco_task_method"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/ryanthedev/code-foundations/blob/ca30ba90ebd3b44017365ad4d91938dd675808f9/skills/performance-optimization/SKILL.md",
+      "reuse": "MIT_attributed_reference"
+    }
+  ],
+  "method_ref": "skills/aco-code-foundations/references/ACO-ENGINEERING-METHODS.md",
+  "source_ref": "skills/aco-code-foundations/upstream/skills/performance-optimization/SKILL.md",
+  "verification": {
+    "level": "structural_and_source_review",
+    "behavioral_benchmark": "not_yet_validated",
+    "production_certified": false
+  }
+}

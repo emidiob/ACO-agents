@@ -1,5 +1,13 @@
 # ACO — Codex instructions
 
+## Interfaces design-engineering methods (1.1.1)
+
+For UI design/build/review, responsive layouts, typography, colors, accessibility, microinteractions, product copy and component state testing, also read `skills/aco-interface-skills/SKILL.md` and only the relevant original upstream files. All 15 original skill definitions and their supporting source are bundled. Apply ACO Taste routing and actual-artifact verification; upstream host-specific commands are not native ACO commands.
+
+## Code Foundations — optional engineering competence (1.1.1)
+
+For Product & Engineering tasks involving coding, debugging, architecture, refactoring or reviews, load `skills/aco-code-foundations/SKILL.md` and only the relevant original upstream files it identifies. The full source snapshot is bundled in its `upstream/` directory. Claude-specific agents and commands are reference-only, not native ACO capabilities; ACO authorization, verification and scope protocols take precedence.
+
 ## ACO Quick Commands — optional host skills
 
 This distribution includes nine native skill entrypoints documented in [ACO-COMMANDS](docs/ACO-COMMANDS.md): `aco`, `aco-genjutsu`, `aco-video`, `aco-image`, `aco-capture`, `aco-skills`, `aco-motion`, `aco-webdesign`, and `aco-help`. In Claude Code invoke `/aco` or `/aco-genjutsu` after the local host discovers the skills; in Codex use `$aco` / `$aco-genjutsu` where supported. In ChatGPT these strings are plain text requests, not installed native slash commands. Follow the central Concierge and existing scope/permission/verification protocols. `aco-genjutsu` is **prompt-only**: do not render or send video without separate action authorization. Candidate technical methods can be explicitly inspected for experimental use but must not be called validated or silently promoted.

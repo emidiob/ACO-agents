@@ -1,0 +1,41 @@
+{
+  "skill_id": "engineering.cc_routine_and_class_design",
+  "title": "Class and routine design",
+  "version": "1.1.1",
+  "status": "active",
+  "source_status": "verified_primary",
+  "inputs": [
+    "authorized task brief and existing project evidence",
+    "applicable constraints and real host capabilities"
+  ],
+  "method": [
+    "Define one coherent responsibility, inspect cohesion/coupling, function signature, ownership, class invariants and substitutability; prefer composition when inheritance makes behavior surprising.",
+    "Output: precise refactoring or verified design."
+  ],
+  "when_to_use": [
+    "Applies Code Complete's routine and class design rules at the routine level: cohesion classification, parameter-count thresholds, LSP inheritance verification, and containment-vs-inheritance decision. For routine and class scope, not system architecture (use ca-architecture-boundaries).",
+    "Use the engineering procedure for matching task symptoms."
+  ],
+  "output_contract": {
+    "must_include": [
+      "result",
+      "evidence",
+      "verification",
+      "limitations"
+    ],
+    "type": "aco_task_method"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/ryanthedev/code-foundations/blob/ca30ba90ebd3b44017365ad4d91938dd675808f9/skills/cc-routine-and-class-design/SKILL.md",
+      "reuse": "MIT_attributed_reference"
+    }
+  ],
+  "method_ref": "skills/aco-code-foundations/references/ACO-ENGINEERING-METHODS.md",
+  "source_ref": "skills/aco-code-foundations/upstream/skills/cc-routine-and-class-design/SKILL.md",
+  "verification": {
+    "level": "structural_and_source_review",
+    "behavioral_benchmark": "not_yet_validated",
+    "production_certified": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "skill_id": "interface.better_writing",
+  "title": "UX copy",
+  "version": "1.1.1",
+  "status": "active",
+  "source_status": "verified_primary",
+  "inputs": [
+    "authorized task brief and existing project evidence",
+    "applicable constraints and real host capabilities"
+  ],
+  "method": [
+    "Identify user intent, available action, product voice and state; make labels explicit, errors recoverable, confirmations informative and empty states actionable.",
+    "Deliver complete strings in context, not standalone slogans."
+  ],
+  "when_to_use": [
+    "Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next.",
+    "Use the interface procedure for matching task symptoms."
+  ],
+  "output_contract": {
+    "must_include": [
+      "result",
+      "evidence",
+      "verification",
+      "limitations"
+    ],
+    "type": "aco_task_method"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/jakubkrehel/skills/blob/8b254eb75dadf3615a6abce87aed28e1b6e4d77c/skills/better-writing/SKILL.md",
+      "reuse": "MIT_attributed_reference"
+    }
+  ],
+  "method_ref": "skills/aco-interface-skills/references/ACO-INTERFACE-METHODS.md",
+  "source_ref": "skills/aco-interface-skills/upstream/skills/better-writing/SKILL.md",
+  "verification": {
+    "level": "structural_and_source_review",
+    "behavioral_benchmark": "not_yet_validated",
+    "production_certified": false
+  }
+}

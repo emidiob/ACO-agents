@@ -1,0 +1,41 @@
+{
+  "skill_id": "engineering.code_standards",
+  "title": "Code standards",
+  "version": "1.1.1",
+  "status": "active",
+  "source_status": "verified_primary",
+  "inputs": [
+    "authorized task brief and existing project evidence",
+    "applicable constraints and real host capabilities"
+  ],
+  "method": [
+    "Read existing project conventions, identify unavoidable gaps, define short rules with examples and automate enforceable ones; never impose incompatible formatting without project authorization.",
+    "Output: consistent rules, formatter/lint scope and exceptions."
+  ],
+  "when_to_use": [
+    "Generates or updates docs/code-standards.md by scanning the codebase for actual conventions. Produces an example-rich standards file optimized for LLM consumers, grounded in the project's real patterns. Not for auditing one file's naming, comments, or clarity (use code-clarity-and-docs).",
+    "Use the engineering procedure for matching task symptoms."
+  ],
+  "output_contract": {
+    "must_include": [
+      "result",
+      "evidence",
+      "verification",
+      "limitations"
+    ],
+    "type": "aco_task_method"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/ryanthedev/code-foundations/blob/ca30ba90ebd3b44017365ad4d91938dd675808f9/skills/code-standards/SKILL.md",
+      "reuse": "MIT_attributed_reference"
+    }
+  ],
+  "method_ref": "skills/aco-code-foundations/references/ACO-ENGINEERING-METHODS.md",
+  "source_ref": "skills/aco-code-foundations/upstream/skills/code-standards/SKILL.md",
+  "verification": {
+    "level": "structural_and_source_review",
+    "behavioral_benchmark": "not_yet_validated",
+    "production_certified": false
+  }
+}

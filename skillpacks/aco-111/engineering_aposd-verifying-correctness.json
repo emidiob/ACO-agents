@@ -1,0 +1,41 @@
+{
+  "skill_id": "engineering.aposd_verifying_correctness",
+  "title": "Correctness",
+  "version": "1.1.1",
+  "status": "active",
+  "source_status": "verified_primary",
+  "inputs": [
+    "authorized task brief and existing project evidence",
+    "applicable constraints and real host capabilities"
+  ],
+  "method": [
+    "Identify relevant dimensions (contracts, edge cases, data integrity, side effects, concurrency, security and observability); run direct checks for each and disclose uncovered dimensions.",
+    "Output: evidence table and confidence limits."
+  ],
+  "when_to_use": [
+    "Verifies implementation completeness across functional correctness, error handling, concurrency, and security dimensions using APOSD's post-implementation checklist. Run after a coding task is nominally complete, not during active bug investigation (use cc-debugging).",
+    "Use the engineering procedure for matching task symptoms."
+  ],
+  "output_contract": {
+    "must_include": [
+      "result",
+      "evidence",
+      "verification",
+      "limitations"
+    ],
+    "type": "aco_task_method"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/ryanthedev/code-foundations/blob/ca30ba90ebd3b44017365ad4d91938dd675808f9/skills/aposd-verifying-correctness/SKILL.md",
+      "reuse": "MIT_attributed_reference"
+    }
+  ],
+  "method_ref": "skills/aco-code-foundations/references/ACO-ENGINEERING-METHODS.md",
+  "source_ref": "skills/aco-code-foundations/upstream/skills/aposd-verifying-correctness/SKILL.md",
+  "verification": {
+    "level": "structural_and_source_review",
+    "behavioral_benchmark": "not_yet_validated",
+    "production_certified": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "skill_id": "interface.interface_review",
+  "title": "Interface regression review",
+  "version": "1.1.1",
+  "status": "active",
+  "source_status": "verified_primary",
+  "inputs": [
+    "authorized task brief and existing project evidence",
+    "applicable constraints and real host capabilities"
+  ],
+  "method": [
+    "Compare changed files with baseline behavior; map changes to actual rendered screens/states and prioritize introduced regressions across visual and accessibility dimensions.",
+    "Deliver evidence-linked review findings."
+  ],
+  "when_to_use": [
+    "Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color and UI.",
+    "Use the interface procedure for matching task symptoms."
+  ],
+  "output_contract": {
+    "must_include": [
+      "result",
+      "evidence",
+      "verification",
+      "limitations"
+    ],
+    "type": "aco_task_method"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/jakubkrehel/skills/blob/8b254eb75dadf3615a6abce87aed28e1b6e4d77c/skills/interface-review/SKILL.md",
+      "reuse": "MIT_attributed_reference"
+    }
+  ],
+  "method_ref": "skills/aco-interface-skills/references/ACO-INTERFACE-METHODS.md",
+  "source_ref": "skills/aco-interface-skills/upstream/skills/interface-review/SKILL.md",
+  "verification": {
+    "level": "structural_and_source_review",
+    "behavioral_benchmark": "not_yet_validated",
+    "production_certified": false
+  }
+}

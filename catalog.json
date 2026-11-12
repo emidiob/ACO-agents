@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "aco_version": "1.1.0",
-  "skill_count": 26,
+  "aco_version": "1.1.1",
+  "skill_count": 28,
   "role_count": 363,
   "skills": [
     "aco",
@@ -9,6 +9,7 @@
     "aco-agency-office",
     "aco-artist-office",
     "aco-capture",
+    "aco-code-foundations",
     "aco-commercial-office",
     "aco-context-setup",
     "aco-context-steward",
@@ -17,6 +18,7 @@
     "aco-genjutsu",
     "aco-help",
     "aco-image",
+    "aco-interface-skills",
     "aco-legal-office",
     "aco-motion",
     "aco-office-concierge",

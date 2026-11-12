@@ -18,14 +18,14 @@ class ProfessionalSkillTests(unittest.TestCase):
  def test_twenty_entries_are_registered_as_validated(self):
   reg=json.loads((ROOT/'registry/skills.json').read_text())['skills']
   lookup={x['skill_id']:x for x in reg}
-  self.assertEqual(len(reg),64)
+  self.assertEqual(len(reg),98)
   for r in self.rows:
    self.assertEqual(lookup[r['skill_id']],r)
    self.assertEqual(r['status'],'validated')
  @unittest.skipUnless(FULL,"requires full integrated ACO checkout")
  def test_preserve_14_active_and_30_candidates(self):
   reg=json.loads((ROOT/'registry/skills.json').read_text())['skills']
-  self.assertEqual(len([x for x in reg if x['status']=='active']),14)
+  self.assertEqual(len([x for x in reg if x['status']=='active' and x.get('pack')!='aco-111']),14)
   self.assertEqual(len([x for x in reg if x['status'] in {'candidate','candidate_unverified','testing'}]),30)
   self.assertEqual(len([x for x in reg if x['status']=='validated']),20)
   self.assertEqual(skill_registry_check(ROOT)['status'],'valid')

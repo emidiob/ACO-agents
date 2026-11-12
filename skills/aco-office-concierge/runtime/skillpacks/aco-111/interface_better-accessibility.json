@@ -1,0 +1,41 @@
+{
+  "skill_id": "interface.better_accessibility",
+  "title": "Accessibility",
+  "version": "1.1.1",
+  "status": "active",
+  "source_status": "verified_primary",
+  "inputs": [
+    "authorized task brief and existing project evidence",
+    "applicable constraints and real host capabilities"
+  ],
+  "method": [
+    "Test keyboard order, visible focus, names/roles/states, form errors, announcements, reduced motion, zoom and relevant WCAG 2.2 requirements.",
+    "Deliver reproducible failures and retest evidence; never claim certification from static inspection alone."
+  ],
+  "when_to_use": [
+    "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2.",
+    "Use the interface procedure for matching task symptoms."
+  ],
+  "output_contract": {
+    "must_include": [
+      "result",
+      "evidence",
+      "verification",
+      "limitations"
+    ],
+    "type": "aco_task_method"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/jakubkrehel/skills/blob/8b254eb75dadf3615a6abce87aed28e1b6e4d77c/skills/better-accessibility/SKILL.md",
+      "reuse": "MIT_attributed_reference"
+    }
+  ],
+  "method_ref": "skills/aco-interface-skills/references/ACO-INTERFACE-METHODS.md",
+  "source_ref": "skills/aco-interface-skills/upstream/skills/better-accessibility/SKILL.md",
+  "verification": {
+    "level": "structural_and_source_review",
+    "behavioral_benchmark": "not_yet_validated",
+    "production_certified": false
+  }
+}

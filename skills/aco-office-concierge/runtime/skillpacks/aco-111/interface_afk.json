@@ -1,0 +1,41 @@
+{
+  "skill_id": "interface.afk",
+  "title": "Asynchronous improvement",
+  "version": "1.1.1",
+  "status": "active",
+  "source_status": "verified_primary",
+  "inputs": [
+    "authorized task brief and existing project evidence",
+    "applicable constraints and real host capabilities"
+  ],
+  "method": [
+    "Given explicit authorization and available background execution, audit a bounded repository scope, prioritize reversible improvements, test each and return a reviewable change report.",
+    "Without background capability or write permission, generate a review plan only; never start independent commits, agents or deployments by implication."
+  ],
+  "when_to_use": [
+    "Works through a project while you're away, finding improvements and new ideas, building the best of them on a local branch and leaving a report for when you're back.",
+    "Use the interface procedure for matching task symptoms."
+  ],
+  "output_contract": {
+    "must_include": [
+      "result",
+      "evidence",
+      "verification",
+      "limitations"
+    ],
+    "type": "aco_task_method"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/jakubkrehel/skills/blob/8b254eb75dadf3615a6abce87aed28e1b6e4d77c/skills/afk/SKILL.md",
+      "reuse": "MIT_attributed_reference"
+    }
+  ],
+  "method_ref": "skills/aco-interface-skills/references/ACO-INTERFACE-METHODS.md",
+  "source_ref": "skills/aco-interface-skills/upstream/skills/afk/SKILL.md",
+  "verification": {
+    "level": "structural_and_source_review",
+    "behavioral_benchmark": "not_yet_validated",
+    "production_certified": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "policy": "Only the exact public third-party source files and exact SHA-256 bytes reviewed for ACO 1.1.1 may suppress the listed non-credential findings. Every new or changed finding fails the privacy gate.",
+  "findings": [
+    {"path":"skills/aco-code-foundations/upstream/benchmarks/concise-doctrine/tasks/13-sqli/hidden/test_hidden.py","type":"email","sha256":"532d28dc90ba524912589f4bdc61f525b33662dc6be865305063a0b6b40abd09"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/scratch-p6.sh","type":"local_user_path","sha256":"94c92fba35a651e9bd659addfeb18196175171c0dd07f1f0273ae7d13d765f1c"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/scratch-p4.sh","type":"local_user_path","sha256":"2e816b01e7dda8a13c46e68c6dcc935db22e32a0975c22bed8183f55e02cd556"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/scratch-p3.sh","type":"local_user_path","sha256":"e4bdeab65b2512ba4d41efdc3b8dbbea37a7e3610798997027dfed9a8beb47e5"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/2026-06-16-concise-code-doctrine-and-quality-benchmark-phase-4-review.md","type":"local_user_path","sha256":"734c7648366435d90d41c5bcb696cf0995b14d549abbb9cf405946834a960886"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/comprehensive-verify.sh","type":"local_user_path","sha256":"37f07f05122d1dfd1123352a46a1e881ebe7aae75182dd37c36dfe9a40d5a898"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/2026-06-11-audit-fix-campaign-phase-7-review.md","type":"local_user_path","sha256":"28f33164c16ffc4b89ee9f571cc53998f3f4c4e69937788d3245933a58e8a252"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/2026-07-03-model-tier-benchmark-phase-1-review.md","type":"local_user_path","sha256":"df1bff85cb7eb06493679b63a4f3d3732727997ec5a3f69954019ef733765f9a"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/scratch-phase6.sh","type":"local_user_path","sha256":"6b7475d822bbd140a4e1622efd66310d9076beac07cb39adb808ab4066970e83"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/scratch-phase5.sh","type":"local_user_path","sha256":"2bee66b5bc65958e4fb71540daa21f41776aa68c2c7aa05cd4ad8103d057b04c"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/scratch-phase7.sh","type":"local_user_path","sha256":"1ee4a426c6a8c8b9ea869b673516368b153f08ae9a087b7745cd507d8df1474a"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/scratch.sh","type":"local_user_path","sha256":"b22d9c285af973930786531b9c97fd07a36ca5bcd3bb421b00291f610efff922"},
+    {"path":"skills/aco-code-foundations/upstream/.code-foundations/build/scratch-phase4.sh","type":"local_user_path","sha256":"25c39654acf4c4fadf5c516a46047ccafea634aee6417128e5a01ad6b00af6b5"},
+    {"path":"skills/aco-interface-skills/upstream/.claude-plugin/plugin.json","type":"email","sha256":"5a841d22e3903f1887c04537cbb883929310bff8639215ecb87a980828953887"},
+    {"path":"skills/aco-interface-skills/upstream/.claude-plugin/marketplace.json","type":"email","sha256":"44501d59af0727d31ffac855cee0763e1ff2efa2d18b97dc054184b5bb818799"}
+  ]
+}

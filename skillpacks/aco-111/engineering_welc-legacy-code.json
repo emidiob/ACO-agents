@@ -1,0 +1,41 @@
+{
+  "skill_id": "engineering.welc_legacy_code",
+  "title": "Legacy code",
+  "version": "1.1.1",
+  "status": "active",
+  "source_status": "verified_primary",
+  "inputs": [
+    "authorized task brief and existing project evidence",
+    "applicable constraints and real host capabilities"
+  ],
+  "method": [
+    "Identify a seam, characterize current behavior before changing it, break dependencies only where needed; use sprout or wrap methods when safe refactoring is too costly.",
+    "Output: protected change and characterization tests."
+  ],
+  "when_to_use": [
+    "Safely modifies untested legacy code by getting it under test first: characterization tests, seam identification, sprout/wrap techniques, and pinch-point testing before any production changes. Not for refactoring code that already has test coverage (use cc-refactoring-guidance).",
+    "Use the engineering procedure for matching task symptoms."
+  ],
+  "output_contract": {
+    "must_include": [
+      "result",
+      "evidence",
+      "verification",
+      "limitations"
+    ],
+    "type": "aco_task_method"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/ryanthedev/code-foundations/blob/ca30ba90ebd3b44017365ad4d91938dd675808f9/skills/welc-legacy-code/SKILL.md",
+      "reuse": "MIT_attributed_reference"
+    }
+  ],
+  "method_ref": "skills/aco-code-foundations/references/ACO-ENGINEERING-METHODS.md",
+  "source_ref": "skills/aco-code-foundations/upstream/skills/welc-legacy-code/SKILL.md",
+  "verification": {
+    "level": "structural_and_source_review",
+    "behavioral_benchmark": "not_yet_validated",
+    "production_certified": false
+  }
+}

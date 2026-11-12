@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "aco_version": "1.1.0",
+  "aco_version": "1.1.1",
   "gate": {
     "minimum_score": 100,
     "maximum_critical_failures": 0
@@ -12,8 +12,8 @@
       "critical": true,
       "expected": {
         "status": "valid",
-        "skills": 64,
-        "active_skills": 34,
+        "skills": 98,
+        "active_skills": 68,
         "candidate_skills": 30
       }
     },

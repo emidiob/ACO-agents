@@ -1,5 +1,5 @@
 {
-  "aco_version": "1.1.0",
+  "aco_version": "1.1.1",
   "candidates": [
     {
       "benchmark_kind": "deterministic_structured_contract",

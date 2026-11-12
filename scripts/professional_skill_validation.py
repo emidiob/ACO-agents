@@ -63,7 +63,7 @@ def run(root:Path,approval_ref:str|None=None)->dict:
   sys.path.insert(0,str(root/'scripts'))
   from aco.skills import skill_resolve,skill_registry_check,skill_promotion_check
   x=skill_registry_check(root)
-  if (x['status'],x['skills'],x['active_skills'],x['candidate_skills'])!=('valid',64,34,30):raise ValidationError('Real ACO registry gate failed: '+str(x))
+  if (x['status'],x['skills'],x['active_skills'],x['candidate_skills'])!=('valid',98,68,30):raise ValidationError('Real ACO registry gate failed: '+str(x))
   for sid in known:
    if not skill_resolve(sid,root=root)['selectable']:raise ValidationError('Not selectable: '+sid)
   release_gate='baseline_and_skill_resolution_checked'

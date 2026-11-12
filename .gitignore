@@ -29,6 +29,9 @@ __pycache__/
 node_modules/
 dist/
 build/
+# Preserve the pinned third-party Code Foundations source archive during local
+# ACO migration; this exact nested directory is not an ACO build output.
+!skills/aco-code-foundations/upstream/.code-foundations/build/
 # ZIPs are release artifacts, not repository sources
 *.zip
 # The public guide serves this small, reviewed integration package directly.

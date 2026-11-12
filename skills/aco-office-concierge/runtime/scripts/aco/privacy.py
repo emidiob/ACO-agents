@@ -1,4 +1,5 @@
 from __future__ import annotations
+import hashlib
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -75,6 +76,20 @@ def privacy_scan(root: Path | None=None) -> dict:
     for f in findings:
         key=(f['type'],f['path'])
         if key not in seen: seen.add(key); uniq.append(f)
-    return {'status':'passed' if not uniq else 'failed','aco_version':VERSION,'root':str(root),'files_scanned':scanned,'findings':uniq,
+    approved=[]
+    reviewed=root/'config/privacy-upstream-reviewed.json'
+    if reviewed.exists():
+        entries=read_json(reviewed).get('findings',[])
+        allowed={(row['path'],row['type'],row['sha256']) for row in entries}
+        pending=[]
+        for finding in uniq:
+            path=root/finding['path']
+            fingerprint=hashlib.sha256(path.read_bytes()).hexdigest()
+            if (finding['path'],finding['type'],fingerprint) in allowed and finding['type'] in {'email','local_user_path'}:
+                approved.append({'type':finding['type'],'path':finding['path'],'reason':'reviewed immutable public upstream source'})
+            else:
+                pending.append(finding)
+        uniq=pending
+    return {'status':'passed' if not uniq else 'failed','aco_version':VERSION,'root':str(root),'files_scanned':scanned,'findings':uniq,'reviewed_public_upstream_findings':approved,
             'allowed_public_identifiers':['copyright_holder_from_LICENSE'] + ([public_repo] if public_repo else []),
             'policy':'Release packaging must stop on unreviewed personal/private/credential findings. Synthetic fixtures and explicitly public identifiers are allowlisted narrowly.'}

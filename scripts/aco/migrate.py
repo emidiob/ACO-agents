@@ -89,7 +89,9 @@ def migrate(target: Path, apply: bool = False) -> dict:
         atomic_write(safe_path(target, rel), src.read_bytes(), sources[rel].get('mode', 0o644))
     paths = adds + changes + removes
     for start in range(0, len(paths), 100):
-        git(target, 'add', '--', *paths[start:start + 100])
+        # Stage only exact release-manifest paths, including pinned vendor source
+        # files that an upstream .gitignore would otherwise hide.
+        git(target, 'add', '-f', '--', *paths[start:start + 100])
     result.update(status='staged_not_committed', backup_branch=backup_branch, branch=work_branch,
                   next='Run checks/tests, review staged diff, then commit and push the branch. Merge main without force after review.')
     return result
