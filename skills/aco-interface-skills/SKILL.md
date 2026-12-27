@@ -7,7 +7,7 @@ description: Use the bundled Interfaces agent skills for UI and web design engin
 
 **ACO-native method library:** [ACO interface competence](references/ACO-INTERFACE-METHODS.md). Apply this internal decision and verification workflow first, then consult the source skills for detailed domain criteria.
 
-This optional ACO 1.1.1 competence embeds the complete source snapshot from [Jakub Krehel's skills](upstream/README.md). Read the ACO-native procedure, then the selected original `SKILL.md` and any linked scripts, references and assets. Do not preload every skill. The source snapshot includes its MIT [LICENSE](upstream/LICENSE).
+This optional ACO 1.1.2 competence embeds the complete source snapshot from [Jakub Krehel's skills](upstream/README.md). Read the ACO-native procedure, then the selected original `SKILL.md` and any linked scripts, references and assets. Do not preload every skill. The source snapshot includes its MIT [LICENSE](upstream/LICENSE).
 
 ## Source
 

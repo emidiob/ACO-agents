@@ -135,6 +135,14 @@ def main() -> None:
     q = sub.add_parser('skill-candidate-store'); q.add_argument('--input', type=Path, required=True); q.add_argument('--state-root', type=Path); q.add_argument('--root', type=Path); q.add_argument('--apply', action='store_true')
     q = sub.add_parser('skill-candidate-store-status'); q.add_argument('--state-root', type=Path)
     q = sub.add_parser('skill-benchmark'); q.add_argument('--input', type=Path); q.add_argument('--root', type=Path)
+    for verb in ('work-plan', 'work-review'):
+        q = sub.add_parser(verb)
+        q.add_argument('--input', type=Path, required=True)
+        if verb == 'work-review':
+            q.add_argument('--artifact', type=Path, required=True)
+    q = sub.add_parser('session-resume')
+    for key in ('knowledge', 'workspace', 'session', 'entity'):
+        q.add_argument('--' + key, required=True)
     q = sub.add_parser('os-plan'); q.add_argument('--input', type=Path, required=True); q.add_argument('--root', type=Path)
     q = sub.add_parser('token-economy-benchmark'); q.add_argument('--input', type=Path); q.add_argument('--root', type=Path)
     q = sub.add_parser('os-benchmark'); q.add_argument('--input', type=Path); q.add_argument('--root', type=Path)
@@ -380,6 +388,17 @@ def main() -> None:
             elif a.command=='skill-candidate-store': result=skill_candidate_store(read_json(a.input),state_root=a.state_root,apply=a.apply,root=a.root)
             elif a.command=='skill-candidate-store-status': result=skill_candidate_store_status(state_root=a.state_root)
             else: result=skill_benchmark(a.input,a.root)
+        elif a.command == 'work-plan':
+            from .work import work_plan
+            result = work_plan(read_json(a.input))
+        elif a.command == 'work-review':
+            from .work import review
+            result = review(read_json(a.input), a.artifact)
+            if result['status'] != 'checked':
+                print(json.dumps(result, ensure_ascii=False, indent=2))
+                raise SystemExit(1)
+        elif a.command == 'session-resume':
+            result = CompactMemory(Path(a.knowledge)).resume(a.session, a.entity, a.workspace)
         elif a.command=='os-plan':
             from .kernel import os_plan; result=os_plan(read_json(a.input),a.root)
         elif a.command in ('token-economy-benchmark','os-benchmark'):
@@ -393,7 +412,7 @@ def main() -> None:
                 extra['as_of'] = _dt(a.as_of, 'as_of')
             result = fn(read_json(a.input), **extra)
         elif a.command == 'validate':
-            if not (ROOT / 'catalog.json').exists():
+            if (ROOT / 'RUNTIME-ONLY').exists() or not (ROOT / 'catalog.json').exists():
                 raise ACOError('Run validation from the complete ACO release checkout, not the installed minimal runtime.')
             from .validate import validate
             result = validate()
@@ -438,7 +457,7 @@ def main() -> None:
                 result=video_prompt_draft(read_json(a.input),read_json(a.capability),date.fromisoformat(a.as_of) if a.as_of else None)
             else: result=evidence_check(read_json(a.input),a.evidence_root)
         elif a.command.startswith('install') or a.command == 'uninstall':
-            if not (ROOT / 'catalog.json').exists():
+            if (ROOT / 'RUNTIME-ONLY').exists() or not (ROOT / 'catalog.json').exists():
                 raise ACOError('Run installation/update commands from the complete ACO release checkout, not the installed minimal runtime.')
             from .install import Installer
             home = a.codex_home
@@ -454,7 +473,7 @@ def main() -> None:
             else:
                 result = i.status()
         elif a.command == 'migrate':
-            if not (ROOT / 'catalog.json').exists():
+            if (ROOT / 'RUNTIME-ONLY').exists() or not (ROOT / 'catalog.json').exists():
                 raise ACOError('Run migration from the complete ACO release checkout, not the installed minimal runtime.')
             from .migrate import migrate
             result = migrate(a.target, a.apply)

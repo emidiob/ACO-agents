@@ -383,6 +383,20 @@ class CompactMemory:
             self._commit(r,{e['document']:(base,new)});self._write_handoff(s)
             return {'status':'recorded','id':ev_id,'files_created':0,'persistence':'local_verified','drive_verified':False}
 
+    def resume(self, sid, entity_id, workspace):
+        """Read only one scoped session. Never replay actions or export history."""
+        workspace = Path(workspace).expanduser().absolute()
+        no_symlinks(workspace)
+        session = self._session(sid, self.registry())
+        if (session['scope']['entity_id'] != entity_id or
+                session['workspace'] != str(workspace)):
+            raise ACOError('Session scope or workspace mismatch')
+        if session['status'] != 'open':
+            raise ACOError('Closed session: start from canonical context')
+        return {'status': 'resumed', 'session_id': sid, 'entity_id': entity_id,
+                'brief': session['brief'], 'latest_summary': session.get('latest_summary'),
+                'approval_reused': False, 'read_only': True}
+
     def close(self,sid):
         with self._lock():
             self._recover();r=self.registry();s=self._session(sid,r);s['status']='closed';s['closed_at']=now();write_json(self.registry_path,r);self._write_handoff(s)

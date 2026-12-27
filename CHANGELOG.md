@@ -1,5 +1,15 @@
 # Changelog
 
+## ACO 1.1.2 — Work planning, continuity and review
+
+- Use `work-plan` to select roles, assess delegated decisions and load only the required context. Reuse unchanged sources only when the host confirms they are still available in the same scope.
+- Resolve short Italian requests about quotations, video editing, subtitles and overdue invoices when the standard router needs clarification.
+- Use `session-resume` to recover the brief and latest checkpoint for an open session in the matching workspace and entity.
+- Run `work-review` before delivery to check the artifact digest, handoff and evidence references. Review the actual work and evidence separately.
+- Resolve the runtime version from the installed metadata and include the routing catalog in the portable Concierge.
+
+These commands run locally. They grant no external permissions and require no background service.
+
 ## 1.1.0 — Deep Design Production (2026-11-02)
 
 - Deliver an original, source-based Deep Design production engine on top of ACO Taste and Open Design: three structurally distinct concept layouts, bounded reference observations, and explicit adaptation controls.

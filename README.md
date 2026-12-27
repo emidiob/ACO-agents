@@ -4,11 +4,15 @@
 
 **A working library for an artist, studio, agency or cultural business — with scoped private knowledge and evidence-aware execution.**
 
-**ACO v1.1.1 · 363 roles · 28 entry skills · 61 workflows · 99 optional resources · token-aware OS + technical skill registry.**
+**ACO v1.1.2 · 363 roles · 28 entry skills · 61 workflows · 99 optional resources · token-aware OS + technical skill registry.**
 
-Proprietary, source-available. Redistribution of ACO is restricted by [LICENSE](LICENSE). The experimental 1.1.1 edition bundles attributed third-party source snapshots; upstream rights remain with their owners.
+Proprietary, source-available. Redistribution of ACO is restricted by [LICENSE](LICENSE). This edition bundles attributed third-party source snapshots; upstream rights remain with their owners.
 
 **New to ACO? Open the [interactive guide](https://emidiob.github.io/ACO-agents/GUIDA.html)**, or read the [short text guide](docs/START-HERE.md). For an existing checkout, follow the evergreen [upgrade procedure](docs/UPGRADING.md). Release-specific Codex prompts are distributed beside release ZIPs, not stored in the repository.
+
+## ACO 1.1.2 — Work planning, continuity and review
+
+Use [the local work commands](skills/aco-office-concierge/references/WORK.md) to plan delegated work, reuse verified context, resume a scoped session and check a file before delivery. The portable Concierge includes the same commands and routing catalog.
 
 ## ACO 1.1.1 — Code Foundations
 
@@ -55,7 +59,7 @@ No office-by-office performance or unnecessary planning ceremony. A simple reque
 
 The current runtime resolves `aco://current` and loads the minimum role, skills, policies and context for a task. It keeps versioned code (`ACO_RUNTIME_ROOT`) separate from private saved state (`ACO_HOME`). Goal planning, execution receipts and shadow-only feedback support continuity without granting account access. See [ACO OS](docs/ACO-OS-1.0.md), [Goal Graph](docs/GOAL-GRAPH.md) and [Adaptive ACO](docs/ADAPTIVE-ACO.md).
 
-The technical registry in 1.1.1 has **98 entries: 48 active, 20 validated procedural skills and 30 candidates (experimental, not validated)**. The 20 new entries have synthetic structured-contract checks, not independent professional certification. The 1.0.4 update also adds [ACO Capture](skills/aco-office-concierge/references/playbooks/ACO-CAPTURE.md): a four-layer photographic prompt-writing method, seven photographic perspectives, and a repeatable Night Fisheye Flash preset. This method does not activate or validate any image-generation model. Seedance and generative-image candidates remain available for explicit inspection and evaluation; inclusion does not establish live model availability or measured output quality.
+The technical registry in 1.1.2 has **98 entries: 48 active, 20 validated procedural skills and 30 candidates (experimental, not validated)**. The 20 new entries have synthetic structured-contract checks, not independent professional certification. The 1.0.4 update also adds [ACO Capture](skills/aco-office-concierge/references/playbooks/ACO-CAPTURE.md): a four-layer photographic prompt-writing method, seven photographic perspectives, and a repeatable Night Fisheye Flash preset. This method does not activate or validate any image-generation model. Seedance and generative-image candidates remain available for explicit inspection and evaluation; inclusion does not establish live model availability or measured output quality.
 
 **Artistic authority remains with the artist.** Do not construct a practice around open calls or sales metrics. Do not mistake approved strategy for validated evidence.
 

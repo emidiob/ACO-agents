@@ -1,4 +1,5 @@
 """ACO quick commands: installation, routing and fail-closed technical statuses."""
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -49,3 +50,19 @@ class CompleteHelpTests(unittest.TestCase):
             self.assertEqual(menu.count('| `/' + name + '` |'), 1, name)
             self.assertEqual(menu.count('| `$' + name + '` |'), 1, name)
         self.assertEqual(menu, (ROOT/'docs/ACO-COMMANDS.md').read_text())
+
+
+class StartupTests(unittest.TestCase):
+    def test_router_uses_current_runtime(self):
+        router = (ROOT / 'skills/aco/SKILL.md').read_text(encoding='utf-8')
+        self.assertNotRegex(router, r'\b\d+\.\d+\.\d+\b')
+        for marker in ('aco://current', 'VERSION', 'registry/bootstrap.json'):
+            self.assertIn(marker, router)
+        for command in COMMANDS[1:]:
+            self.assertIn(f'../{command}/SKILL.md', router)
+        expected = (ROOT / 'VERSION').read_text().strip()
+        for root in (ROOT, ROOT / 'skills/aco-office-concierge/runtime'):
+            with self.subTest(root=root):
+                self.assertEqual((root / 'VERSION').read_text().strip(), expected)
+                bootstrap = json.loads((root / 'registry/bootstrap.json').read_text())
+                self.assertEqual(bootstrap['aco_version'], expected)
