@@ -1,47 +1,51 @@
 #!/usr/bin/env python3
-"""Install ACO skills in Claude Code safely, dry-run by default.
-
-The seven shortcuts refer to neighboring canonical office skill directories,
-so copy *all* ACO skill folders from the complete checkout, not only shortcuts.
-No provider credentials/network use; unrelated files are never overwritten.
-"""
-from __future__ import annotations
+"""Preview or apply a managed ACO skills update for Claude Code."""
 import argparse
-import shutil
-import sys
+import json
 from pathlib import Path
 
-def main():
-    ap=argparse.ArgumentParser()
-    ap.add_argument('--apply',action='store_true',help='Copy all managed ACO skills into Claude')
-    ap.add_argument('--project',type=Path,help='Install inside this project instead of user home')
-    a=ap.parse_args()
-    root=Path(__file__).resolve().parents[1]
-    source=root/'skills'
-    target=(a.project.expanduser().resolve()/'.claude/skills') if a.project else Path.home()/'.claude/skills'
-    if not source.is_dir():raise RuntimeError('Run from a complete ACO source checkout')
-    if target.is_symlink():raise RuntimeError('Target directory is a symlink')
-    pairs=[]
-    for folder in sorted(source.iterdir()):
-        if not folder.is_dir() or folder.is_symlink() or not (folder/'SKILL.md').is_file():continue
-        for src in sorted(folder.rglob('*')):
-            if src.is_symlink():raise RuntimeError('Source symlink refused: '+str(src))
-            if not src.is_file():continue
-            dest=target/src.relative_to(source)
-            if any(p.is_symlink() for p in [dest,*dest.parents]):
-                raise RuntimeError('Destination symlink refused: '+str(dest))
-            if dest.exists() and (not dest.is_file() or dest.read_bytes()!=src.read_bytes()):
-                raise RuntimeError('Unmanaged conflicting file, no write: '+str(dest))
-            pairs.append((src,dest))
-    print(('APPLY' if a.apply else 'DRY RUN'),len(pairs),'ACO source files; includes native /aco and /aco-genjutsu.')
-    if a.apply:
-        for src,dest in pairs:
-            if not dest.exists():
-                dest.parent.mkdir(parents=True,exist_ok=True)
-                shutil.copy2(src,dest)
-        print('ACO Claude skills copied. Start a new Claude Code session to verify discovery.')
-    else:print('No files written. Add --apply to copy.')
+from aco.common import ACOError
+from aco.install import Installer
 
-if __name__=='__main__':
-    try:main()
-    except Exception as e:print('ERROR:',e,file=sys.stderr);sys.exit(1)
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--project', type=Path, help='Use PROJECT/.claude/skills')
+    parser.add_argument('--apply', action='store_true', help='Commit the previewed changes')
+    parser.add_argument('--adopt-from', type=Path, metavar='OLD_RELEASE',
+                        help='One-time migration using a trusted extracted ACO release')
+    parser.add_argument('--backup-modified', action='store_true',
+                        help='Allow replacement/removal of locally edited managed files after backup')
+    actions = parser.add_mutually_exclusive_group()
+    actions.add_argument('--status', action='store_true', help='Inspect the inventory and local changes')
+    actions.add_argument('--recover', action='store_true', help='Roll back an interrupted transaction')
+    actions.add_argument('--uninstall', action='store_true', help='Preview managed removal, use --apply to commit')
+    args = parser.parse_args()
+    if (args.status or args.recover) and (args.apply or args.adopt_from or args.backup_modified):
+        parser.error('Run --status or --recover separately')
+    if args.adopt_from and (args.uninstall or args.backup_modified):
+        parser.error('Only matching files may be adopted, without overwrite or uninstall options')
+    try:
+        installer = Installer(project=args.project, host='claude')
+        if args.status:
+            result = installer.status()
+        elif args.recover:
+            result = installer.recover()
+        elif args.uninstall:
+            result = installer.uninstall(args.apply, args.backup_modified)
+        else:
+            result = installer.install(apply=args.apply, backup_modified=args.backup_modified,
+                                       adopt_from=args.adopt_from)
+        if 'changes' in result:
+            changes = result['changes']
+            result['counts'] = {kind: sum(item['action'] == kind for item in changes)
+                                for kind in ('create', 'replace', 'remove')}
+            if args.apply:
+                del result['changes']
+        print(json.dumps(result, indent=2, ensure_ascii=False))
+    except (ACOError, OSError, ValueError, KeyError, TypeError) as exc:
+        parser.exit(1, f'ERROR: {exc}\n')
+
+
+if __name__ == '__main__':
+    main()

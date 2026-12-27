@@ -126,7 +126,7 @@ python3 scripts/aco_cli.py validate
 python3 scripts/aco_cli.py install
 ```
 
-The last command is an **installation preview**, not a completed install. To install the 23 skills:
+The last command is an **installation preview**, not a completed install. To install the 28 skills:
 
 ```bash
 python3 scripts/aco_cli.py install --apply
@@ -148,6 +148,28 @@ python3 scripts/aco_cli.py install --project /absolute/path/to/work-project --of
 ```
 
 Start a new Codex session and verify host discovery. A validated file copy is not proof the host loaded it. The installer preserves unrelated profiles and does not replace your global AGENTS.md. Consult the [CLI guide](docs/CLI.md) for update, recovery and uninstall commands.
+
+## Claude Code installation and updates
+
+From an extracted release, preview with `python3 scripts/install_aco_claude_shortcuts.py`. For a new installation or a subsequent managed update run:
+
+```bash
+python3 scripts/install_aco_claude_shortcuts.py --apply
+```
+
+For a **one-time migration** of the old copy-only installation, use the trusted, extracted release that originally installed the files. Replace the example path with its directory containing VERSION and release/manifest.json. Use `.` if the skill files match this release exactly.
+
+```bash
+python3 scripts/install_aco_claude_shortcuts.py --adopt-from "/path/to/old/ACO-agents"
+python3 scripts/install_aco_claude_shortcuts.py --adopt-from "/path/to/old/ACO-agents" --apply
+```
+
+Only matching files are adopted. A conflicting unregistered file blocks installation even with `--backup-modified`. Preserve it separately, check the original distribution, then retry. Unmatched obsolete files stay in place. The update removes only obsolete managed files. Review the preview before applying.
+
+- Default destination is `~/.claude/skills`. Add `--project /absolute/project` to every command for a project-local installation. Codex paths and Claude settings are untouched.
+- Run `--status` to see the installed version, inventory location and edited or missing files. Updates restore missing files. To replace or remove locally edited managed files, preview with `--backup-modified`, then add `--apply`. This applies to every managed conflict in the preview.
+- Each transaction keeps file backups and a path map in `transaction.json` under the private backup directory reported by the command. Ordinary failures trigger rollback. Use `--recover` after interruption. Recovery stops on conflicting external edits.
+- Preview removal with `--uninstall`, then add `--apply` to commit. Restart Claude Code and check skill discovery after installation.
 
 ## Compact private knowledge
 

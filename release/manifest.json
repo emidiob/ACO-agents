@@ -51,7 +51,7 @@
     },
     "README.md": {
       "mode": 420,
-      "sha256": "d7b50aa2bb6bf9c5622e84e23a37a04fbd5383a876f171ca30b105f63316eec3"
+      "sha256": "c1a0ba6a039b24e24328ce972219563342f01be98b371a011948d8322dd112e1"
     },
     "SECURITY.md": {
       "mode": 420,
@@ -2359,7 +2359,7 @@
     },
     "scripts/aco/install.py": {
       "mode": 420,
-      "sha256": "c5a8a72e825cd3d0d63a52ccf7c2f5f9ba63ff843c4677686e7b80a07e615b75"
+      "sha256": "8745aeaa98bb04b66d02b0d814773309884e5a268709f2368a799bab09386c3d"
     },
     "scripts/aco/integrations.py": {
       "mode": 420,
@@ -2511,7 +2511,7 @@
     },
     "scripts/install_aco_claude_shortcuts.py": {
       "mode": 420,
-      "sha256": "b24427f9e2a1d266592a69269eb1caa1603d9c03b99845c9dba69cb892b1c5be"
+      "sha256": "ad64058de33a24b59b6ddbdf7d2fbc289b85fddffe347175d5f12b8a528f45e5"
     },
     "scripts/package_creative_skill.py": {
       "mode": 420,
@@ -10072,6 +10072,10 @@
     "tests/test_aco_taste.py": {
       "mode": 420,
       "sha256": "27fa006425305b7657e47745a6162dec39cc9adf1d89046bb238bf7c0d8e41dd"
+    },
+    "tests/test_claude_install.py": {
+      "mode": 420,
+      "sha256": "bce8ae2f626d92943d429c90ac3e1e3330a793aa3b5d2147e143a317f8663d51"
     },
     "tests/test_common_symlinks.py": {
       "mode": 420,
