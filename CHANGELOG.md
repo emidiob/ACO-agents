@@ -1,5 +1,23 @@
 # Changelog
 
+## ACO 1.1.3 — Managed updates for Claude Code
+
+Claude Code and Codex now share the installer engine. Each destination keeps its own private file inventory, checksums and backups. Managed upgrades detect local edits, remove obsolete managed files and roll back failed writes.
+
+For a **previous copy-only installation**, point the first run at the trusted extracted release you originally installed. Replace the example path with the folder containing its VERSION and release/manifest.json. Omit `--apply` to preview.
+
+```bash
+python3 scripts/install_aco_claude_shortcuts.py --adopt-from "/path/to/old/ACO-agents" --apply
+```
+
+For a **fresh install or subsequent managed update**, run from the new extracted release:
+
+```bash
+python3 scripts/install_aco_claude_shortcuts.py --apply
+```
+
+Use the same `--project PATH` throughout for project-local installs. Adoption only accepts matching files. Inspect conflicts before using `--backup-modified` on managed updates. Use `--status` to check the inventory and `--recover` after an interrupted transaction. Restart Claude Code to check discovery.
+
 ## ACO 1.1.2 — Work planning, continuity and review
 
 - Use `work-plan` to select roles, assess delegated decisions and load only the required context. Reuse unchanged sources only when the host confirms they are still available in the same scope.

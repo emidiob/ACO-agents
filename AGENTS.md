@@ -1,10 +1,10 @@
 # ACO — Codex instructions
 
-## Interfaces design-engineering methods (1.1.2)
+## Interfaces design-engineering methods (1.1.3)
 
 For UI design/build/review, responsive layouts, typography, colors, accessibility, microinteractions, product copy and component state testing, also read `skills/aco-interface-skills/SKILL.md` and only the relevant original upstream files. All 15 original skill definitions and their supporting source are bundled. Apply ACO Taste routing and actual-artifact verification; upstream host-specific commands are not native ACO commands.
 
-## Code Foundations — optional engineering competence (1.1.2)
+## Code Foundations — optional engineering competence (1.1.3)
 
 For Product & Engineering tasks involving coding, debugging, architecture, refactoring or reviews, load `skills/aco-code-foundations/SKILL.md` and only the relevant original upstream files it identifies. The full source snapshot is bundled in its `upstream/` directory. Claude-specific agents and commands are reference-only, not native ACO capabilities; ACO authorization, verification and scope protocols take precedence.
 

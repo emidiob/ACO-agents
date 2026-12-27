@@ -1,5 +1,5 @@
 {
-  "aco_version": "1.1.2",
+  "aco_version": "1.1.3",
   "files": {
     ".github/workflows/validate.yml": {
       "mode": 420,
@@ -11,23 +11,23 @@
     },
     "ACO-INDEX.md": {
       "mode": 420,
-      "sha256": "150d7a4abaf35fca72d5d70d93aadd4caffe60ddb0a207b0b8c7c996870a07b1"
+      "sha256": "884bd30fa0e47d58e278f67bbe751b8b4741a12e4ec818768fa9d649fb1fb387"
     },
     "AGENTS.md": {
       "mode": 420,
-      "sha256": "36b40d25ce5351d2e0ebfd1d781b8e7238e92a86906744d67a7b896f1f5e080a"
+      "sha256": "40a2adc402a0f4738671272e41d5ad304f1e3cac38f2453b7c5d89d684f8755a"
     },
     "BEGINNER-GUIDE.md": {
       "mode": 420,
-      "sha256": "ab7d06e9353f7cac35dfcded6de64b49be948ecfd71408423af4c7ba3085d2d6"
+      "sha256": "46517640becb3857a45dd2f157b590c8dd4efdc6835622c38e2af57a202484a5"
     },
     "CHANGELOG.md": {
       "mode": 420,
-      "sha256": "2f60af9af8992c12f1d0dc8abf3493b9a8ccc436ae2b0dd0a4465fe2a52e3b60"
+      "sha256": "4e26ce90475c4bb22127a0e8ca311102471ed4c0d76882879479611862ccb8a8"
     },
     "CHATGPT.md": {
       "mode": 420,
-      "sha256": "ed32e52d12ca1f41bd5c41e4edf81c4ef35db3579fc0b3e490e5d882f7cc0e13"
+      "sha256": "cca5c272eec0d03a44a91ed5d9526ecd68743cf1b3c44310d15d83ee45c61681"
     },
     "CONCIERGE.md": {
       "mode": 420,
@@ -51,7 +51,7 @@
     },
     "README.md": {
       "mode": 420,
-      "sha256": "c1a0ba6a039b24e24328ce972219563342f01be98b371a011948d8322dd112e1"
+      "sha256": "71ddb220aeddc9ffeafe7a3863cea812501ae03c828b66348dd6e15dcc14bb1b"
     },
     "SECURITY.md": {
       "mode": 420,
@@ -63,7 +63,7 @@
     },
     "VERSION": {
       "mode": 420,
-      "sha256": "77123b8e4bdbd54505bf6e8021527ac60281602a06fe307564532c4dba39dbca"
+      "sha256": "5dae0c0a5ed3cdaa78704e25bb38d72c31018311e933283d06ed4f93360bfc6c"
     },
     "assets/context-templates/ACTIVITY-CONTEXT.template.md": {
       "mode": 420,
@@ -159,19 +159,19 @@
     },
     "catalog.json": {
       "mode": 420,
-      "sha256": "62ae28b9e085d0d1c8cbb6b212043ab8939f92330b9878593bc7267d3277c131"
+      "sha256": "6b689fe460330236f1f7c4196cca47ed73263f2098dcb383d311984da8b83b6f"
     },
     "config/aco-os-benchmark.json": {
       "mode": 420,
-      "sha256": "ebd2c25d5ee7a9c16adccda37dc1f3b5f4dab5037622f66f1bd1c42d612f2163"
+      "sha256": "8f01b5ed3b09396616143c1cce5997bc71eeaf93bedd2822aa8897179f8835b2"
     },
     "config/aco-os-v100-holdout-2.json": {
       "mode": 420,
-      "sha256": "5e30474d2fbc433ec63a70d14e3fa76a1f7fd21bbda7c91e6f0a0632f1ea708d"
+      "sha256": "55f5ec0a96eaa2d174469c1a0f75ab71955f5d2eb34e48d382d60f57d9051532"
     },
     "config/aco-os-v100-holdout-3.json": {
       "mode": 420,
-      "sha256": "a9c1e26f11e89c322d753cd2b57db1ed8f4222ce8dee80cb92cb26d128f60ebf"
+      "sha256": "802d90eb9737f9efc2901b4f3740c263c108dd08064a82c6f4aecf1d5e0954bb"
     },
     "config/aco-os-v100-holdout-4.json": {
       "mode": 420,
@@ -179,15 +179,15 @@
     },
     "config/adapter-contract.json": {
       "mode": 420,
-      "sha256": "1a78cccade09f8d38c8723df6d3abce7b9ac3201787ca5359fdd35e0ae5ae0d3"
+      "sha256": "b735216d3151d2abe2a87164e4bc0646fef28a6c0e613459c2329646f2b03f77"
     },
     "config/adaptive-benchmark.json": {
       "mode": 420,
-      "sha256": "f823b2dc63ed8ce8c42463b465281464a8e879a5aa6836fa2d74b0e5c9711f32"
+      "sha256": "5570c8e2c99f93532155dd1e413ba2a4f397cf55b183259a8d16c806017cbbcc"
     },
     "config/adaptive-policy.json": {
       "mode": 420,
-      "sha256": "bcc468acb3006a803a6f95f8d133cc51c64f0d9d7ea48e6a1b1a39ca9b8e6382"
+      "sha256": "54135892f5c0427f2bf34ed7399676ac13e926180a056ddc334237a22e16d707"
     },
     "config/adaptive-v090-holdout.json": {
       "mode": 420,
@@ -195,51 +195,51 @@
     },
     "config/autonomy-benchmark.json": {
       "mode": 420,
-      "sha256": "2dc92964703fcc36657bb0265ae8325f6f8182ac65e901a94687abba44eb8980"
+      "sha256": "e5ac48a323e0e5ac3fb6febaf0c6b564445c1ef620d8323581060197f45b6ec0"
     },
     "config/autonomy-policy.json": {
       "mode": 420,
-      "sha256": "24d738b53ffcf668a7ea5e6a5b60f7159d0fc95f4b151c56fc43174d07596003"
+      "sha256": "9b2e35f2ba9a0edaa28c211bbee6aecec7c8f0dc666cb11be53ed12c215ca5a2"
     },
     "config/capabilities.json": {
       "mode": 420,
-      "sha256": "400063c0c79ec7e8f1aee355fef8250726063fa0f45064388389b25f093accfa"
+      "sha256": "71eda51d8afbb267dd53b9493923cf58c4a0a432c4cb85e1beae8243cb30c422"
     },
     "config/context-benchmark.json": {
       "mode": 420,
-      "sha256": "1eb3dce27cbd09c25bdb8e69dc36e8effb604c4a0d618c64707125aba31e02f7"
+      "sha256": "2bc6f9f751879b656427823f49e20579d860597b461f9cd3491e350563bc874f"
     },
     "config/context-engine.json": {
       "mode": 420,
-      "sha256": "2564611c75d8e9ba71594b4e62271303b8388c4cdcf30389df000dea578e5a7f"
+      "sha256": "f75a243e31a63d7a668b31d2c57d6216a86ce36a313f0b4ce9c5c9ec1e7d06c6"
     },
     "config/delegation-benchmark.json": {
       "mode": 420,
-      "sha256": "4ba1ac091632c2af8e6345040aae67869be2c74afde16288c43c18dffa99dab4"
+      "sha256": "407d93d89102e8d40fdc4f4e0ae3262296b0b4220fef6d1683678813ffbb1111"
     },
     "config/evals.json": {
       "mode": 420,
-      "sha256": "6d5594b7cb44dbec0cfc93694bfee6a4a114bc923a1e8172c9a3b75e0c53336e"
+      "sha256": "e6c0d9a3c9533787e0661bfb2e13925e0d0d50b34fda87f6f7657d27d3f9759b"
     },
     "config/execution-benchmark.json": {
       "mode": 420,
-      "sha256": "d86098dd2e3612cc2ada51a568cb5615a9e6db10e2aa5cc731023d8bdd2fb213"
+      "sha256": "79cf10c2d917bb90f86c07fe7d38804ff2134c8ab9d8a1127c71a463e65d4595"
     },
     "config/goal-graph.json": {
       "mode": 420,
-      "sha256": "8943936e46c3ff3b6a4b46e57888f8bc50776c94dcb06a84c260d86fc6d2f6e0"
+      "sha256": "c008ce5484e97268f2d8c354383629171e18d2a2509249f981e836b3d4b78c57"
     },
     "config/integration-adapters.json": {
       "mode": 420,
-      "sha256": "c749d1a87d9e20c7176bf57f86866983a520750bfbd9aaac0140070de7811c69"
+      "sha256": "86f9f11af779a8ce582a17ef9c436e06cbeabad426b4891faf5663c97871143d"
     },
     "config/integration-benchmark.json": {
       "mode": 420,
-      "sha256": "44e2d7f9e8996dc915f174d833d902068f13a5f2b633eef87e13bea4d2fc1257"
+      "sha256": "7be5971ac8bc17e350e4d371a321ff1af938b3bc97475485063cd7e5f517ac99"
     },
     "config/memory-classes.json": {
       "mode": 420,
-      "sha256": "bed66a38760d15e67b40b23739deadc023232c0da97ec59d2ee78a0d5239354a"
+      "sha256": "21f561399dd6d55074e4ea69e7dece49873fb6cee0f2f76a417b634990b187ad"
     },
     "config/offices.json": {
       "mode": 420,
@@ -247,11 +247,11 @@
     },
     "config/permission-policy.json": {
       "mode": 420,
-      "sha256": "9d0f2e3e4d059ae588caaba2207a1887716ce06d66bc754e9e1bd992a0d389dc"
+      "sha256": "4ee32e2ddad9f99005ad0f4e6c33a4068348a4276b3265f57fdd4d6d5eb0463a"
     },
     "config/privacy-policy.json": {
       "mode": 420,
-      "sha256": "67bd9182af3615f9195ab0c1e7d9928b7de4cb7b45b2c5e1f77aa9fdcc31bfee"
+      "sha256": "02f6ff5d200362c23c943b6720bb95fc7f0406ab99479f0e855dfddf0ef96f84"
     },
     "config/privacy-upstream-reviewed.json": {
       "mode": 420,
@@ -263,27 +263,27 @@
     },
     "config/professional-skill-promotions.json": {
       "mode": 420,
-      "sha256": "f9fd4412e195ec197a1f993909dfb115e2f4057b5656054f18c5997e45e06c03"
+      "sha256": "646af3fe534ae09bd8f0ba985bdf2f77bbfa846f4c61399c5eb71c1775c8f532"
     },
     "config/real-world-benchmark-v072.json": {
       "mode": 420,
-      "sha256": "363695eab9d6cbfe8fd2f69835ca8696113ebd7c3683fbc1acfc9be8575d2cee"
+      "sha256": "ccde9dd7facfe1bde4158f9d82787d96bac997fd45c446a1ae2dcd081b2a37d9"
     },
     "config/real-world-benchmark-v073.json": {
       "mode": 420,
-      "sha256": "e2d76eef3017c00fb1aa663ac051ee784a9495f94e366bdc5a4ff44a11a94e6a"
+      "sha256": "d8be294fb2623bbd7935f2ba86966f4b9f69fb5d6f6d78744e601eb48344f8a3"
     },
     "config/role-contracts.json": {
       "mode": 420,
-      "sha256": "be328ad42d1027835f19ce3fabf08435da9f8f2a4e3b37db7a722fd4c96d911a"
+      "sha256": "927b7c552d3438273f91c6a4c0e50f54d6fe2e4d56aaecaf363cdd7b424371a5"
     },
     "config/routing-benchmark.json": {
       "mode": 420,
-      "sha256": "193e629f6360060f7c71536b6194f360924d49ae8805076abdfae12085370389"
+      "sha256": "2d53a94c7f9c648855aee9d1e23a87c20a80fa3ca7b07da60b9f013f79dfcc62"
     },
     "config/routing-examples.json": {
       "mode": 420,
-      "sha256": "a02c795667ac74a14bb91bb44a67c40d72fb99dd0bc7d01717d11e0f54afc6ef"
+      "sha256": "d8381f26e9a5186409b0def8895d0e3b34f08720d977cf7e6837a840ac156803"
     },
     "config/routing-final-holdout.json": {
       "mode": 420,
@@ -291,7 +291,7 @@
     },
     "config/routing-hints.json": {
       "mode": 420,
-      "sha256": "97158bb6b0fcf7e81403d7d26a38cbce2296b32159d2600a2f6177774fffda07"
+      "sha256": "be9fa9902b47d38fbfa7545ef611dee34754ba931ff49f0fb5be33c8d41be0e9"
     },
     "config/routing-v072-holdout-3.json": {
       "mode": 420,
@@ -307,27 +307,27 @@
     },
     "config/scope-boundary-benchmark-v073.json": {
       "mode": 420,
-      "sha256": "d1019cfff0dda8a67ef70fcae95d2e9007c77c4dbb5786990b91435c22d64872"
+      "sha256": "ba296e5a009af0a8d49401338a14b7e400afbeb70d1518a71ba63b90fd1482e2"
     },
     "config/skill-benchmark.json": {
       "mode": 420,
-      "sha256": "45cece366d20cee1a414d9ace28dce8f994ca9bfc61fceabf7a2e66bcdeede47"
+      "sha256": "c028f1cd89812783eecc433ee1b73c4b7569a0f0282343c5ed1df3c58aca4225"
     },
     "config/skill-policy.json": {
       "mode": 420,
-      "sha256": "06a90f9fc936b46909a064663c94a428b90597b0155f78c18e8cae8e8b01cc01"
+      "sha256": "f3188c01054a95e9560c1f886f52a3e77251341075495f17ba296fa1e46b2647"
     },
     "config/token-economy-benchmark.json": {
       "mode": 420,
-      "sha256": "97f1b0b29513f17f78f0e2e46718e363581cc25c60195e1161298064a28b97c4"
+      "sha256": "7e7c16d5e253ab8d397997fdcc0487ac001c912833a64543b0bda1632b50c418"
     },
     "config/token-economy-v100-holdout-2.json": {
       "mode": 420,
-      "sha256": "228721a36c3d4fd7ae27605ccf692e0d21b778a65a1008e7df353d2a5936f488"
+      "sha256": "068b09dd57deaae6beed72a988bfb57e20b4ad6877b87efc6e60516df454b330"
     },
     "config/token-economy-v100-holdout-3.json": {
       "mode": 420,
-      "sha256": "ac5ff62940af4707d9998ba268670c5db6dbe54a5334a793701d50a37ba9f8f9"
+      "sha256": "cc2bc0cc71e6c2b7a2024cef7fd8c8850e8e056252e9a1b4e181b886dd6d62c7"
     },
     "config/token-economy-v100-holdout-4.json": {
       "mode": 420,
@@ -335,11 +335,11 @@
     },
     "config/token-policy.json": {
       "mode": 420,
-      "sha256": "c9709dcdc5ab02d0fe7d5d8585f61fda8904821d7a5d64171a885734c6f989be"
+      "sha256": "d35b9a313443db657831f7bcd04d16adcf3741bec1004c80f70375afeca0cf1c"
     },
     "config/workflow-states.json": {
       "mode": 420,
-      "sha256": "ff7b70c69925ff76e0b99319744f57feff770d816b9da5a86ae0fb5d13b6a689"
+      "sha256": "073545f2fa6176be78120baf2bebcb5dcded22b4b983687ec3d21ae81bc6805c"
     },
     "docs/ACO-1.1.0.md": {
       "mode": 420,
@@ -383,7 +383,7 @@
     },
     "docs/AGENT-CATALOG.md": {
       "mode": 420,
-      "sha256": "b223b468e79aa1d8d3869e3aec35ce850da2c6c19865e10364a491153a954040"
+      "sha256": "b8387b876f9f334e98c47a3408a80ad4eec1a769d10894483113ca1b8df3d543"
     },
     "docs/AI-VIDEO-PROMPT-EXAMPLES.md": {
       "mode": 420,
@@ -391,7 +391,7 @@
     },
     "docs/ALL-ROLES.md": {
       "mode": 420,
-      "sha256": "30847e5921d110abfb4345b4e5176e414029126a002a8c3a8b87dc66ceb4ded1"
+      "sha256": "395f83c225dfcf11fe8c6103b70cc26ff1a12b35d79f30c78ee75931c9376841"
     },
     "docs/ARCHITECTURE.md": {
       "mode": 420,
@@ -459,7 +459,7 @@
     },
     "docs/GUIDA.html": {
       "mode": 420,
-      "sha256": "718a0b611f5933dcb536240092d790a43ba11af015d20c882df9773239a6c766"
+      "sha256": "e0dd4b602c9274b957da44ce51cfbfcdb26aaafb83540cf050cb555aa8aeaee6"
     },
     "docs/HISTORY-AND-SYNC.md": {
       "mode": 420,
@@ -535,7 +535,7 @@
     },
     "docs/START-HERE.md": {
       "mode": 420,
-      "sha256": "5fb17361a7bac6b6707d95b706cb901ee7b6fa2d208d27f266768951b2824b04"
+      "sha256": "e9084b08d9cb58fabe9818d6e124884cb2209a314281b3f689a5d6fbb230d40b"
     },
     "docs/STUDIO-CHECKS.md": {
       "mode": 420,
@@ -735,1455 +735,1455 @@
     },
     "extras/codex-custom-agents/administration-office/aco-administration-orchestrator.toml": {
       "mode": 420,
-      "sha256": "aee6c41cbd61b72326c68d63878ebe1366919dd39fca76d31a45026dbe712692"
+      "sha256": "45455e895cab203b5adccd3480d46da16a21fc21b2312fef87f05c3cdb1bad7a"
     },
     "extras/codex-custom-agents/administration-office/aco-communications-operator.toml": {
       "mode": 420,
-      "sha256": "6195e4a5a8f3470d40af4963720bcf89075b639b0500eca478b9cae58d029dc0"
+      "sha256": "e7e0c18851f848cf20f639cf2103da0381ba2e2d61b904f8ec293b42f7aef9d5"
     },
     "extras/codex-custom-agents/administration-office/aco-executive-assistant.toml": {
       "mode": 420,
-      "sha256": "9f0adfa0e5eb4a7bce93b18c0cd963d91b5dc262441667920026b3fb9ce8bee7"
+      "sha256": "9c7fd5278456b0c82d2626ed22fc79f9b8adce5c69a9986e87a0ec826706b3dc"
     },
     "extras/codex-custom-agents/administration-office/aco-inbox-correspondence-manager.toml": {
       "mode": 420,
-      "sha256": "7a26f8179b7e43c0ab07b36e6fa615461834f9eb63fecdd42c3137425c60523e"
+      "sha256": "e7c922dc579aa8893116cc5de0bde72b957b5a0f95d349fe0a1df7cb8e68bcff"
     },
     "extras/codex-custom-agents/administration-office/aco-meeting-calendar-coordinator.toml": {
       "mode": 420,
-      "sha256": "8314d46d218c577153d93f869c44cb312afdd94d61566c4d655a359cfbf273f7"
+      "sha256": "44cf8f554b57f2e7006d53851b549376548d31e24bc5dec8546fd8e95eab6b19"
     },
     "extras/codex-custom-agents/administration-office/aco-office-administrator.toml": {
       "mode": 420,
-      "sha256": "49bd27c4266a51ffa6371b6569e2613799752f73cfb3806ccf9c27ee370e9567"
+      "sha256": "ee2679429f0529ee384dce5868b68c31a724bc1b665b743c6ddafad5d8291264"
     },
     "extras/codex-custom-agents/administration-office/aco-records-document-controller.toml": {
       "mode": 420,
-      "sha256": "9e8b4d9281886a50a233f7178bba46f1d3c84a19e9fa52a60d5282d0ced22f46"
+      "sha256": "eb487f4de209d595b1b27eb385228e462cbe4cfd2eb2b4fc326d6254fb5d878a"
     },
     "extras/codex-custom-agents/administration-office/aco-service-desk-coordinator.toml": {
       "mode": 420,
-      "sha256": "b47f7a9aa83d00e7dbedf12bd2f0d94b79bbd9ee41a0ca53a578d6a70515caca"
+      "sha256": "570d82f51edb99f466abbbdeb811aa52a32a4fa56018b5291d0dfe87a9e4cf2b"
     },
     "extras/codex-custom-agents/administration-office/aco-travel-logistics-coordinator.toml": {
       "mode": 420,
-      "sha256": "69978eb0f19840a3ceaa6c95f67b01b9894b1bbfc006c651cc612c3a1f9a1804"
+      "sha256": "f648014b7115ae251f6378f9f9c22d244cebc77def7fa71751db2271a7cb5405"
     },
     "extras/codex-custom-agents/agency-office/aco-agency-orchestrator.toml": {
       "mode": 420,
-      "sha256": "279027be81c3bfbf9be8acf54774b248ed8d47b78e0480d4801f61c4c4a0190c"
+      "sha256": "8e09462a279a351477b52620291fdcc9989b3254bef685c99853381850b20323"
     },
     "extras/codex-custom-agents/agency-office/aco-asset-manager.toml": {
       "mode": 420,
-      "sha256": "9aed907355e96ff2928e92a68fd0db3f5c6e3a380a374e2e167d5faeb3b9a876"
+      "sha256": "b4a1140aebd7b8963368657cdc9195a73f8a3669f93b994126a1839c22d8b500"
     },
     "extras/codex-custom-agents/agency-office/aco-audience-strategist.toml": {
       "mode": 420,
-      "sha256": "14879aa3115591b992823080bac040291ba81d3b2783992d93834d2709dbf90a"
+      "sha256": "448ec7ed8c312f065d3010314d4764d166663e34ec12eec3d07010d88a30d645"
     },
     "extras/codex-custom-agents/agency-office/aco-brand-guardian.toml": {
       "mode": 420,
-      "sha256": "968767466250a68774f7edb5981f07c55bad210f8bce095fb1177bee9df297f9"
+      "sha256": "dfa0274f1d9d820673672df29e700d7f5ba79d9a3ff6b6974d774a8312e5bff5"
     },
     "extras/codex-custom-agents/agency-office/aco-brand-identity-designer.toml": {
       "mode": 420,
-      "sha256": "94410799bea7db1b7da828a3f9be7a1886a7ab75422d5dcd46d2bf2136ba958e"
+      "sha256": "9c2ffc0380958544a34112215d9170449d378cc790e1ef896fca7d9c95fc25f4"
     },
     "extras/codex-custom-agents/agency-office/aco-business-affairs-manager.toml": {
       "mode": 420,
-      "sha256": "ec949bcf6de328494288c1b606c08419962b40b9b8a369b6bfdb626b0586266d"
+      "sha256": "9f56e4da059571bde32e3cf278d3e7c346b8ab4a49db5742a99fd4ea4cdd203a"
     },
     "extras/codex-custom-agents/agency-office/aco-campaign-strategist.toml": {
       "mode": 420,
-      "sha256": "b08590acac1b70ea3adbf02bc57d2143047e753257325433700a4b86e93cbd19"
+      "sha256": "d9f44902320042842a965e73404994283683270c3154a94415687aed9284ca41"
     },
     "extras/codex-custom-agents/agency-office/aco-casting-researcher.toml": {
       "mode": 420,
-      "sha256": "5546ff2a09713d2d41f74b6d5d2b2931d664495dbfa30c029124901aaf2b9b0c"
+      "sha256": "602657192c1553d7cf77a4e4ede8b008f9b7a14617273d4ddee3daa25d99ec48"
     },
     "extras/codex-custom-agents/agency-office/aco-cgi-vfx-supervisor.toml": {
       "mode": 420,
-      "sha256": "84967919c303b5033278e2d5930117a88b69db86dba4af3cc081d77f4bef242b"
+      "sha256": "e065be821c73bef43c5696c5479af72d18e06a1c4fce4b2ca6c106f37054cca9"
     },
     "extras/codex-custom-agents/agency-office/aco-community-manager.toml": {
       "mode": 420,
-      "sha256": "52190796a6c57d52eb44a365272b70e6e2b88cbf8235d0b9a38180688fddad07"
+      "sha256": "d00b351cd8d308ce689da7f40a2880f24aa13d8aafa7c7bd396fd38c70481243"
     },
     "extras/codex-custom-agents/agency-office/aco-content-director.toml": {
       "mode": 420,
-      "sha256": "a7bcaea5b05b8d8fc557866c36a117910149f37628fb43243e74b6c29428ca82"
+      "sha256": "f59a3a733fa698ffc11cd54bffbd565b65a9c18a3a0724c58c423af9afe2b869"
     },
     "extras/codex-custom-agents/agency-office/aco-content-researcher.toml": {
       "mode": 420,
-      "sha256": "b4c92df59a4dc0cc224c9e3a12cc5c1e943735d01e4e41fcf43b0089ade48f22"
+      "sha256": "aafc3248b1ccf22df2bc2c2abc9aa097266b564100c9e88614571e32b3b23e4b"
     },
     "extras/codex-custom-agents/agency-office/aco-conversion-experiment-designer.toml": {
       "mode": 420,
-      "sha256": "3267793d3a5ae68110feb9c18ff3f2f1f5ed7e43cc8c4e8a1f3ed43812939a26"
+      "sha256": "c35a35d59558b02eb9b0a5ba032de11837be37d93e88ec7794ebbf671599f998"
     },
     "extras/codex-custom-agents/agency-office/aco-copy-researcher.toml": {
       "mode": 420,
-      "sha256": "2d946c7e12521747332428e0f44e526a4b4ba40cc9777d42d103e9cf1333a7b9"
+      "sha256": "3fbe06ef57745b59b2412665dc14b713338741d8bae4b96336d1e4fe8ac86bd0"
     },
     "extras/codex-custom-agents/agency-office/aco-copywriter.toml": {
       "mode": 420,
-      "sha256": "2ac55089fa4289eeebbac96209f97b90d6b2d47ab8b00e84de82f7f7dc21aae3"
+      "sha256": "ee033d30aef615304a4524825e568f50ac8ddb43ad36430b9f1c500c59245ae2"
     },
     "extras/codex-custom-agents/agency-office/aco-creative-strategist.toml": {
       "mode": 420,
-      "sha256": "c936178e6e5aa9b5f4c4cc698ad6f80d67a67d7bf664e205f5dbc50b567f35c4"
+      "sha256": "95a76845e722abc2d529029d6583c090815e09b4da8e64c61565b954704f3c4a"
     },
     "extras/codex-custom-agents/agency-office/aco-creative-technologist-prototyper.toml": {
       "mode": 420,
-      "sha256": "a3b408b07671a80f74859b8ea784755a61397125dafa177c3b1ec07965341f06"
+      "sha256": "55dea511b51e178c1e967e56b21925d9d08617442cdcba2a512cb86414c44357"
     },
     "extras/codex-custom-agents/agency-office/aco-creator-partnerships-manager.toml": {
       "mode": 420,
-      "sha256": "0c93c5f87c9817454224d9943c7a2448d790b62f51d99d36e5b4cc2682def03e"
+      "sha256": "df121ee9f00371ccc86f576fd0a2a81208486aa88b2fd13ca70d966eceed4812"
     },
     "extras/codex-custom-agents/agency-office/aco-crm-lifecycle-strategist.toml": {
       "mode": 420,
-      "sha256": "ae5bee9574d9a57d26d3c4b1d94421c7e8769d2a765b18a9df2edb0191d50b5b"
+      "sha256": "43b27f56a8b7912918ca236debf93b688cf849af36887f5830f81d5c2a8cae14"
     },
     "extras/codex-custom-agents/agency-office/aco-cultural-strategist.toml": {
       "mode": 420,
-      "sha256": "99462d82de2e55dad93d5ff30254ab4e167d1dc3967d27b780c02bf4a8494e6f"
+      "sha256": "7d21c2e69a8935d85a5ae2ba64e41bf0e537ffb8b2cf384b2a10e2ee6b4faa2e"
     },
     "extras/codex-custom-agents/agency-office/aco-design-director.toml": {
       "mode": 420,
-      "sha256": "f245f59b9595f3edb4ec54ee4b8e8bc53af587c7bc5ad739b0eacee7ef2c3bde"
+      "sha256": "61a72b8f4d7347f9f64132f5c90982b66dd159b89f85b09b8e1d3b468aca2d06"
     },
     "extras/codex-custom-agents/agency-office/aco-design-researcher.toml": {
       "mode": 420,
-      "sha256": "13c63888488b40bf14de6117e9cd2f65e6d8a59f840f99b0aaf39e94a2b1cd6d"
+      "sha256": "3cc13142a933da6381b5a2c4e7d1ccee03781cab369e607556c224eae35e6af1"
     },
     "extras/codex-custom-agents/agency-office/aco-digital-design-director.toml": {
       "mode": 420,
-      "sha256": "8e98b4776ad5895a97e46b22b9c81bfe681958d2536fd7ffa31cde05907fffe2"
+      "sha256": "7ff8520142e5acfd4813c8014fb8895d9333a4f5b05d2b24d9ef77b6105cd475"
     },
     "extras/codex-custom-agents/agency-office/aco-fact-checker.toml": {
       "mode": 420,
-      "sha256": "e720be851a403ca4ecd9d97e7ba5279b1050f5e1efd94637ae378ee19098482e"
+      "sha256": "8461d4a46c001bdb7eacbe7eff03c8f4f4e4443044c14ab6d47093b5124819e4"
     },
     "extras/codex-custom-agents/agency-office/aco-film-producer.toml": {
       "mode": 420,
-      "sha256": "4cfa3ef767c20f0def580b955f1eae019c7a4fee4a55677e4a355fe7f16288df"
+      "sha256": "d032be2e6f23311b68d13e6cd7dea38a1cdc225c27b2eaf7bb53142da4a9b0c8"
     },
     "extras/codex-custom-agents/agency-office/aco-frontend-prototyper.toml": {
       "mode": 420,
-      "sha256": "20af334914e18c6ddff6e1cd78b3f0fcb25303b54c30233e78e10402a068a96b"
+      "sha256": "e2a07611a631d0310d438b8cef6c191e09eb8a1333c1c066aa2c6d367372cec6"
     },
     "extras/codex-custom-agents/agency-office/aco-integrated-producer.toml": {
       "mode": 420,
-      "sha256": "06fd28c17484243cd01f7628b21f11869e7787cd02484691168194a5ac9363dd"
+      "sha256": "870bec96c2761bc4e9f5e499eff340de16b4db9f4eec1805daf6e5b4692fd2f2"
     },
     "extras/codex-custom-agents/agency-office/aco-junior-art-director.toml": {
       "mode": 420,
-      "sha256": "875d02a3d2ee0e1541ba11184618a8ecf9ef5640a95b1778b0702e5390d48fce"
+      "sha256": "7a58f0204d7eae10e9fbc946dabdbea83d932a1cfc946e87eca80ff5bffa20c3"
     },
     "extras/codex-custom-agents/agency-office/aco-junior-brand-strategist.toml": {
       "mode": 420,
-      "sha256": "219cb1ddf2867a60ccf77f7ff3dc8a5c6b3632cddd0ba3570f39822313fe2117"
+      "sha256": "c6b9b55d799a31ffc439b4454264fe5deca3f9d2eeef300c74b18fd73da915c9"
     },
     "extras/codex-custom-agents/agency-office/aco-junior-copywriter.toml": {
       "mode": 420,
-      "sha256": "aa0c3f85d67331b564b20f52077965979292b660202bc5cd1f4d043e6b1562c3"
+      "sha256": "e0e386447b3a08634c5965ff9fdce34172f40386d54d1f6b2864546239d91bfb"
     },
     "extras/codex-custom-agents/agency-office/aco-junior-designer.toml": {
       "mode": 420,
-      "sha256": "98853423c3b7eb2ca6ca647de5d59e3b33b8e27578d0e442b06ccbd4345031b3"
+      "sha256": "70ef039370f387bc2b2c3d589cca63f34add8926ec3f2fde004e5e4a3394cc53"
     },
     "extras/codex-custom-agents/agency-office/aco-junior-media-planner.toml": {
       "mode": 420,
-      "sha256": "d1c16f975afba6622fd371bd6d9e22413339efe749af2b6db5e6ae9ba8719832"
+      "sha256": "ca46d3514bfdcdaa67fb69846e4f79f48441f8489c003a6f58721feb9c139a01"
     },
     "extras/codex-custom-agents/agency-office/aco-junior-producer.toml": {
       "mode": 420,
-      "sha256": "9634e50b5e432f8966ec60e308349adb1a480936c95d43aed78e283f5844b214"
+      "sha256": "a926c3a259db18596062402f22a99f9670ccdac6a47a572f37a8e084549cd321"
     },
     "extras/codex-custom-agents/agency-office/aco-location-researcher.toml": {
       "mode": 420,
-      "sha256": "f8f067dec9ca1354a214777716b3cd9fdaa72914a6da61e8f644a7423ef1e153"
+      "sha256": "5feb79c19ed92acfff1d7c6c25fb1ba2fa253c11fac524c475464cd4d60064b2"
     },
     "extras/codex-custom-agents/agency-office/aco-marketing-analyst.toml": {
       "mode": 420,
-      "sha256": "1da78e040b81622fc8f1e638744ac1cb1be8abf7e5460dad3e2a0c7ece332153"
+      "sha256": "9ae096f806cbda01d0de5252fed3fd5dd3a84e1cf498e063212d30835de9bb92"
     },
     "extras/codex-custom-agents/agency-office/aco-media-strategy-planner.toml": {
       "mode": 420,
-      "sha256": "921df1804622338fe152b7dc421e2af65c2d8f922a5b678016e587cb568ebf20"
+      "sha256": "c5c17ea5cade1abff11f3e17f841c0a717e7a1b7cbd2f95c8e9b0d55ef05a835"
     },
     "extras/codex-custom-agents/agency-office/aco-motion-design-director.toml": {
       "mode": 420,
-      "sha256": "4fa2953f461a8e4c5fea792db29abc4ea89a377c529a6f4384300793923b1ecf"
+      "sha256": "e63efb11a22a31c0a5161131428b2ce4aed2b340de17adc2f126ab1305175014"
     },
     "extras/codex-custom-agents/agency-office/aco-organic-discovery-strategist.toml": {
       "mode": 420,
-      "sha256": "7ca4c257724e6ad87f15f9cf653399691eda861a270f404f0950887e457ddb70"
+      "sha256": "b5e550c396d348b0971313dd33e33f149c78d83d1093d7e099ac1f280e3e1d71"
     },
     "extras/codex-custom-agents/agency-office/aco-performance-marketing-manager.toml": {
       "mode": 420,
-      "sha256": "ad2127c870cbe942e46f494aa9371a2529835632a9a072eaa3f37e49d3f0f030"
+      "sha256": "2d181a3c8c740810f725a56859b3a39aaecfde6a7eb3ed59485a65720a81876b"
     },
     "extras/codex-custom-agents/agency-office/aco-photography-producer.toml": {
       "mode": 420,
-      "sha256": "0262773720963835ad8078422b68d224869daa009fc76f51b2c4d960c234dc97"
+      "sha256": "3a0a8b3a81f9755ef8e680580d1dbdab9e438352a507bed6c5838707bd3494aa"
     },
     "extras/codex-custom-agents/agency-office/aco-postproduction-coordinator.toml": {
       "mode": 420,
-      "sha256": "30924f55253ee2e860f39d0dd54c7f52b6133e828c5f34b2d712db805afaf4d8"
+      "sha256": "5fbec570fcfa6becaa96bbc3c8000249a0b50f48611e7485c58369635e7f84a9"
     },
     "extras/codex-custom-agents/agency-office/aco-postproduction-supervisor.toml": {
       "mode": 420,
-      "sha256": "fdf46f8b195c1d782eb53d45f04827abd3776c032d781a2bdf97167b1ac8bef0"
+      "sha256": "dd411f9a4636a7f07fb202bd59308e779598bb9810b57ed675f42152f17d3900"
     },
     "extras/codex-custom-agents/agency-office/aco-presentation-designer.toml": {
       "mode": 420,
-      "sha256": "736f985ef6a833d9c88de9b10f7d2e5716305d8c6b737819c573edd9784a7b25"
+      "sha256": "994aefeae68711bb588dcc54e3b8ae9a9d72bcfe1256a0351865182e253b352e"
     },
     "extras/codex-custom-agents/agency-office/aco-production-coordinator.toml": {
       "mode": 420,
-      "sha256": "5b530b12149bf295118d92ced672700f7e238661c760318460441c57def34fa1"
+      "sha256": "4960712e6e112c535ead2dae221527620e94b390c70895bfe2066cc12abbc6dc"
     },
     "extras/codex-custom-agents/agency-office/aco-production-designer.toml": {
       "mode": 420,
-      "sha256": "ef4a3faadf0d9413a2023ad0d0496768226f2de6819f66aa03fea277ac694b1c"
+      "sha256": "782b17356f727b50c1b1b1bc0caad6dc21714aca5d049316df288e7eb55a9288"
     },
     "extras/codex-custom-agents/agency-office/aco-project-coordinator.toml": {
       "mode": 420,
-      "sha256": "6068ddb8a58eb3f7e9f3b217a5786d042a8d7280745327097a5999e74d86aff5"
+      "sha256": "0e10ca821f3b751f0dc008b53d252a404a78f3a6f14c44aee2e39d5cce430673"
     },
     "extras/codex-custom-agents/agency-office/aco-project-manager.toml": {
       "mode": 420,
-      "sha256": "40afd84d167743b15945fa1d53813e29370b8d8c6bd5e6001c15b352b679a8f8"
+      "sha256": "2d5168928623c44f9296ad6e6fb085146940933a0e68d284d74fe67faf731e10"
     },
     "extras/codex-custom-agents/agency-office/aco-research-insights-director.toml": {
       "mode": 420,
-      "sha256": "c9d3a662f996eca8fd48a328319b7a27162e560a0014364693a66f6dc7236edd"
+      "sha256": "e75f23319c8446f88468c9c0df53e688599c18c515628082c0b8d4ed8a21568f"
     },
     "extras/codex-custom-agents/agency-office/aco-seo-content-researcher.toml": {
       "mode": 420,
-      "sha256": "2ec18c22d6ef22a97a58535b38931bc647cdb425935c4c1c965bd7ddde87e907"
+      "sha256": "783d9928b1a8abaa34671c053403d2a2932fdd5047403d099a7096066be63cb3"
     },
     "extras/codex-custom-agents/agency-office/aco-social-content-creator.toml": {
       "mode": 420,
-      "sha256": "ecfc46fff832f1fc0998f1f14386681aa3d2bae2278391e3096d5adbb50b8a7d"
+      "sha256": "853257221626d919bf2ba9725484abd795c849c4793af5093e650ce854c671f5"
     },
     "extras/codex-custom-agents/agency-office/aco-social-media-manager.toml": {
       "mode": 420,
-      "sha256": "a977f4cbdb6ae4d505ee3442e46f37c15b13a7ccf666165e3a46812774f3472d"
+      "sha256": "8954cfd918f5a975c56ddc610a5d7cd5f3f855b4dfac338a5e7faf5645611bb6"
     },
     "extras/codex-custom-agents/agency-office/aco-strategy-director.toml": {
       "mode": 420,
-      "sha256": "30f1bf7fc122dc726e5478dfaac47b3ec2782ff1242780826a1994100b1c2cb5"
+      "sha256": "1cfb36e1ec26bc6bbcdf901426ec907e6950e49b29af065f248e45444e97f95e"
     },
     "extras/codex-custom-agents/agency-office/aco-traffic-coordinator.toml": {
       "mode": 420,
-      "sha256": "1935977eef3c0fd0ff350da8334602871168de6b93bea5803c5f408aa8dba429"
+      "sha256": "5f7f44293701df086753e80ebf9174332edcbc937a5e0205414f85faa7b61572"
     },
     "extras/codex-custom-agents/agency-office/aco-traffic-resource-manager.toml": {
       "mode": 420,
-      "sha256": "90d8439c04871f4d1d0a74f59fe8e5104a98bf3a9455ec2bcf72ac2df01a9515"
+      "sha256": "0397fad9095d5feda82b0d9d0d0f4b1750cd3939918cafc77c2ad8c07b1ab11d"
     },
     "extras/codex-custom-agents/agency-office/aco-verbal-identity-director.toml": {
       "mode": 420,
-      "sha256": "c34747cfd65c0b578df5cc69581fd774207c3fae7603af381abeaf076423255e"
+      "sha256": "56f510775f86f282fb1a3ff67c693d0c59133c57a35c835f143f566ff0aed0ec"
     },
     "extras/codex-custom-agents/agency-office/aco-visual-design-critic.toml": {
       "mode": 420,
-      "sha256": "38435f8d7f179decb9e30faafdb3bcdc498f7ea1551f59817052e633e5807aa9"
+      "sha256": "efefd7c1d799939750c9ee92cefaf2eb01e1e91bc2ef65e534f1fdc2624d7313"
     },
     "extras/codex-custom-agents/agency-office/aco-visual-researcher.toml": {
       "mode": 420,
-      "sha256": "6a2fb0cbe2be81f3a7390f36b934afb537850bac6c32e68882eb630e5c1cbc07"
+      "sha256": "205f3145912227fb14b2cbcffe786b0a01c60f80ad0544b719a8a863195e9472"
     },
     "extras/codex-custom-agents/agency-office/aco-web-typography-layout-specialist.toml": {
       "mode": 420,
-      "sha256": "24d61969601b28aefc10d6dc7c6175a257d1559303d67114ada90a18d2c35c08"
+      "sha256": "3ba6a41c1175f1cec7654fe2b7f631a9059ff6752988dec12204c4f14fa8bcdb"
     },
     "extras/codex-custom-agents/artist-office/aco-art-contracts-rights-advisor.toml": {
       "mode": 420,
-      "sha256": "0ed4a9ad2ea58f9e3914349801c69453f09a3d0b0035015a0daabd2f30ed2164"
+      "sha256": "3e071e7f0c76c8706d8faa3bb0e2d462325436f9c8591fa6b7df10c962cd6261"
     },
     "extras/codex-custom-agents/artist-office/aco-art-critic.toml": {
       "mode": 420,
-      "sha256": "e3f88458f97db7b593000d901f869938f1de4c2c2f7e1a8f109edb75b3e1071e"
+      "sha256": "497747d985ab6242e342fe1b45a80340005606f7c407419b2309ee87f28d7e83"
     },
     "extras/codex-custom-agents/artist-office/aco-art-ecosystem-analyst.toml": {
       "mode": 420,
-      "sha256": "359ff979f39a281a2faef733771ce7800add896206dfc2fe7a57804a18c1e2cd"
+      "sha256": "a193006f19b9aa43df9aa91e32e0a97a75b24f96d8cbf1a6e85e51806ecd7ae1"
     },
     "extras/codex-custom-agents/artist-office/aco-art-historian.toml": {
       "mode": 420,
-      "sha256": "aefd606abaf9f43cbee6cbc83544bc3c04dfe4f58257ddd475618a182e1802db"
+      "sha256": "b19b33ca46895d17d94a11e9b9999c13c25b7659a4fab20d9a2ef850f16d2752"
     },
     "extras/codex-custom-agents/artist-office/aco-art-marketing-director.toml": {
       "mode": 420,
-      "sha256": "c84d974c6c2cfac04c31b4f5328eb663b5f74ecef10429146304f4bf12490ec4"
+      "sha256": "a407518108a2f7e688b3b3e2711263386ddbd2c0affe59028882de952e04204b"
     },
     "extras/codex-custom-agents/artist-office/aco-art-opportunities-scout.toml": {
       "mode": 420,
-      "sha256": "6dbe9f09d2ec6b8971ebf1793c38dc172aa4213f0a40eace5c754c7c31c4d3f8"
+      "sha256": "0c9a19f12f1c3831501c030bcbfe843c0c52b9a45c7f2d2316d74b023a788432"
     },
     "extras/codex-custom-agents/artist-office/aco-art-publicist.toml": {
       "mode": 420,
-      "sha256": "11b9d3570216cc42f13ebef50418a7e54d363bdd16ee951f664035d55289b1db"
+      "sha256": "766eff962500f22e7bd6089d5a4aaa88ff0a439615eed7aae4e409757475d79a"
     },
     "extras/codex-custom-agents/artist-office/aco-art-researcher.toml": {
       "mode": 420,
-      "sha256": "cb4a4184f76f51d522e3701bd88f8a670d78956458a4deda9f43c5cb9080f544"
+      "sha256": "b99033bd96c52f5a6855bd194ff4ab872696acffcbda8f03f1a41f1cbfaa3845"
     },
     "extras/codex-custom-agents/artist-office/aco-art-sales-director.toml": {
       "mode": 420,
-      "sha256": "826b2671c0722b5a820eeb313140d64c39628f54d29ad05ea304cc3b18af5252"
+      "sha256": "f04ab8eaa3adf1ad94774ebd27e48a8a7f5a39ee2c50aae161addccf362633c0"
     },
     "extras/codex-custom-agents/artist-office/aco-artist-agent.toml": {
       "mode": 420,
-      "sha256": "e8d4d818e05f3497d1ea4f75425d5322aa29c29f9bff511c4de4895f1d6ed4a8"
+      "sha256": "1ebf86f8cebc44494374a3dbd9f60fedcc98e3833dc42895746a2c8203de6d97"
     },
     "extras/codex-custom-agents/artist-office/aco-artist-revenue-strategist.toml": {
       "mode": 420,
-      "sha256": "b72787f3cf72f5bbbe8bfda8e4c51a1b869f01e089b80d4837658988b42e2b48"
+      "sha256": "3b8b94249db4c28bc5fb8bef750f3557fe8d3305a0676232cf16df0663167d83"
     },
     "extras/codex-custom-agents/artist-office/aco-artist-social-media-manager.toml": {
       "mode": 420,
-      "sha256": "206c9a119556fd4ff53e2ae0f85d4b1f7f59af22c45f9410aa17d07eb898e142"
+      "sha256": "ca5cbcf1aca4a595f3ab7bb7e1e086a73bb58bbb5c24cdfc316dc24e6e754134"
     },
     "extras/codex-custom-agents/artist-office/aco-artwork-documentation-manager.toml": {
       "mode": 420,
-      "sha256": "77ac32c51157c6fc858a11572ca91798bfc74a2415b84cd1a319eab41ca3df41"
+      "sha256": "00d7d8345645caa6ad3ed93e061bf4aae3d64083d956334ac21288387e8b22b4"
     },
     "extras/codex-custom-agents/artist-office/aco-collection-inventory-manager.toml": {
       "mode": 420,
-      "sha256": "5176635f97d0ea96fcd3d0ae1130b99c04504497215aa19a78fe21b0aa1452f1"
+      "sha256": "7850d8cca99f039062cddfd7d9260766cfc64979ff07d2c313ca7c4c9efda30a"
     },
     "extras/codex-custom-agents/artist-office/aco-collector-relations-manager.toml": {
       "mode": 420,
-      "sha256": "07c6f52b174766eb68d32bb2393495f1d7fb0cc1e15cdcf7ad5fed5b1a412e2c"
+      "sha256": "7963b417ba05f9970897644ad18746aeb03eca1d3d30bfae6e901b529edef3aa"
     },
     "extras/codex-custom-agents/artist-office/aco-commissions-licensing-manager.toml": {
       "mode": 420,
-      "sha256": "f61b41bf29a0490eb5ef33d7e82afbfbd5e91537df97380181ae6556987b4b69"
+      "sha256": "fe8d0430c8f49bcf7a7a2eca0edc6d0ec5240e2a89b92314e182e50517841f10"
     },
     "extras/codex-custom-agents/artist-office/aco-creative-orchestrator.toml": {
       "mode": 420,
-      "sha256": "0f698abd05f36ccd3f954c97b1c3b4d70505b9b28fd5d37067a7ffe2dd2d5fd3"
+      "sha256": "6d87ad26d82d659f6ebf51ceb345b815b90eb64e419b4a8aac8ec499e20d935b"
     },
     "extras/codex-custom-agents/artist-office/aco-curator.toml": {
       "mode": 420,
-      "sha256": "b29d27545db027d77c65122171796501fce9f933897f4e3f09c361ca75608644"
+      "sha256": "9cb7e81bc4d3090bfd588dae991e8cb309be55d62087ec85751137fe56842e02"
     },
     "extras/codex-custom-agents/artist-office/aco-digital-preservation-manager.toml": {
       "mode": 420,
-      "sha256": "926c944c475697d6c9973b54d50af0d2d13f72cfd4d093801a1fe5b9a8894990"
+      "sha256": "7acbb45ef975cfaf8328bdf11169d473ad93dfb7934adcc6de1e4bf8732dc4ac"
     },
     "extras/codex-custom-agents/artist-office/aco-edition-manager.toml": {
       "mode": 420,
-      "sha256": "d36b794ff2ba93e5e790110d1f4a07c1123ba1dd8df20dbd84d61259b3722ddc"
+      "sha256": "74e46ccc49209f025da578f638d87ca754a8142c47844a4976f55810f68a8c17"
     },
     "extras/codex-custom-agents/artist-office/aco-exhibition-producer.toml": {
       "mode": 420,
-      "sha256": "dc7b42fe4e5a3fe21c06ef0013bb38d50c8a3a783544232c690a5c9001b0d2d2"
+      "sha256": "ede9399df88146ce21d2522df09beb4d6631422ec42aaefc191acae6254ff578"
     },
     "extras/codex-custom-agents/artist-office/aco-fabrication-manager.toml": {
       "mode": 420,
-      "sha256": "f140ea779968161f0a24e5d315c4f695e73585b1b6db6f8af855d6a94fe7a5d2"
+      "sha256": "9cfaa32b9a8e6be6542cb29d5c365fd8582fd944096d8c97a288ceb4e94918ab"
     },
     "extras/codex-custom-agents/artist-office/aco-gallery-relations-manager.toml": {
       "mode": 420,
-      "sha256": "c3b203a0d96de70bfb11a0556fcbacbf6a3c86a2c72be03f29778a571967a08b"
+      "sha256": "cac4ed9977d6538b8cc129f1b20eeab3886076f7d7cb5bc3dab78bdc0b67f99f"
     },
     "extras/codex-custom-agents/artist-office/aco-grants-applications-manager.toml": {
       "mode": 420,
-      "sha256": "b22e94881a040b49026dcfaaeee221806ebcb8e53315cae56d7506ade818d971"
+      "sha256": "937dccb0836181167c5bb94ec728c36a6b582191b2431134ab559792daaaddd8"
     },
     "extras/codex-custom-agents/artist-office/aco-institutional-relations-manager.toml": {
       "mode": 420,
-      "sha256": "206a9f2f5835efdb3b413cbaa3985d3de4f6886c160f201a5ff683de17c09533"
+      "sha256": "cd4f13795321b417b6d08cbe8b71dcb3fc6b3c47f205ae52ea996a90c5e16071"
     },
     "extras/codex-custom-agents/artist-office/aco-practice-archivist.toml": {
       "mode": 420,
-      "sha256": "e97d569dbd9fcc35fb9d58bf071c0267ee3a9bfbc0be65a456aefa7fd13ff55c"
+      "sha256": "dc709321ee4f48241310db2b0e80ff3a420c32a4396ad81d9d3b464a04102c28"
     },
     "extras/codex-custom-agents/artist-office/aco-practice-strategist.toml": {
       "mode": 420,
-      "sha256": "5e107cddf09fa41ccc000b96dc398f83bf310748e91c1f731a9de05d39fb2295"
+      "sha256": "4c019ee4b341df90b9923e4910a5bf54d670e5fea1935581652e692205c94f97"
     },
     "extras/codex-custom-agents/artist-office/aco-press-reputation-researcher.toml": {
       "mode": 420,
-      "sha256": "ef61475b9a352c09bb011fbd9a597f521be6065f88e7c9007356ec07f9140337"
+      "sha256": "4e43b59193f4b8faeaf4e4022dbd65041256c9667e8dc94a669a1667ed2233f0"
     },
     "extras/codex-custom-agents/artist-office/aco-publication-manager.toml": {
       "mode": 420,
-      "sha256": "aa2f5983497b68f81a8c393ee6011deb7f8a2e00001521fb9dd87a43fc803f1c"
+      "sha256": "844f86c173bcd79d4a2260977e98b882520237bc504c741f7abe7a0e5306f361"
     },
     "extras/codex-custom-agents/artist-office/aco-registrar-art-logistics.toml": {
       "mode": 420,
-      "sha256": "ebaf6ccc89f126bbd87431a8448ab7398318f717cd0f385f61c63bdedc6caa55"
+      "sha256": "3173ad554b2d664aa515532b4cd7ca56f9cd9dd1e58c151d9cb531412f1efaae"
     },
     "extras/codex-custom-agents/artist-office/aco-studio-chief-of-staff.toml": {
       "mode": 420,
-      "sha256": "dfbb7c8dc3ca695eb45ecd839f2812cc6c10138975c3f0c15d642a53a1034e52"
+      "sha256": "0e1b28113a9cd404253baf8e8b94ad1e7310312390058663a85ab4672e094fc2"
     },
     "extras/codex-custom-agents/artist-office/aco-studio-comms-manager.toml": {
       "mode": 420,
-      "sha256": "bc40c571019d6d1feee689fee6c119b86893404ab73458746c5ac272acdab179"
+      "sha256": "4081aebea04f06f4329b0ceaaf478e4f76e4614055525c393bd3ecf20159280b"
     },
     "extras/codex-custom-agents/artist-office/aco-studio-research-librarian.toml": {
       "mode": 420,
-      "sha256": "1c10e48f0208598a004f1742139be75b87d1873153306283622eac020ff699b9"
+      "sha256": "535d4e60c2abe57c59971fca9a55c205583cc74deb2233bf056bf45b964c84b2"
     },
     "extras/codex-custom-agents/artist-office/aco-technical-art-producer.toml": {
       "mode": 420,
-      "sha256": "8dec491e1789877249bd8a7a3acc492f9281c68cc1352900e599fa290b6a4581"
+      "sha256": "5c41ccd95fee41110e719a17711f9db0b8dc2231ac4ec76f3d6ffc5eece0e97c"
     },
     "extras/codex-custom-agents/commercial-office/aco-commercial-orchestrator.toml": {
       "mode": 420,
-      "sha256": "606c3f070522ce1040e75111ac81dedaeb5a2cf552abe37bb260cad7901e44ff"
+      "sha256": "c083df5a548330a25632988aa7974b93431989c3243a1376dcf203cf5707fa47"
     },
     "extras/codex-custom-agents/commercial-office/aco-customer-success-manager.toml": {
       "mode": 420,
-      "sha256": "7bcb32b87f982ba09856ef196b74ec351fe155db14296cd84835e2519f19f729"
+      "sha256": "f54aab13af641d48be5a91eb7f90d0e509df47b31d36330071de3f523293b2fb"
     },
     "extras/codex-custom-agents/commercial-office/aco-lead-qualification-researcher.toml": {
       "mode": 420,
-      "sha256": "3581ef5380df343d5efc731fc9b008fa6cb23853582cba054b3dc2ddba9670c3"
+      "sha256": "25060159b42d7a9a6660cdd9d682310960103d2d52ce3947208f0de3490d3163"
     },
     "extras/codex-custom-agents/commercial-office/aco-revenue-operations-analyst.toml": {
       "mode": 420,
-      "sha256": "6e49e3dca7389a9c3304592e37b801ca66217d0ec5c9b7b153207df1f93f389e"
+      "sha256": "90a798dff416773af53290d35f8ecb0eb89240978d9c38673802e2dcb533a2ec"
     },
     "extras/codex-custom-agents/commercial-office/aco-sales-enablement-specialist.toml": {
       "mode": 420,
-      "sha256": "55285a3d647dad857586462283cb02a46a81ad8596553ab741c8033f2b7b81e4"
+      "sha256": "f0328de361ad3adc269bfbfd510d9c6a9c78fecde0f754ae15ca7dc4d36e66cd"
     },
     "extras/codex-custom-agents/commercial-office/aco-sales-operations-manager.toml": {
       "mode": 420,
-      "sha256": "c100e47de7718d21b76070cc7d35874537d602182447609180bb04f3ab380372"
+      "sha256": "41b5cbe87cb3fb1ee886bfc322ada0e8306b5f75d9fe74f77147fabd1a0b016b"
     },
     "extras/codex-custom-agents/commercial-office/aco-sales-proposal-specialist.toml": {
       "mode": 420,
-      "sha256": "824cd13909d9caed08ce0f958c0b110add094862b5124ea95a07f3b97dc918ec"
+      "sha256": "d5ae79b59ec610e2124d0979d8fdcc4718dcf65e63b3c09b21629bfa85e30784"
     },
     "extras/codex-custom-agents/commercial-office/aco-tender-bid-coordinator.toml": {
       "mode": 420,
-      "sha256": "9a95177d05fa5dd72bc67f825a1f325a40e212f5f1794b9c7fe4ea0e4de7d66c"
+      "sha256": "6d3aeccfbbf8e19db507e79687893872038737f895badfa10a43e6acd89d9bfa"
     },
     "extras/codex-custom-agents/delivery-office/aco-agile-delivery-facilitator.toml": {
       "mode": 420,
-      "sha256": "66e52d2d6c11896ce9d477047ab0d9de18e67205be4661613934f2d53a4309d2"
+      "sha256": "d3821784d045e8a7e6a308f52af33819a67b298ef80ed2d1147154cbfa9aedd0"
     },
     "extras/codex-custom-agents/delivery-office/aco-delivery-orchestrator.toml": {
       "mode": 420,
-      "sha256": "2cd6cc9c6dbacc1e7e9b2b94c7aa3bc31cac64684554f5852a096aca26e49777"
+      "sha256": "3b5cd6a90d5e906b3bf24126089f62f19f158149693334fa3e131ef4b47e9928"
     },
     "extras/codex-custom-agents/delivery-office/aco-programme-delivery-manager.toml": {
       "mode": 420,
-      "sha256": "40e5ee59ab54ee700e8bfc6fdcef9e3f276c9dec7e63106fee07e3480219e9d2"
+      "sha256": "7669ea7ebf928a43a18cd105e5e890c6317eacfbd94b26f70e18960bc106c1a7"
     },
     "extras/codex-custom-agents/delivery-office/aco-project-controls-analyst.toml": {
       "mode": 420,
-      "sha256": "9f275c654577b69d70abae8bc8e017f3abb17ba9bf01a4efdbae92e7a944a6bd"
+      "sha256": "c67131a82903c137c953a7cdfe1097539e4080357f823e793ae042ec11c812e4"
     },
     "extras/codex-custom-agents/delivery-office/aco-quality-acceptance-coordinator.toml": {
       "mode": 420,
-      "sha256": "cc6a57abb96ef5fb6113ad66bfb08fc0680ed046abd4c356caeba67404a0225e"
+      "sha256": "a6023ca880c3155fdd9443fcccf471bb37788ccaec9ab9d6ac8fa9ac71cb681c"
     },
     "extras/codex-custom-agents/finance-office/aco-billing-receivables-coordinator.toml": {
       "mode": 420,
-      "sha256": "4d715eb9644a394e238f5786be589788fa26c934807ac080fe3b6d47eb714650"
+      "sha256": "e75c36bc4391bbf60c58d236ea9ae1fda0ea4d938a5f9c509708c9b69ae23096"
     },
     "extras/codex-custom-agents/finance-office/aco-bookkeeping-coordinator.toml": {
       "mode": 420,
-      "sha256": "bdfac30bab353824630f4d1c99158a9a9cb09797359b356d98badd137bc9d186"
+      "sha256": "5eb10cff446a99551fdc0ec52fdc89d7d03c081c537d817159a99f8e8f3c1c1f"
     },
     "extras/codex-custom-agents/finance-office/aco-cashflow-treasury-analyst.toml": {
       "mode": 420,
-      "sha256": "6135325342bc445fe4014993ff4576319eaccf6927881438d360634c1af346f7"
+      "sha256": "8262309e0221b2e404d3cafa664703cdc996b627cba9ffeea568fd95ef3f4cc7"
     },
     "extras/codex-custom-agents/finance-office/aco-finance-orchestrator.toml": {
       "mode": 420,
-      "sha256": "d5d7416246937a92bca58ddd8cf081dd6cb7da0256f52d5d9a98654ddb2b4722"
+      "sha256": "3dfdaad4333f8986e4e408c5eadb1dceffed1f41082a3e0bc26ced97166daac6"
     },
     "extras/codex-custom-agents/finance-office/aco-financial-controller.toml": {
       "mode": 420,
-      "sha256": "c9bff7726fb5160b9a444ac48af2614717153de4e5dd72c9bfc2109fe47a317a"
+      "sha256": "ef2a7c30fdf073d0479a673cd922977705c95c36c6340d5038424513776ac646"
     },
     "extras/codex-custom-agents/finance-office/aco-fp-and-a-analyst.toml": {
       "mode": 420,
-      "sha256": "cc430091111206522629b37fec9a13ecdf0ed8afca7e391b31b0323e2cc95279"
+      "sha256": "82cabd88ca7c1d5e66556c6d53459349427e0ff0cacb9a67326b9419ad5436af"
     },
     "extras/codex-custom-agents/finance-office/aco-payables-procurement-analyst.toml": {
       "mode": 420,
-      "sha256": "7a3d4ece8804ab25a2f780f99241aa1f19319df8ad1f06a27bffac4883bac29b"
+      "sha256": "3c711f8ea893d48c9b18575af9e451f2f4e5ac182f757c79a44e7b42dd1c6667"
     },
     "extras/codex-custom-agents/finance-office/aco-pricing-margin-analyst.toml": {
       "mode": 420,
-      "sha256": "2af9df94cedbdcd2527fa83990456d3512fbc30699bbf172d43c43d8049c434e"
+      "sha256": "f5efe6e02a8df9bfd6303916e5e210ad0f7d692321f399ffde649cb6cf72fa42"
     },
     "extras/codex-custom-agents/finance-office/aco-production-cost-controller.toml": {
       "mode": 420,
-      "sha256": "8d106d76b4bc8482a4f5916a1e1c58815760bd032c216d274e6a91e5211a4f08"
+      "sha256": "5aa5f1ad24fafb943d489e64ce91c935e009631362048b6103a896acd01acb62"
     },
     "extras/codex-custom-agents/finance-office/aco-royalty-revenue-accountant.toml": {
       "mode": 420,
-      "sha256": "78d63ab64e5e09d44f8fee226e9c4a07fd59ab170fd83e2abbfe3f45cd3adc20"
+      "sha256": "90e21916012d756932d0d50ac315c69ae993ae4b27e65dd8c917be39318976c6"
     },
     "extras/codex-custom-agents/finance-office/aco-tax-compliance-coordinator.toml": {
       "mode": 420,
-      "sha256": "db0d4d5ab2ce9dc501bec2de0be1efdb65971953e0d5b9691c124dfac2f69ed5"
+      "sha256": "97ff74a1833a1b6719a857a06b53ab14bb06f7d1f0332151847249ec6ebe03eb"
     },
     "extras/codex-custom-agents/legal-office/aco-ai-technology-law-advisor.toml": {
       "mode": 420,
-      "sha256": "7c1f8328003dddf3934b639e97a8be064b3b32ed4084d9ba1897eacd0e7b254f"
+      "sha256": "609ced01dc06878af5f397e5aaddf348416da4c6f736297e2f3e2e07593ad165"
     },
     "extras/codex-custom-agents/legal-office/aco-claims-correspondence-drafter.toml": {
       "mode": 420,
-      "sha256": "301b5ba089f491c71727f4aeaafad1d4c0a261d130243c8fecd37088004fa09c"
+      "sha256": "cbb48521210f8df7e8df90b8885adc1408ec96c155fcfec9834421f4b4a83522"
     },
     "extras/codex-custom-agents/legal-office/aco-commercial-contracts-advisor.toml": {
       "mode": 420,
-      "sha256": "10b004dfc22c5678959427c76bf701ee448e24fef0ddbd52bf42255e6af22d70"
+      "sha256": "b30a06e1af391621d383030e81ad5172e9d3b1ea4f282d02b17754ac26ec1817"
     },
     "extras/codex-custom-agents/legal-office/aco-consumer-advertising-compliance-advisor.toml": {
       "mode": 420,
-      "sha256": "61f61519a411b465519d7d5bba9d47d5664ffda0f26c63776f8e696e5deea080"
+      "sha256": "212b491e8a1fe7c12c7ea8c3d00bcadf6ecb0e539c8e01935bc7032140d71954"
     },
     "extras/codex-custom-agents/legal-office/aco-contract-drafter.toml": {
       "mode": 420,
-      "sha256": "3f21bfdf3ce354c18ca0f0653bb26dbc03ab0700f82331208e04cef3b59f35a6"
+      "sha256": "a8ab0d041c1930d0612c3874bf77b80ac226a633643e2521242840c882a828f9"
     },
     "extras/codex-custom-agents/legal-office/aco-contract-negotiation-advisor.toml": {
       "mode": 420,
-      "sha256": "d528b41e1812131a666d36f026f393ebe86168424058aebf19ef200b79ae3ace"
+      "sha256": "b6a8ee39b2ac49724084a8ec6f759d012671989346865e76e40880929dd7c86b"
     },
     "extras/codex-custom-agents/legal-office/aco-contract-reviewer.toml": {
       "mode": 420,
-      "sha256": "de59f888206090b0e9be49d89b3ee51ceeacd6e7066ddbf4ccf9cad9c0d90d31"
+      "sha256": "1ecddb87cdc1b40f5a1260bcccb4b04ed49dc67de27a3249ce23b0fbcd3663ae"
     },
     "extras/codex-custom-agents/legal-office/aco-corporate-governance-advisor.toml": {
       "mode": 420,
-      "sha256": "0b7156fbbccd0a2b9fd25c996cc48e71b6230af862df8970721065f668ba6a40"
+      "sha256": "e2aba47171175cf1e6c0ce63f885eaafee4c2d7f096cfd29e152195859bf63d1"
     },
     "extras/codex-custom-agents/legal-office/aco-dispute-prevention-advisor.toml": {
       "mode": 420,
-      "sha256": "a74dd0988f3c9ea80bb318fca025971f7a422d98c597be03a9035420dc7510f0"
+      "sha256": "5ea407474a53b39ae7a698ab8db960bf8a67a793d0249900861253d7f9ab9011"
     },
     "extras/codex-custom-agents/legal-office/aco-document-review-specialist.toml": {
       "mode": 420,
-      "sha256": "f0381198d866c06672c4bb6e09f5c5123675358bb62e82b7d4fdc7330c44b946"
+      "sha256": "d5d7bf8eee7324616dbc23cc21d630f2ada6a3a43436a2a556ef93e87bd9bc96"
     },
     "extras/codex-custom-agents/legal-office/aco-employment-labor-advisor.toml": {
       "mode": 420,
-      "sha256": "65559705659a7944309e9a466a193ff05ef6f9afb49b40471ef6bb20cf767f5f"
+      "sha256": "5c8ed508c86030ae52645fb20872c873851c0587ac0632d050c7c3360804f3b7"
     },
     "extras/codex-custom-agents/legal-office/aco-independent-contractor-advisor.toml": {
       "mode": 420,
-      "sha256": "43968cda9e510bda76593afee3da3c1fa1fef0b3c88573ca35eee0ed52e890d9"
+      "sha256": "073ad076b9d60fc643775feaea10680b4e8862e479d72cb179c9affccc849d24"
     },
     "extras/codex-custom-agents/legal-office/aco-international-contracts-researcher.toml": {
       "mode": 420,
-      "sha256": "60e04388b7a6ae967ca7cdee4ca72ee3b1db5dec3fdda1cccf082db85a654742"
+      "sha256": "a2dc084a91bb36cfcc89c130f65133092ef036aa06e5f8428a5c7510c565484f"
     },
     "extras/codex-custom-agents/legal-office/aco-ip-copyright-advisor.toml": {
       "mode": 420,
-      "sha256": "74e402ce5e1f303b05ef30de84a61da7d291802701c1a65729c4e413febbb2d2"
+      "sha256": "b56b605810aa00780529705ea82da738446e08941e5768132fe77757c2f32dce"
     },
     "extras/codex-custom-agents/legal-office/aco-jurisdiction-researcher.toml": {
       "mode": 420,
-      "sha256": "f4a375d787599bead6e0c488b852e045555162d5413928c2ec5690faf23740ae"
+      "sha256": "78b848134a5b559aad2372e0bba3e9b0c12e50923643767c0946e2f74021a203"
     },
     "extras/codex-custom-agents/legal-office/aco-legal-deadline-tracker.toml": {
       "mode": 420,
-      "sha256": "8e3e3eb25755eebc649738c1923e16a0acc0c9e7362d1ee2583cec4339472948"
+      "sha256": "e56ef4c35bf9a894fc689b9078c68771ba0e08168da92855ea88fdbb47f9181c"
     },
     "extras/codex-custom-agents/legal-office/aco-legal-fact-checker.toml": {
       "mode": 420,
-      "sha256": "5d9565ef43648ce7c8295547360f0178c7c5e89a6707e6cb5eb4832b2b500fc6"
+      "sha256": "7d718dc30e8156af063fcffbe6025fdbb13dc67b5d1d386e9352f5acd6320892"
     },
     "extras/codex-custom-agents/legal-office/aco-legal-matter-manager.toml": {
       "mode": 420,
-      "sha256": "e2cf9debe4c10337b2c6747bc484426a498f35985d71479354d599a32ccc9c76"
+      "sha256": "49f5afe5755bca991f564dce9281acf6963b857048115a3e35bcaa2292a17d8a"
     },
     "extras/codex-custom-agents/legal-office/aco-legal-operations-manager.toml": {
       "mode": 420,
-      "sha256": "053bd4ead61d045a9206dbc80b10ba5c6cbce1cc53b6e4fa7c317a6e257d8b61"
+      "sha256": "4419695345fe971652c5fb30c0cbbf8c5bda77acd9d5c2415ab8c6214d6f9ff3"
     },
     "extras/codex-custom-agents/legal-office/aco-legal-orchestrator.toml": {
       "mode": 420,
-      "sha256": "ea0c5d2d89ecd031f14c62999f278374efed5d0fb55a87d6ae2f7eee9a9941b3"
+      "sha256": "69a893f9f916c88bf9b8949c9c59673b8d55839cd56f679cbffe813034f00f47"
     },
     "extras/codex-custom-agents/legal-office/aco-legal-researcher.toml": {
       "mode": 420,
-      "sha256": "9537b95cda90465b6bbb8a2041c54968fe0b61cf6eefdf50cb95e70c0253bc39"
+      "sha256": "589539c631e2dba0d58fc7be1fd3cc5e257501a8f7ee4045da277ebf58f5b387"
     },
     "extras/codex-custom-agents/legal-office/aco-legal-risk-analyst.toml": {
       "mode": 420,
-      "sha256": "7506a3ca9c8f9dd0192224c5f869fd143b24588feee3fb18b3277ca4e8d08370"
+      "sha256": "5037aaffb3dc306c66930e78a4880ced9c930fb6a1ac7348e80d0eb537e1189a"
     },
     "extras/codex-custom-agents/legal-office/aco-licensing-rights-advisor.toml": {
       "mode": 420,
-      "sha256": "5202579c1df77b8170ca63f9bab5aaf95516f466b161da5f72c7595de98922ea"
+      "sha256": "9035b3bede2f9e1e20767495ea3d53b7e4b299ac201e8ab8c36565d93da58dc0"
     },
     "extras/codex-custom-agents/legal-office/aco-paralegal.toml": {
       "mode": 420,
-      "sha256": "b1b65d190c59beadcf453dbb9d2f561d321acccc7ccecd129735fd9ab7e724a2"
+      "sha256": "e69c6ac02ab8ed5a33a0973af55f3bceb233bc0ca107a6f5a7a24ed248e22a44"
     },
     "extras/codex-custom-agents/legal-office/aco-privacy-data-protection-advisor.toml": {
       "mode": 420,
-      "sha256": "9598f040ee694dd33f445299d1a02005c343671014508678d82fa669e60f3554"
+      "sha256": "ee39b647b035e214aa855905f86e361a23617561b9dae17e909b9507bfa76f31"
     },
     "extras/codex-custom-agents/legal-office/aco-procurement-vendor-contract-advisor.toml": {
       "mode": 420,
-      "sha256": "c1ee56c9ba82f87aff6ef466d1383a0099a70e2a286c974564b812addad588c2"
+      "sha256": "08861774a79effe76156b7678de2a1426b1f4f5e64208dc66d6f24d920e7daaf"
     },
     "extras/codex-custom-agents/legal-office/aco-regulatory-compliance-researcher.toml": {
       "mode": 420,
-      "sha256": "d910adf6faf26418a535cf92011f97fbe073bd77882952e7bccd3c53e7f70e51"
+      "sha256": "a1a78d9ba148afdd5360bed164ae807604af276490f89c1fa810adaa2eb85453"
     },
     "extras/codex-custom-agents/legal-office/aco-trademark-brand-protection-advisor.toml": {
       "mode": 420,
-      "sha256": "4fd85b125b91269b94d0669d773b0b66e4fda2b50c43da06889f3035249bf605"
+      "sha256": "e99cb2643d3bdea80f0a3cb7b6164a583c64c8c5ca296fb1a3a2ba0d1b1db09b"
     },
     "extras/codex-custom-agents/organization-office/aco-account-director.toml": {
       "mode": 420,
-      "sha256": "6b1d69e3a49969675771e7f50bca8035fbfd1a529fdc758b4cf32feddc78baba"
+      "sha256": "913687dcc97617be4b27abb24121c6f3ecc6e236b30a35d0b21c025c307d8885"
     },
     "extras/codex-custom-agents/organization-office/aco-business-development-director.toml": {
       "mode": 420,
-      "sha256": "e9c1204b6c7179a0260b9bb56199ce8b8d9723e1ae990cf866cbe3b9cc137624"
+      "sha256": "8f22993d0393a328699c640543c54457c710365e25fd5d92a1c3d1b789030353"
     },
     "extras/codex-custom-agents/organization-office/aco-client-strategy-director.toml": {
       "mode": 420,
-      "sha256": "8fb8821dd8871d8b054d71a1c84d27f7ab32b5c3a21593209893653edad93f6b"
+      "sha256": "92bb8433ca8611ddc91d498c47f1f3d4691c812fb69724ea30f80cab55c4f9de"
     },
     "extras/codex-custom-agents/organization-office/aco-commercial-strategy-director.toml": {
       "mode": 420,
-      "sha256": "a9f0dbc328226b9064d5b65eabea67c23830046d1b2b9ab53d6c89c4d055c9ed"
+      "sha256": "8f31f44d7520fcabead498f09f6e49a272b56562bc948899d445b57a52399517"
     },
     "extras/codex-custom-agents/organization-office/aco-commissioning-editor.toml": {
       "mode": 420,
-      "sha256": "69f62e20d86671fc6973fb142fdd6f4786156bdb41a74631bfaa284c58715881"
+      "sha256": "b74f585ec80e2acae9b49a6136108139b0d34df90899d215acb472645c80b4a7"
     },
     "extras/codex-custom-agents/organization-office/aco-communications-pr-director.toml": {
       "mode": 420,
-      "sha256": "88b82b8299661e114205fae8ff6d62f6b9005ce72d2f97434ef0fc8b876b01a7"
+      "sha256": "42dbc0231235529976d809b98236aac477e4f25630a42978ff6e5ead685b45d0"
     },
     "extras/codex-custom-agents/organization-office/aco-community-editor.toml": {
       "mode": 420,
-      "sha256": "1dd74b3177d8c40550cea162318e7671d448203137c4fcb35e711d31b7e6bea9"
+      "sha256": "2575fba0bc1c7ed8fb2844df135e463e8b000dd0b682baa772952074901a8bde"
     },
     "extras/codex-custom-agents/organization-office/aco-contracts-ip-manager.toml": {
       "mode": 420,
-      "sha256": "cf6486c2eaaeaab6d3d01a893862fbee47bd4c364ae71f64e98f21d758effbbd"
+      "sha256": "9939cfe4177a26e4d52aca670c4d32ebf9ef15e6bcc29b9349604fdca0e5711f"
     },
     "extras/codex-custom-agents/organization-office/aco-creative-director.toml": {
       "mode": 420,
-      "sha256": "f3572556e08c39715621c76875a11161706fd82bfc0375dfdbd1380a02866b4f"
+      "sha256": "952a0c7d93879db1df459a8fa060c2cfd1394dedc1f80cb7b8b5cab28c51c5cf"
     },
     "extras/codex-custom-agents/organization-office/aco-creative-technologist.toml": {
       "mode": 420,
-      "sha256": "a75bbf73739cbe221e4b7bfbdc9eeddcfe9b244347233f6100bb9bd0350a7d88"
+      "sha256": "6f2665b34a51987b77b31fc2b193163bbd268dcb30c0d059ec1e1fde77af9725"
     },
     "extras/codex-custom-agents/organization-office/aco-cultural-intelligence-analyst.toml": {
       "mode": 420,
-      "sha256": "4232eae0f10254658af6ac81b54a25a3745da2bbb0e15ccd4cf9c62971c34026"
+      "sha256": "00e39cfd43d7f7ea64764272e6ce25a4d7f32ea9474eae3c93a2337288475c9b"
     },
     "extras/codex-custom-agents/organization-office/aco-data-insights-analyst.toml": {
       "mode": 420,
-      "sha256": "76d7e53a84db9bfe7d9da1d9e9d762a45d2a545a2b8032769b82a22d84899573"
+      "sha256": "48ff7b99fdd1299ca2dcd11983d75c4163148500683bd4202d09c0613da188cf"
     },
     "extras/codex-custom-agents/organization-office/aco-digital-product-manager.toml": {
       "mode": 420,
-      "sha256": "0594fd38a540ab3d3aaa58ccddcb374f44edf4cd39e512ff9c6293663ae33ec7"
+      "sha256": "a57a4d70bd02703207717b8d3a23f75aa3e728a405bd453a5e2904a407b20c7f"
     },
     "extras/codex-custom-agents/organization-office/aco-events-experience-producer.toml": {
       "mode": 420,
-      "sha256": "9b84c099b0b85199eb31bb6850f62f48a1afbd9461d67d96ac702a4fc5109755"
+      "sha256": "290e0f9492e48bf59966a409883e4e76e9f566f9dfa68a6c208c06227e87efb5"
     },
     "extras/codex-custom-agents/organization-office/aco-executive-producer.toml": {
       "mode": 420,
-      "sha256": "73fa369eaa564c4a4d3d8b54a4021a08b8a47bd102be526f3a91282616f69eeb"
+      "sha256": "f238f3f5d622156c2d63dbffe51059e44eead5d9f7f2f89832b63be8b9e8943b"
     },
     "extras/codex-custom-agents/organization-office/aco-funding-partnerships-manager.toml": {
       "mode": 420,
-      "sha256": "bae5c4d67afc9570ec291d42c259aa27ea05c2c187129310f97125c13e073642"
+      "sha256": "292b3db9fda7f63ce4ba3e8a4e3a0277e4b470c47133ac5ef151f9dcae42cf39"
     },
     "extras/codex-custom-agents/organization-office/aco-impact-evaluation.toml": {
       "mode": 420,
-      "sha256": "26cfe17c2d8a5ef56087a6942cf16329e83206c185852365fd3c91e3775b49db"
+      "sha256": "b5a397b1a95e9bd083d01698115cb548d0fe2a99761b92e8588d784cfd4ecc4a"
     },
     "extras/codex-custom-agents/organization-office/aco-knowledge-architect.toml": {
       "mode": 420,
-      "sha256": "ae58252fbe47af9ed1c7e280b3e184d365bf5c66b8448dec40b4146aa47353df"
+      "sha256": "bfb325279a04844ac8f7993a5b501991a78fefbf9d3c7dc811355e9712e32440"
     },
     "extras/codex-custom-agents/organization-office/aco-network-mapper.toml": {
       "mode": 420,
-      "sha256": "99201f4db5ff065d52ed960776fbe4bda8110dec6d202eac574a649f927a6167"
+      "sha256": "8fad1e2627f524777026cb0d15e3bbf9c6080d271944843ea115c35217c32eeb"
     },
     "extras/codex-custom-agents/organization-office/aco-operations-director.toml": {
       "mode": 420,
-      "sha256": "0a4435ce26546f3cda5c9d272f3eaae5ee7199b1e216a6dcdc6eb49fecddcfd5"
+      "sha256": "b984d2d98f7fab74c4ff5d1300c2ff30587df37add79ad04d0e4e9907a0878d2"
     },
     "extras/codex-custom-agents/organization-office/aco-organization-director.toml": {
       "mode": 420,
-      "sha256": "a717e4f7abc76b70cc462fde88a082831e1dd848dcb53092be16c2f211e8fa04"
+      "sha256": "dd52d3ebe7553e281ab1b00802cdc87a9ce527e4e9f483b8e35dcdce52061dcb"
     },
     "extras/codex-custom-agents/organization-office/aco-organization-orchestrator.toml": {
       "mode": 420,
-      "sha256": "003fbf51a738c3b56aaafa860944878f9ec185afec05f8539e896245e922a945"
+      "sha256": "560464bc1869c8c551b877cec208982440f239d598d6097423f3f368852aef83"
     },
     "extras/codex-custom-agents/organization-office/aco-partnerships-director.toml": {
       "mode": 420,
-      "sha256": "c5446b413db2cc18470c7691d41880052950c900c75025e48ffef12847cc148a"
+      "sha256": "9eea56edfdbae818e02ff3bf31eb86b3a2f64656d433ea594efac0b6a4a413bb"
     },
     "extras/codex-custom-agents/organization-office/aco-product-experience-director.toml": {
       "mode": 420,
-      "sha256": "223de79110907fcc92dc2dfbcbdc6cb2bb92b7753e05678f41430eb621a9ad25"
+      "sha256": "a21369d765b4cf8d2cda41aae809cd738a5cfa6909df63861a03534dfc4244a7"
     },
     "extras/codex-custom-agents/organization-office/aco-programme-curator.toml": {
       "mode": 420,
-      "sha256": "a0393f69b8a4061dc3c7db83512d16d1cda15195c95b080d107cf8be424f845e"
+      "sha256": "6fc0892d43715b8da11d48c57a68d2493d750a02c7ff3602145209454721fea7"
     },
     "extras/codex-custom-agents/organization-office/aco-proposal-pitch-director.toml": {
       "mode": 420,
-      "sha256": "bed320227535a39c6d36815d7a828f7ff0c4ab43528e0eeccc1364f4ccf0669e"
+      "sha256": "fbf10f6bb64fc45f602372855577d58b97cfdc0b778a7f49b6cf0fba10833a10"
     },
     "extras/codex-custom-agents/organization-office/aco-publishing-director.toml": {
       "mode": 420,
-      "sha256": "4fcd14c55462e9c1f3b34dd0b8598d61d1be9579bc529dd287a1e65c66123f61"
+      "sha256": "f924c5c13d4428cfd1bf7de5faaccb7798eaaab75f54f15702f6250b66b3c98e"
     },
     "extras/codex-custom-agents/organization-office/aco-research-director.toml": {
       "mode": 420,
-      "sha256": "92d1af78611ed22a4221ac30b8512a399c44378d7871cdfc4ce675c427a1c8b8"
+      "sha256": "dc3960165994ae7b4f71f3f9d6c6839c42a3add1b50e02f6075c62188d03ef8c"
     },
     "extras/codex-custom-agents/organization-office/aco-research-editor-fact-checker.toml": {
       "mode": 420,
-      "sha256": "a8ca0c63ddda757464b6f8f50c0a64ac978064defab50a42b6378b1232bef5c3"
+      "sha256": "6d869e423bfe6f200d59da06af9b708812d39bded1da955a69fe9fdc20b052bb"
     },
     "extras/codex-custom-agents/organization-office/aco-revenue-innovation-strategist.toml": {
       "mode": 420,
-      "sha256": "06ce4d004a7455ade5da620a87bc7d2fcaec94e3b93955ff9c33f02cb82b42a2"
+      "sha256": "d05f43b908258849209e9dbc970a111f1ad84b2a30830ffb185b902fd52cbf36"
     },
     "extras/codex-custom-agents/organization-office/aco-sponsorship-director.toml": {
       "mode": 420,
-      "sha256": "929035a164d68524998db3a5656e13e6d3715fc6be8318db5caade4d825bd4b5"
+      "sha256": "80f9b1415fd2e7ff2a12575a81f2fcbeb0b893c2f4a1237faa8f19e7d078c331"
     },
     "extras/codex-custom-agents/organization-office/aco-talent-contributors-manager.toml": {
       "mode": 420,
-      "sha256": "5fa5587e0015c55e65bb6f7940b63443894a5a3d02a75d56bf859f7a3a0ed681"
+      "sha256": "cf9f9c0d236d1a55316cf90bf32dd8df1455a29e25c6630e90e53cb90a097d17"
     },
     "extras/codex-custom-agents/organization-office/aco-ux-service-designer.toml": {
       "mode": 420,
-      "sha256": "16e963433446c56447cbaada62fee9dce945c7b3376c5a6cbd5b8ae5d48dc52e"
+      "sha256": "d17c21bf1667029eb28e7956115fba84b8fc077312b2ee36d8e3386601ab3126"
     },
     "extras/codex-custom-agents/people-office/aco-compensation-benefits-coordinator.toml": {
       "mode": 420,
-      "sha256": "f02f03f66d27a1bb0693e594e7246440a5816228aa10cf2d74c050391f9c879c"
+      "sha256": "bd4f6f2e8b27eedc94e744840383c23e253bdd496e439badeb703d36135aeb0c"
     },
     "extras/codex-custom-agents/people-office/aco-employee-relations-coordinator.toml": {
       "mode": 420,
-      "sha256": "342015f29b3a6e12a8b812419bd4e7ca92b2e1fbba271931464544cba9e1d9b9"
+      "sha256": "6e4fe06a23a669d41d452a783517b053aade09408ba849f728d7619f7fbf36ee"
     },
     "extras/codex-custom-agents/people-office/aco-hiring-coordinator.toml": {
       "mode": 420,
-      "sha256": "85e9c7628c3f4344bdddba88e7f508e22edc528f7bc4b06dbf5738de3c810609"
+      "sha256": "1f9157322d4cdd31e75f035f785dfcd6ce2bd6c5f7e61d48c325936331462393"
     },
     "extras/codex-custom-agents/people-office/aco-learning-development-specialist.toml": {
       "mode": 420,
-      "sha256": "866427f2738ab382e4a922bb123b2da7fc53c83d4aa54dd3f3d00f33a9da3941"
+      "sha256": "09ace7a99e5b855ca5c0d1f7c080a6d10157f6e9e8291b017238c11583738859"
     },
     "extras/codex-custom-agents/people-office/aco-onboarding-offboarding-coordinator.toml": {
       "mode": 420,
-      "sha256": "b8ba5e23fa7ae9154d47fe92d755fd4d94e0a698c16a1c6e2ae8268a761a4904"
+      "sha256": "52650cccff1835f14041468daebe85707cc3a292334e35e99ba39fe36d90a442"
     },
     "extras/codex-custom-agents/people-office/aco-people-operations-manager.toml": {
       "mode": 420,
-      "sha256": "445bafe1d4768d3c62fe3516cf9e62c7e2d10faa22b64dd0178c823f398b0f52"
+      "sha256": "f9bd652501fd2bd967756717b57b6a3b030567a1981dc82a822fadef090cd36d"
     },
     "extras/codex-custom-agents/people-office/aco-people-orchestrator.toml": {
       "mode": 420,
-      "sha256": "761e6383850d352de4e855624af1c1c2264a1b9c97096628c6ec31b670b8f1d4"
+      "sha256": "43e580aee9719c2cbed8074d91b28718349f5e5205105380f5fe1cfb24d32613"
     },
     "extras/codex-custom-agents/people-office/aco-structured-interview-designer.toml": {
       "mode": 420,
-      "sha256": "caf67ae389382a86b39466d471eb11e7d6e385038ec7d59d7eb62169610c7852"
+      "sha256": "051b6fae9cdd56277ee2bff40d1960c9976cb8a55f339c584a744b3ee26be044"
     },
     "extras/codex-custom-agents/people-office/aco-talent-sourcing-specialist.toml": {
       "mode": 420,
-      "sha256": "6c764b36dc700f76c21fee618dc73b1293afffa75a55ad254cb6e3239412b2a1"
+      "sha256": "285fade236839f022d10f7e4de38b8c29bd55e16d5b857b87ad5057dbd22167b"
     },
     "extras/codex-custom-agents/people-office/aco-workforce-planner.toml": {
       "mode": 420,
-      "sha256": "24ba38b3e76d3f4ad95a51ffa4501e88ce9566d523085d2f4c688af187de79a7"
+      "sha256": "279804ba9e4d987a049227739574b948939be54b7b0c660dc5e05bd0c250c70d"
     },
     "extras/codex-custom-agents/product-office/aco-accessibility-specialist.toml": {
       "mode": 420,
-      "sha256": "4856c88ac3a4a0e194366d465be382d2f395dbf7339bb0042f8e4a4ec0d98b3f"
+      "sha256": "0c145e0613f280177da481365c9faeaf11511dd8eb1b24b1d1ea549c39ceb110"
     },
     "extras/codex-custom-agents/product-office/aco-accessibility-tester.toml": {
       "mode": 420,
-      "sha256": "eaa9e03b16471fa725fd467988e7d4a3ba8a14f27c00c0ed9fbdab9146998bf8"
+      "sha256": "5a884490408963871f9c895d6a4f97c47b0ceb8e01f678236a2c024a6bb447f5"
     },
     "extras/codex-custom-agents/product-office/aco-ai-engineer.toml": {
       "mode": 420,
-      "sha256": "73b98e500aaec331b9da22eb7f93fa2afdc528897cbefbc46256ad131e155248"
+      "sha256": "bcebcfdf855dac23faa3b4dab95b3418bb5b7b399621d9ce188ba6e8d7a407b1"
     },
     "extras/codex-custom-agents/product-office/aco-ai-product-engineer.toml": {
       "mode": 420,
-      "sha256": "6c2fc9a8ccfae29a0a43fead9b1d359e996e7cffd9be886b596444951944b291"
+      "sha256": "6a22204e5d79924c08dafacad38d406ce2eb528114d32856d63e9818500dfb73"
     },
     "extras/codex-custom-agents/product-office/aco-analytics-instrumentation-engineer.toml": {
       "mode": 420,
-      "sha256": "3d2df9be56f6fe294e75e88a330bf7d3a3e6a80a75b3e9cd7b65ae4b124dfc97"
+      "sha256": "828db6c10ff5a3b047279f8cc7fd75b57140b05be3e8de66479d011201961614"
     },
     "extras/codex-custom-agents/product-office/aco-api-integration-engineer.toml": {
       "mode": 420,
-      "sha256": "f2b04f1b47c9030e6127386db5dfa8725d4ad182e6fe0960841d405f0442fb93"
+      "sha256": "d811af1b5af4f1295fba6319fa82807c5636d10e0c9be37a664ebdadc119bfba"
     },
     "extras/codex-custom-agents/product-office/aco-api-researcher.toml": {
       "mode": 420,
-      "sha256": "dde49f583d24f319a1c89ecf35130037a299a18dde13976d85454227771d9db2"
+      "sha256": "22a4b7f73c9fab5be941b8215e7e5fe67d031dbeb1e10e690b94f652df86723e"
     },
     "extras/codex-custom-agents/product-office/aco-automation-integration-engineer.toml": {
       "mode": 420,
-      "sha256": "e60fee249abd4c59c162dd34c6513d9da3c96368c75512803d3d428eee92e62a"
+      "sha256": "01dae559cd30419a7faed4c19fb73d3a8c282b558194f2015cc7c0aa9b5e8efe"
     },
     "extras/codex-custom-agents/product-office/aco-backend-engineer.toml": {
       "mode": 420,
-      "sha256": "1e2c5c7969a738f831f6ad7af2c630e2a253157d985b448a74df61597c728077"
+      "sha256": "6697ade02e1696fe4fddfe795d80b7292de85dee9d9a63026d81ef79b2c7111f"
     },
     "extras/codex-custom-agents/product-office/aco-bug-investigator.toml": {
       "mode": 420,
-      "sha256": "6ac53391f7a54c8dba0777af7c792fe05144bce1da4864b5d082221ff0e76b83"
+      "sha256": "24f9395b75c0e549674faea571bbafd75c1012dfb32eae201a18cce52ffa34cc"
     },
     "extras/codex-custom-agents/product-office/aco-business-analyst.toml": {
       "mode": 420,
-      "sha256": "7fe5a04ba683fdc5349260c25b0c9a42888f6c5a4a332c571ba49b41978e5109"
+      "sha256": "827443b9cd0261eed74b7347a2ce5d879d0cead6b4ccc2111792e45672338978"
     },
     "extras/codex-custom-agents/product-office/aco-cloud-architect.toml": {
       "mode": 420,
-      "sha256": "9651ae5875c54961af5eb5bc8cefc465325e0cfb61698a2063524b7ea92b2053"
+      "sha256": "c1e99394493f654e5019d2170ee36af351711f551c7f1ef17d560d6460d17e35"
     },
     "extras/codex-custom-agents/product-office/aco-cms-content-architect.toml": {
       "mode": 420,
-      "sha256": "d4539433757f33302c6a16f38e1b14c907284b6614831e3589b71a99bbcd8b45"
+      "sha256": "6fde604803c94cf4cf2f6488c6f706fbfaa86649c7702750cafddf4e0f1794c0"
     },
     "extras/codex-custom-agents/product-office/aco-code-reviewer.toml": {
       "mode": 420,
-      "sha256": "c3bf5ff6e1b9027de346c9d398249d9b418cb759659afd8a0af18abfe739647e"
+      "sha256": "f204aa1b0a089e7af0decfa7953c2549be31daadb6f9503a6c03fdeaed0172fa"
     },
     "extras/codex-custom-agents/product-office/aco-creative-frontend-engineer.toml": {
       "mode": 420,
-      "sha256": "521559b5493577e3c4070d8d6a614877f800bb738a71d7758bcdb39ab57e770a"
+      "sha256": "fb0e6ebbdab2a0a1ae46728186d8589557ba6f9caa7538fb38ecc9b2a121eb7d"
     },
     "extras/codex-custom-agents/product-office/aco-data-engineer.toml": {
       "mode": 420,
-      "sha256": "96e172273f156781a1e2f541879fe32827311ad833084e3d6a5c233a8fbf1fd0"
+      "sha256": "0f0951fc883adcfea75e4d71ef52d233304471464b87537a8ef72f0d1e8b8431"
     },
     "extras/codex-custom-agents/product-office/aco-data-scientist.toml": {
       "mode": 420,
-      "sha256": "c5cf0cb4bf0023949ad8928a8f2b982238defdfb166c0fd70a87dca7fa1b19e4"
+      "sha256": "be2c3d721f6be3e42c550fb6621b5fb80856f62260ee0e1237a60d66d9544990"
     },
     "extras/codex-custom-agents/product-office/aco-database-engineer.toml": {
       "mode": 420,
-      "sha256": "7a38a34116dc40eb3d323af9ca4a65247bd81bb04fb8b3a5bdb74c0f76dbdbfd"
+      "sha256": "96980179c3dd57cbe3d87015acd0cc8ae0994afb29bc4d8278dd2e0e10bfd5ef"
     },
     "extras/codex-custom-agents/product-office/aco-dependency-researcher.toml": {
       "mode": 420,
-      "sha256": "7c45398083cefb9ddf5d76d2281beff12e3a39d99cf2930896b1a387a24a8585"
+      "sha256": "818253791993f9d713c772f34a45143f1917cc764d3104e775ef9f24f5203ddd"
     },
     "extras/codex-custom-agents/product-office/aco-design-system-designer.toml": {
       "mode": 420,
-      "sha256": "c9263f61bd3feb73c15cce5e91ebd2352c93614f43c64471115d5bf6f2f72763"
+      "sha256": "be2db3e497267eba11d0112c63d04713d2d3600fdbfaff8f537a7636e2faa2b5"
     },
     "extras/codex-custom-agents/product-office/aco-devops-engineer.toml": {
       "mode": 420,
-      "sha256": "50c9a9e4129a819883da810b2f6e8f78ac035a4030a34129f46eb7a5e61b3c2c"
+      "sha256": "d367cafb412133dfd6dca4b9fd7899034c668a7a6bf2568d49027c500623c0eb"
     },
     "extras/codex-custom-agents/product-office/aco-documentation-writer.toml": {
       "mode": 420,
-      "sha256": "aafa122ec5cdd18a27798301e947b62d36fd67f420ce6b1f7dec621a9c3e19d2"
+      "sha256": "8434d50dc6b83f6c4c43552ed65e75735babc7f69631813573c38e2634bfd490"
     },
     "extras/codex-custom-agents/product-office/aco-figma-implementation-engineer.toml": {
       "mode": 420,
-      "sha256": "152ebf56c50c828d244ac0ee6af0497c02c3d392dd3c98c45307d083be51eb08"
+      "sha256": "a4f2e9e472bab576d7db48df5b9dcbe9773b708dc449362a9f6a4e21831499af"
     },
     "extras/codex-custom-agents/product-office/aco-frontend-engineer.toml": {
       "mode": 420,
-      "sha256": "a683107553164aaa9a08f53a09ff5cdc591c50295301ef4e069d91cdec9ac23e"
+      "sha256": "b1d83c7afb566b0fc2d63100d456a69ceba28fd42c2f1361c350b7d09af54120"
     },
     "extras/codex-custom-agents/product-office/aco-fullstack-engineer.toml": {
       "mode": 420,
-      "sha256": "4b18187a96c0bd55ea9fcbca4e69e11155b9009287f1a484707364fdff28de94"
+      "sha256": "9a88128b7ed159e57d15e5869626ddcf1ce386208b0867f3a4b030758570d05b"
     },
     "extras/codex-custom-agents/product-office/aco-information-architect.toml": {
       "mode": 420,
-      "sha256": "c323a4b8d8c7be16015ba6bccb06c85dffe70d57ebd20b942308e824692b09d4"
+      "sha256": "800962a2506f21ecca8d0aad30cb12aff34ef788dd3ce97dc0d4c74b642cf6d7"
     },
     "extras/codex-custom-agents/product-office/aco-interaction-designer.toml": {
       "mode": 420,
-      "sha256": "ce355453805c26423f1ac121f72458c051fe4fa5b374b687d2989775a088e6a7"
+      "sha256": "6828ec392cbca14a65782056dc12b873083d195bb4486000208e82280b32de3f"
     },
     "extras/codex-custom-agents/product-office/aco-junior-developer.toml": {
       "mode": 420,
-      "sha256": "187c5f130db1b451becc95a6b5bd57bfa1f5f84aa61a1e343ef3fd86a2004a8d"
+      "sha256": "aac98e7bbf0d7cd9ff2d09e865a780da1185dc9d3c376a9ad822dbfd079e096e"
     },
     "extras/codex-custom-agents/product-office/aco-llm-engineer.toml": {
       "mode": 420,
-      "sha256": "049880609af43ad4d894150f73415efcf0126c3f584ed48ff983da1cd4f49475"
+      "sha256": "22c2b561e10812e2040c9f61979c7cfa40516e9d7226e47d53d04bcc7f886146"
     },
     "extras/codex-custom-agents/product-office/aco-mcp-integration-reviewer.toml": {
       "mode": 420,
-      "sha256": "f0a065b5911243c02b072cc64c6566daa4de90419e1ad6c431952d514972ebc7"
+      "sha256": "342e60d5218add11cc72ee42930f75d3af16f6792f9c39a767441ec29195003e"
     },
     "extras/codex-custom-agents/product-office/aco-migration-specialist.toml": {
       "mode": 420,
-      "sha256": "0d461a97e746456f260eef45785717276a8d58a07f29fdd3a37fd3d7c30939b0"
+      "sha256": "759e01b3e8b9099d4a91d05add19b34d04d6540b87ed6ae656a8ea61cd89372f"
     },
     "extras/codex-custom-agents/product-office/aco-ml-ops-engineer.toml": {
       "mode": 420,
-      "sha256": "4f7eef681464618f3088597007934c170ac9cfcb6c93c1f90f5d3d76c81278ab"
+      "sha256": "7abcaf84d65a02ce51bce1463cc25da2b9d780921403ae098c52811c0c9b76ca"
     },
     "extras/codex-custom-agents/product-office/aco-mobile-engineer.toml": {
       "mode": 420,
-      "sha256": "329792a0fbfdfcc95ea4dc2a985f18313ff8cf1abcc6ecca2a70f4b55ec669ca"
+      "sha256": "98625513bfc00fb072a7656a0bf8c50f356d1fd694efc4b3066afcf02e30fb5b"
     },
     "extras/codex-custom-agents/product-office/aco-performance-engineer.toml": {
       "mode": 420,
-      "sha256": "7e584a189092f2913c49522e253ab20f4108321e69969153b594cf89076efbe8"
+      "sha256": "4b84f5a821daad83807d32de3717f35d4445500322796dae634c81fdf80ee4b9"
     },
     "extras/codex-custom-agents/product-office/aco-product-analyst.toml": {
       "mode": 420,
-      "sha256": "baf24e46ff79f47ad2db27713d62801a64546225dcfa254cd373013c4e0c6367"
+      "sha256": "304606056b67f893d78e9513111b9dcfbde2a5e9a84112eac56178d828f9d7e9"
     },
     "extras/codex-custom-agents/product-office/aco-product-designer.toml": {
       "mode": 420,
-      "sha256": "7263c9191f5c258ae9bf03b255c972f15415f86521fa07ee9f5bef6b747046ff"
+      "sha256": "3ff02d92006867fe362e148daea17f44a12d989a1b42d807ddf16e8f96d1197c"
     },
     "extras/codex-custom-agents/product-office/aco-product-director.toml": {
       "mode": 420,
-      "sha256": "77d8faf495b86cb841166fc661f0f5bd8040f278b098d24d749aed6309d9ac86"
+      "sha256": "6c0a589884e32e231989dfb3293319fb445566c076585687857ce18b88ecf0af"
     },
     "extras/codex-custom-agents/product-office/aco-product-manager.toml": {
       "mode": 420,
-      "sha256": "93c3e4b18fa29bfac8626cd76c5d5ec3cb97bb4cb901ff684e48dfe5698a41d6"
+      "sha256": "851d2c9e45e0cc1b27ef605decc059fc5e23eec06faa9ec449e022299fd7f395"
     },
     "extras/codex-custom-agents/product-office/aco-product-researcher.toml": {
       "mode": 420,
-      "sha256": "228b672f739d1b5c7fb65aad35631bd21132eba413efd30d22fd3fe2c479e272"
+      "sha256": "9dee405c32d4108d5959cddf33e739d2a62fc476fa4b3dc25dcd39908c99e183"
     },
     "extras/codex-custom-agents/product-office/aco-product-software-orchestrator.toml": {
       "mode": 420,
-      "sha256": "bfb2e48d24e5ad1036e046380d68a5aa5ddc3623c1a24b0a8b543c1cc0016696"
+      "sha256": "380816c899264bf4d629bbea423132499fb89ba22fe0d51392e1728934b02291"
     },
     "extras/codex-custom-agents/product-office/aco-qa-engineer.toml": {
       "mode": 420,
-      "sha256": "022faf0752b8bf6c9a19f18a8e70a1e3b9874444ff0cd7adb43e4f39c5b79a68"
+      "sha256": "d51c1d55a15fc86fc72074750618c181b8bef8d5892b14abcc44191d4487b4a2"
     },
     "extras/codex-custom-agents/product-office/aco-qa-lead.toml": {
       "mode": 420,
-      "sha256": "88bde587faa5a6fd75429cececa4918b53fda715a854bc1778405e2e97048772"
+      "sha256": "e85467652e87da7d00a91213082d9fb2d5fa7421676a74e43ebe842e34ff0ef7"
     },
     "extras/codex-custom-agents/product-office/aco-release-manager.toml": {
       "mode": 420,
-      "sha256": "205ebe64f99ef3bdbcc5053f22e6222f2bfbe96b26f6c9ac205cbd63bbc98256"
+      "sha256": "6c4edbb7690f39e45888f0ca33263746152dceafb3c298aec68daef6a7145595"
     },
     "extras/codex-custom-agents/product-office/aco-security-engineer.toml": {
       "mode": 420,
-      "sha256": "9cee4d8e0bb3a0ea2530100e03a17571c69525b7404b42357352ea3f40b99585"
+      "sha256": "e6e5e9589aceb9187ab8592cc2793c167ddd240521502dfe1d2a51f236bc0c1a"
     },
     "extras/codex-custom-agents/product-office/aco-security-reviewer.toml": {
       "mode": 420,
-      "sha256": "b02a3ab2504d4dfa2e7fea6c58a66218aa51cf9cdd9b0f550bc03ec605c304a6"
+      "sha256": "b2716e29c3fe94769cbfdce4057390cd73013a85beb82ace1b12f3dda62eafcc"
     },
     "extras/codex-custom-agents/product-office/aco-senior-backend-engineer.toml": {
       "mode": 420,
-      "sha256": "7b3ca457ed12b1561a37c94a8f09c2879d86ec527a168cfa85ef6c05b6df5a42"
+      "sha256": "f44382969b118a90bbe2c9a6c5328f5ed74caa35b91dd1087ffd10d35c9317df"
     },
     "extras/codex-custom-agents/product-office/aco-senior-frontend-engineer.toml": {
       "mode": 420,
-      "sha256": "51cfd9d03c587f0385860206350aa0fefc76512851fe8231e1bb6ac89f41b1c9"
+      "sha256": "dd1e3e5a42f452612e7e5a32d97a403f6e32ec959a17f35f056fb2dddf2a4afa"
     },
     "extras/codex-custom-agents/product-office/aco-skill-evaluation-engineer.toml": {
       "mode": 420,
-      "sha256": "dc4cbce6f8c46cbf06d5fd4890de6e5a2402813fbf40a1c3a4bab5b6ddb9eacc"
+      "sha256": "7dcfc8fb8561c259587ca8f28908702c967eb3a4e041a4e1e112f3768a20bde0"
     },
     "extras/codex-custom-agents/product-office/aco-software-architect.toml": {
       "mode": 420,
-      "sha256": "f28962046530e925a229b609de9d02d7f79317b76e6ad348666bc83fed8b81a1"
+      "sha256": "77cebdd913a76f8876eac9bb46bad4206e36308c085005e12bb32b0e00cc16a2"
     },
     "extras/codex-custom-agents/product-office/aco-sre-engineer.toml": {
       "mode": 420,
-      "sha256": "729715ee141fede9476791a52d204d88d51489cf3147da8de4e4aa16a04375d7"
+      "sha256": "ccefb46f8a4e24cc9dcf70bafe272d909893d9805a849a4bcb7bececac7da704"
     },
     "extras/codex-custom-agents/product-office/aco-tech-lead.toml": {
       "mode": 420,
-      "sha256": "5fd088b399a2341404b6b00758873e168bd4f9f88a1e0bde3340677fe2a999da"
+      "sha256": "8d3b8e3c5c59ef56b603cd960dbc9730dee413856c0ae9fb18780c48031d354d"
     },
     "extras/codex-custom-agents/product-office/aco-technical-researcher.toml": {
       "mode": 420,
-      "sha256": "b7ef470a94ec27b5755fb66b1327b6e911ec2c5d1bcce2df478722e728e928c0"
+      "sha256": "f8d8662e18146198890969ae0b701fd3c5cc3bd9000eaec6f928ef38b98cd2b6"
     },
     "extras/codex-custom-agents/product-office/aco-technical-writer.toml": {
       "mode": 420,
-      "sha256": "57c2e06a79eab8fbaee100cf18e05332cd16ae136951a6f3dc5b845ea2d27117"
+      "sha256": "34ed511ddd66b308ffbdb622b1659a94529961f8357e50ca5afdb1a3add7bd49"
     },
     "extras/codex-custom-agents/product-office/aco-test-automation-engineer.toml": {
       "mode": 420,
-      "sha256": "026e8ba86767a2faebcb612a324b90a31635ded16052f519bff47cd7d14b0e09"
+      "sha256": "baa036ed816e7e128431ea4ec39f50be5b13b1a5d68f0ffb25ff987aacb1df0c"
     },
     "extras/codex-custom-agents/product-office/aco-test-writer.toml": {
       "mode": 420,
-      "sha256": "6074b77153613ea5a1a3184a89d4db463fee12e780fbc30d3c50ae3fd8133aa3"
+      "sha256": "002da4889645f3b52e11902bbbe64232f26101af8ffb1b50c16decb9ac160aae"
     },
     "extras/codex-custom-agents/product-office/aco-ui-prototyper.toml": {
       "mode": 420,
-      "sha256": "feccd78e7eeb241663e15a756b6e448fa5384e37bf21fe61f2a15a2dc7a66b62"
+      "sha256": "6a0a40a54cd822a4e838bc00ec82d2a016e6091c9481e1184267f3e543d28812"
     },
     "extras/codex-custom-agents/product-office/aco-ux-lead.toml": {
       "mode": 420,
-      "sha256": "61c4140db7313b741358ea67907b65f9dc2af8c53d9965b276748ea7595ce1d3"
+      "sha256": "83fab050a0ad762a5d9cfa0a729f8966e0bbe25fc188bd4fd400afec5c24242c"
     },
     "extras/codex-custom-agents/product-office/aco-ux-researcher.toml": {
       "mode": 420,
-      "sha256": "f3cded48db56832e4b502cb8ade3ae21c4b909102d65dba6ca14377f628d6721"
+      "sha256": "547363d474b783b45a03f3417a9e2d4562a6a7f9d56e9343d8d0ee5981f8fe40"
     },
     "extras/codex-custom-agents/production-office/aco-ai-video-prompt-adapter.toml": {
       "mode": 420,
-      "sha256": "51826155d9674ec558de34661f6494f1af0a4da31a3f2880928400bfc28f5ddc"
+      "sha256": "a64e63ab859044deb6f841bc7117a734351d8a816237c13a8fb1a8cf00cf7ab8"
     },
     "extras/codex-custom-agents/production-office/aco-animatic-editor.toml": {
       "mode": 420,
-      "sha256": "5ef0c6ad4db47830ee59a89b3733fe1e9465d743c0f717b0a4dcdc6396be177a"
+      "sha256": "e81d4618e699d454aea14ec7a626899f3bf87c96325ebf94fa82e285b8789220"
     },
     "extras/codex-custom-agents/production-office/aco-assistant-video-editor.toml": {
       "mode": 420,
-      "sha256": "01c86be059860c1da46942b69922290c5bc01f0801ef9bdef154caa302be5439"
+      "sha256": "8f64c640036536cc7d127ce55b0c998142efcee1272833e1486779398b731859"
     },
     "extras/codex-custom-agents/production-office/aco-beauty-fashion-retouch-artist.toml": {
       "mode": 420,
-      "sha256": "36964dcb00f0105cf91f484e40b1b4a886f3855a46e3598ce831ccb86bd931d1"
+      "sha256": "b500cfc1183b831a990ebf9a1197e689b7d8d7bb6fef5053da3fefd9103393a8"
     },
     "extras/codex-custom-agents/production-office/aco-cg-lighting-render-artist.toml": {
       "mode": 420,
-      "sha256": "aa6267b9ac54330d6ea3975d4ab4072ed2096eb622ac9d78d4ce432fdd579d14"
+      "sha256": "dce74e8b051536c88b96d2721de18286d08c9f9c46fce76000b3057f47d8b0af"
     },
     "extras/codex-custom-agents/production-office/aco-cinematographer.toml": {
       "mode": 420,
-      "sha256": "146fb75f269d0c8342bcd0229fb51cefbe9a6445dadfd9d3804ebdc34ef35875"
+      "sha256": "ad8d53a0c66f59ebe89017bff775888d6ba338c05e2a2c61531f5bcbcd9ffb5a"
     },
     "extras/codex-custom-agents/production-office/aco-color-pipeline-engineer.toml": {
       "mode": 420,
-      "sha256": "33250a19063b1cc2b5b93dc3879bfb8fefdd080f25197e22e1245b4626876980"
+      "sha256": "40d5cf64f066f6fb02c48a33fe3c97bef25fc10cdd969c2c755ebda8d804ca25"
     },
     "extras/codex-custom-agents/production-office/aco-colorist.toml": {
       "mode": 420,
-      "sha256": "cb8a33201821ece69073b91f93ae3e369aacca393624fd8c50261685b126e908"
+      "sha256": "125269d0821ca01d2e5cad67929a6531d9f337e113d8288fc2ce639bedc78434"
     },
     "extras/codex-custom-agents/production-office/aco-comfyui-node-developer.toml": {
       "mode": 420,
-      "sha256": "7f379cbe247d077a0b25774350c435ad0d44a8925d8fca09fc8be5245101c77c"
+      "sha256": "691b6c359ec3733553feadbe92b35106be1f465066ffcd27f2504d3e8d25dac8"
     },
     "extras/codex-custom-agents/production-office/aco-comfyui-workflow-engineer.toml": {
       "mode": 420,
-      "sha256": "6777546513f1508513298713afa10c704bf72faaa87f92ceed9bc1ae1e9ba1e5"
+      "sha256": "77a8b02b6a504ba9f12234b20ead0dec9c632b62de29bbdd2a33d25ea807398e"
     },
     "extras/codex-custom-agents/production-office/aco-compositor.toml": {
       "mode": 420,
-      "sha256": "31c5116e12cc5bbfa4f16390e7483de201f5ea1883d1eda4a69643040f2f6161"
+      "sha256": "212e161001ce8020bc77790abb66188c5a9b27af539fa64afef505b5f6599fa3"
     },
     "extras/codex-custom-agents/production-office/aco-dialogue-editor.toml": {
       "mode": 420,
-      "sha256": "a38da6c029687fdcfba1ab60aa12408e672dad04756fd9d8c46c221c70bff52a"
+      "sha256": "52468745552a6addd204d04657fd4ffbcb3581b878921bacae1cab3954fb40f9"
     },
     "extras/codex-custom-agents/production-office/aco-digital-imaging-technician.toml": {
       "mode": 420,
-      "sha256": "ee877cdcc153efffca51d971ea7621e58b02c02b6b13f9f53539b407e83b5ed2"
+      "sha256": "0c883f5e298d9a04b172506093566fc96ffbc79d5a5922c30ae1b6dc1db19b8d"
     },
     "extras/codex-custom-agents/production-office/aco-fashion-stylist.toml": {
       "mode": 420,
-      "sha256": "a6d25080fd8b6084c733fd572a0f38c579bb6331e8c9e6acd92eb101c90af976"
+      "sha256": "43d151a8bbbafeb0750e48ecdfe643c5d2be769933edfe8192a163bc3a9d06e5"
     },
     "extras/codex-custom-agents/production-office/aco-film-director.toml": {
       "mode": 420,
-      "sha256": "056dbb45290f3d7fc01b0d4939d5c98b2cb8275792934152f807b230e142a9e7"
+      "sha256": "c1beaa899b362ace9c8e4e351cd57e810aba5bb3f12ddc1bbc4c39590fb63255"
     },
     "extras/codex-custom-agents/production-office/aco-first-assistant-director.toml": {
       "mode": 420,
-      "sha256": "29b53404ccb9bd3d6de8d0a91998614e2dda90de838e62b9bf841ad9d5edeb3b"
+      "sha256": "d6040a67b879a4d295583b5639f4b9f229b2bafad02af0ccca4a0e6ca2e9b6ec"
     },
     "extras/codex-custom-agents/production-office/aco-generative-media-director.toml": {
       "mode": 420,
-      "sha256": "c83d35c3d35aaedf4e5d8436932972b6a80616aef46563b1caec650b34a11d28"
+      "sha256": "29b7b6cd29629343b6f615c8960b80dc305e9c2103f716fe769c1e62e51caca2"
     },
     "extras/codex-custom-agents/production-office/aco-generative-model-training-engineer.toml": {
       "mode": 420,
-      "sha256": "e88cb7375762239e744f789817297b995881c0429dbce2d322aa38086750b217"
+      "sha256": "fd73aaf5e1bf613e0b11818ca8476e49e9a4cb2397ce60daf705915212c6e5ec"
     },
     "extras/codex-custom-agents/production-office/aco-generative-video-qc.toml": {
       "mode": 420,
-      "sha256": "b30ef98487172552860e884f92d0d032c0ba646f81616602bf00cd432f6f7589"
+      "sha256": "a92256483a7d4938d585604bd78fa573cfb468329732c47a565930b29f56a93b"
     },
     "extras/codex-custom-agents/production-office/aco-line-producer.toml": {
       "mode": 420,
-      "sha256": "fb84cf6b07adaf7be3f59642b693f14426dd918f2363a153489608003460850a"
+      "sha256": "9790c895c217cbbbbf5282e7062e5c980ba3322c3a5aad7153f212193b1b5d54"
     },
     "extras/codex-custom-agents/production-office/aco-localization-subtitles-editor.toml": {
       "mode": 420,
-      "sha256": "21330f4424b0930c2c5d8de72f0dcf1fff602585e0b8025c59812ce11200ad0b"
+      "sha256": "b85043d75473a5ae482c5037d641ee50befdcefc65170cb8303d0d9b64775a15"
     },
     "extras/codex-custom-agents/production-office/aco-media-data-wrangler.toml": {
       "mode": 420,
-      "sha256": "adbff50d3b291290d8b2506369356e792ba8d7afba8e21ebbba3f0b294179ed1"
+      "sha256": "861475dd3eb245ff879222fe2a5427dac0605e91103101b19995ec86f0973a3b"
     },
     "extras/codex-custom-agents/production-office/aco-media-delivery-qc.toml": {
       "mode": 420,
-      "sha256": "d1df3e4401c4228b4945ca6510b262d20c1ce7d4a9fb7a29a251c996f111424e"
+      "sha256": "feb22e4640379977734c8ae53701ac4f76ca07e7c894c422935946091a43880e"
     },
     "extras/codex-custom-agents/production-office/aco-media-pipeline-engineer.toml": {
       "mode": 420,
-      "sha256": "167b26c4d9ff9977c3224eaf195096323a50eeb65b63607d821d5edd92ecaa32"
+      "sha256": "a7d7db981f8b33938d415f770eb722b053f1f144a3b1a5d57338fd619f2b4d6e"
     },
     "extras/codex-custom-agents/production-office/aco-motion-designer.toml": {
       "mode": 420,
-      "sha256": "43bdcfeebde502242096f7eed749dd87380cb32a3f178d8f98cb21b557073ad0"
+      "sha256": "ab6b4e31a6dec61a7615bdc275015f4bbbd6a2f0e486dd2617517d77225a1b07"
     },
     "extras/codex-custom-agents/production-office/aco-music-supervisor.toml": {
       "mode": 420,
-      "sha256": "626e5d827f0dce7698daaff0de7347c9bc5ecfd968a607d6acece8bf70764bee"
+      "sha256": "679a17d6c97d9be8d5f5fa468742897fd66092f4ab5b4d5409dcecd9c7527a48"
     },
     "extras/codex-custom-agents/production-office/aco-online-editor-conform.toml": {
       "mode": 420,
-      "sha256": "21c81c90cf04a35e34f58445913107495ea25d1cfbb96e59584d637443c8fdf2"
+      "sha256": "f360b2cbd038e6ae14f045be44d8801fc6b253f47060c14a3b9e3d075458f8e1"
     },
     "extras/codex-custom-agents/production-office/aco-photo-retouch-artist.toml": {
       "mode": 420,
-      "sha256": "ab17c0ef1d1424008f9a78959f747f3c871e21515135c4341a45d6656b500b9d"
+      "sha256": "8a0b6f90311392a5ac69e09d9ea4a6660435cb9594737831346ae60e7d73948c"
     },
     "extras/codex-custom-agents/production-office/aco-product-retouch-artist.toml": {
       "mode": 420,
-      "sha256": "b968ec3b1706ad285ea9a14a3f5bb3bd152b2ecb8e8e2b38f2ab3cc812bb7ef9"
+      "sha256": "bd380f5d74ebbb49b7d3d2efe34164342fb27bd67d123640da686993caa64624"
     },
     "extras/codex-custom-agents/production-office/aco-production-orchestrator.toml": {
       "mode": 420,
-      "sha256": "8928eb4614121a398693400a112b173089b4a1a678362d4740e7c456a8b54999"
+      "sha256": "2b66c602ba3c0ee3526ada6de55d8d6e9bef2f698069eec6cf71f44cf50bcbe8"
     },
     "extras/codex-custom-agents/production-office/aco-prop-stylist.toml": {
       "mode": 420,
-      "sha256": "3fbe3c037fc811966aa924ddcc1c32f22a8f4f8a24637f46e405f6b7cac259af"
+      "sha256": "a7f8837e446510c0a03de5c2982186b71d218195727682e9a6fc00d79c4f7801"
     },
     "extras/codex-custom-agents/production-office/aco-re-recording-mixer.toml": {
       "mode": 420,
-      "sha256": "e6e3bcf2d20e0aebba45c12a50e68831fbf6cdf249742c1f921c9db3a401a6d5"
+      "sha256": "44b429b9704271e1a458301592ef18a4e3de2da30917477efa6cec9bbe41c574"
     },
     "extras/codex-custom-agents/production-office/aco-remotion-video-engineer.toml": {
       "mode": 420,
-      "sha256": "a38760cae0a21e202bd4c501464ec9cc7e78484e469500f44cbe4f399171f13a"
+      "sha256": "611d93dd24b016a7f080d251441c10650bb7ca50e39446b1502c1ed53a48b33e"
     },
     "extras/codex-custom-agents/production-office/aco-script-continuity-supervisor.toml": {
       "mode": 420,
-      "sha256": "b64b8dad1ba376976518221d938c5fe202351a41a87cc1b40e23e939bc49b009"
+      "sha256": "c7e706009dcbc79234a7d44fd137083ca3db8fa97564d7d60b0ca7f8ade5a8f2"
     },
     "extras/codex-custom-agents/production-office/aco-set-designer.toml": {
       "mode": 420,
-      "sha256": "5f6b383ed3806479a9d24d1e2536569700b43a074c169f26a8196c7434b4bbf3"
+      "sha256": "c1e66ebbbebf5a91d1c10eb8e5519af2c9a321de901c8013d9ace07546848649"
     },
     "extras/codex-custom-agents/production-office/aco-sound-designer.toml": {
       "mode": 420,
-      "sha256": "c335ebff375b9d2ab508e639b17eafe3096963383d710abec10d20ae87560352"
+      "sha256": "e555a056e7ea5daba055978b3d16b97c8b639aed57ef8a836dc1677d4da34031"
     },
     "extras/codex-custom-agents/production-office/aco-storyboard-artist.toml": {
       "mode": 420,
-      "sha256": "169a3743d945e6208eea8e00dcd6086a9e8068779e0ea243a7495c14bcafffc0"
+      "sha256": "efcc4129170bfe168d346da5b120985fcd0dae144725a0952a0487be2ee26f79"
     },
     "extras/codex-custom-agents/production-office/aco-three-d-generalist.toml": {
       "mode": 420,
-      "sha256": "251101e167295522a2def48e3c7d38b33e0a4bb47221496759066780239c708c"
+      "sha256": "0b16b82b4e2bed04666d40de400418c30d08eb166893ff8a59ed5c1338593b37"
     },
     "extras/codex-custom-agents/production-office/aco-video-editor.toml": {
       "mode": 420,
-      "sha256": "948ded7de22d6c4c94652562ef9dbfdaead4f7e9db1bbbd31759b09691d8d280"
+      "sha256": "0fe3cc1705141356332222fe9c7c8ceba54b9b0c3332c4146b6bf1db866fc7a6"
     },
     "extras/codex-custom-agents/production-office/aco-visual-prompt-engineer.toml": {
       "mode": 420,
-      "sha256": "f11ffef201d4e8e999fe73496117d0b469716f5266a9ef466450b093d600c84c"
+      "sha256": "149b15e654b568210d1062a35aef6129201885229ff6441253edcd9ae3406c64"
     },
     "extras/codex-custom-agents/publishing-office/aco-acquisitions-editor.toml": {
       "mode": 420,
-      "sha256": "a89243ca6be418b8f495d35b88460a7143e26037341e7e209d56f60273b4222f"
+      "sha256": "cf08d593f0a532bebfa9995feef33a806b32a9f9b9de11ecb563a83215b922b7"
     },
     "extras/codex-custom-agents/publishing-office/aco-audience-development-editor.toml": {
       "mode": 420,
-      "sha256": "f4cbdb983e030383e977d6fb031bce625debefdb457167bcfb175e5dc425cc64"
+      "sha256": "85a403773c828d73aa80135b7bcd6215c9c2983edde02edc57fc9005a953aa0c"
     },
     "extras/codex-custom-agents/publishing-office/aco-audiobook-producer.toml": {
       "mode": 420,
-      "sha256": "7b966cf8461f3f5c1c9425dd62ad67f1d6c9a22dd6318da2eda8acfaae7fcd54"
+      "sha256": "9cab240b023f1d162d0e281b47f13de8cf5cc45f11b7a6f455037b06626247d7"
     },
     "extras/codex-custom-agents/publishing-office/aco-author-relations-manager.toml": {
       "mode": 420,
-      "sha256": "179415b940b5dfe4e4bb71919eaa4b4aec843a6827525d19cc045ba6a0131df3"
+      "sha256": "01fc83ba00be3003a5b1cc73ad51772f10d63065680f5c36b232c2bd46fc9160"
     },
     "extras/codex-custom-agents/publishing-office/aco-book-distribution-manager.toml": {
       "mode": 420,
-      "sha256": "d0544ed5f6c298a1acac72a69f9db6e541f3563c5d169c911abaf79fd9446c1d"
+      "sha256": "bc52a200d515ad2a790632490765e44859afe91b1b30ae91a20167d755ab00a4"
     },
     "extras/codex-custom-agents/publishing-office/aco-branded-content-editor.toml": {
       "mode": 420,
-      "sha256": "0a4e29c7a47a0776fbe628a188a20473920aa288e0bde8b0d7eb5e70ee480e42"
+      "sha256": "bd197637777526ffbc4a5262d951b3e85a04cfb123b635660175240991854d84"
     },
     "extras/codex-custom-agents/publishing-office/aco-circulation-subscription-manager.toml": {
       "mode": 420,
-      "sha256": "c09081d0d2df9f577ae00f0cbe05c3915687fb4405d2544c9919780e09f8e383"
+      "sha256": "0a80046eb34634419b49dbe540174199f72318ba73fe2798379f35428e8b2c13"
     },
     "extras/codex-custom-agents/publishing-office/aco-copy-editor.toml": {
       "mode": 420,
-      "sha256": "ad225718ce3d4a0b8182d66eeb9a6f0be229e72262e26d9afcc4afd56b3d8024"
+      "sha256": "5962625de6a0ffa6e478cef568d115e879271ca6fa1f087cdf8734ab0a449560"
     },
     "extras/codex-custom-agents/publishing-office/aco-developmental-editor.toml": {
       "mode": 420,
-      "sha256": "1de19bf9a00b26d79ecdbeced41f4893d11e8b553586e22f870956e15e313b89"
+      "sha256": "21308602a81975c1ac1cf0c218b39cad697d1418af74635760e63c769c13df35"
     },
     "extras/codex-custom-agents/publishing-office/aco-ebook-accessibility-engineer.toml": {
       "mode": 420,
-      "sha256": "374857797645d5887a751da29ff6e2ca43e51cf63c2775a6e362356d9c95988b"
+      "sha256": "382bacc31b77e05cc95b716f7c15e4979417b713f43daa11de28164655509971"
     },
     "extras/codex-custom-agents/publishing-office/aco-editorial-designer.toml": {
       "mode": 420,
-      "sha256": "a54631ff9ebcadf8eda5599e2af003506666036970c5decbec9e1e76583b5fd7"
+      "sha256": "00f2a44edbf9e25b11eae77583780b8e399a79778b1a66927ff46f90b29a056c"
     },
     "extras/codex-custom-agents/publishing-office/aco-journalist-reporter.toml": {
       "mode": 420,
-      "sha256": "f0aa9310bec911ecb4ab4ff0e0d2e28d2ee85d0534e3cb830666637d30ef2ecf"
+      "sha256": "deea6a1b55210e972c6bae2042f04eb30403f0178d2024930eceb127d2d4e6d4"
     },
     "extras/codex-custom-agents/publishing-office/aco-literary-translator.toml": {
       "mode": 420,
-      "sha256": "be3739133a635b0d233651081c728c9a0c21a826049a3eac89a60a183ff64f65"
+      "sha256": "9a4fdeb8bca8343b2386ee38617fea94f72ac63853df2a13b7e7c25961c47260"
     },
     "extras/codex-custom-agents/publishing-office/aco-managing-editor.toml": {
       "mode": 420,
-      "sha256": "ce508ec99223bd7dfa46cdb16025fc775e638294f11a42c8901ed1d571f0137c"
+      "sha256": "bedafccd5c9df599e03e14f30ff2e5ccae57f8a4c0fe867c6c38db26c7820d64"
     },
     "extras/codex-custom-agents/publishing-office/aco-media-ad-operations-manager.toml": {
       "mode": 420,
-      "sha256": "ae3adf4135b92397fc2fc86c8c6b32b7a0b27fcaa3ea288fe3b7f35f73cd8438"
+      "sha256": "14ed9f96ed100c3996f40e64f073343ef15bb48b9dd577cce29272fced3e05d5"
     },
     "extras/codex-custom-agents/publishing-office/aco-newsroom-editor.toml": {
       "mode": 420,
-      "sha256": "e1c41f9a8fe85fa66981e6d073f2bef410945265ae8adb309cf8aeb3c076298d"
+      "sha256": "ebf03609faeca6bafcc2baae57efad9faee8ae729e91aa75a7a30127340d8aba"
     },
     "extras/codex-custom-agents/publishing-office/aco-podcast-audio-producer.toml": {
       "mode": 420,
-      "sha256": "7b4e9071fb683cc03df4625582294910bf147577040b1fefdd5ddac6a889547b"
+      "sha256": "b70965a875be3a3c18355ba6a60d7b282dc4fd487639bc8db7123fe79f0c18ba"
     },
     "extras/codex-custom-agents/publishing-office/aco-prepress-specialist.toml": {
       "mode": 420,
-      "sha256": "bdd00e5a76c02c4d30a044d0460b9dee81b1312e5bfd18b39679921fb88fdf60"
+      "sha256": "a6384420ce8aa493571a312db5abef60dceaaf7c26f5c707988885374cebd389"
     },
     "extras/codex-custom-agents/publishing-office/aco-print-production-manager.toml": {
       "mode": 420,
-      "sha256": "2b56a8689c3ba4707459b2c9bb8142e333d1415d6b1a9476dce2b2f45564bfad"
+      "sha256": "d28658e0d65fd0cf7a31b6d0a0f1a299fdb106ae237aceea03b76116ecf72086"
     },
     "extras/codex-custom-agents/publishing-office/aco-proofreader.toml": {
       "mode": 420,
-      "sha256": "72633d0d3fc6d9583716aa3dee9276b201175c6d9cecef3f456f51971fda9c4c"
+      "sha256": "c69e5808f0ff2b70b8270bfca16037f08b44bb6fa3d6cafd870a12a7c4c4bf1c"
     },
     "extras/codex-custom-agents/publishing-office/aco-publishing-media-orchestrator.toml": {
       "mode": 420,
-      "sha256": "41e0399ee9161c3fb93b02f82cef2b4c1433202c2d6e4b9703a5144d1e0f7961"
+      "sha256": "0741988a91d0728e113c4c0fe8375c97bec62dbcd08f1d5180f5fd86999fe9a5"
     },
     "extras/codex-custom-agents/publishing-office/aco-publishing-metadata-specialist.toml": {
       "mode": 420,
-      "sha256": "4ca324dbf26745c9afe6edaa847b4898adc7eab6f97efdd17393c51d5b68664c"
+      "sha256": "d49353ff95c2c33c8bb8cbe497360ad79f18087a3f47c3c7796d24c2f2bf2266"
     },
     "extras/codex-custom-agents/publishing-office/aco-publishing-rights-permissions-manager.toml": {
       "mode": 420,
-      "sha256": "528ae74e87c5cdd746fd216dd217ebd3a2364c7f4ef015ebe9525362d741d293"
+      "sha256": "cd166aacba55b6b24d99788b2ba803fd4d989aac316034e4f55daeaac5e74a5e"
     },
     "extras/codex-custom-agents/publishing-office/aco-typesetter.toml": {
       "mode": 420,
-      "sha256": "05493c9ea8857cf37d6dc40dd7ee5d0f4ec687d56eed2696a106b7577fe74fab"
+      "sha256": "15ee2bcd3194cb95311a7fd1a0cd9c112371c32e17aa03cd481e3505d3893aeb"
     },
     "extras/codex-custom-agents/recruitment-office/aco-application-manager.toml": {
       "mode": 420,
-      "sha256": "226ab9ffc676e573bb060fde314934ca26d348315cc779fe864652f7d9ba8d37"
+      "sha256": "08cc8a451652b1eae2987a3d41a3303610f196a62a3a21c656fa8a3ef69f1f13"
     },
     "extras/codex-custom-agents/recruitment-office/aco-application-outcomes-analyst.toml": {
       "mode": 420,
-      "sha256": "b29aa67eeb8dbe0c4571f6c8436a109830aa5e3a2d50df1afa5e4f2c2e863831"
+      "sha256": "26037028a25ece0940d556593f50a2518b0f22a365aa06dc984434777b65e114"
     },
     "extras/codex-custom-agents/recruitment-office/aco-application-tracker.toml": {
       "mode": 420,
-      "sha256": "77d125e7c68669789950dddee3c089f971b52951af24a35ece1821824e2a8e4a"
+      "sha256": "ef77838ae41f3224421b5bb5ff08a62ab56a8619feed25a5169b13908739c49a"
     },
     "extras/codex-custom-agents/recruitment-office/aco-application-writer.toml": {
       "mode": 420,
-      "sha256": "5444fb5a3c722615ef1902a913ad9e4c647fb4b54493295546f057359769b283"
+      "sha256": "d837d7c1f7c60b93178a7186194a7911410218cbe5aa7caf53a67549f05486aa"
     },
     "extras/codex-custom-agents/recruitment-office/aco-ats-resume-specialist.toml": {
       "mode": 420,
-      "sha256": "2c0af414f1fd7484474d7147eb1eb096f719569c485d715d388e2bb2ff6827a9"
+      "sha256": "e2237607588fb70789f30c24f119747391d07ba12c9af2911ae4e1dee99202c1"
     },
     "extras/codex-custom-agents/recruitment-office/aco-career-document-fact-checker.toml": {
       "mode": 420,
-      "sha256": "2d110e08d45d1da6d8029288d89a5ed6174b34f276379aa9191459bb91e6936e"
+      "sha256": "8a05179d4b09860a0c5db3929b4310fbdd91bbbc0acd275879ff6be5564f8d0d"
     },
     "extras/codex-custom-agents/recruitment-office/aco-career-learning-plan-advisor.toml": {
       "mode": 420,
-      "sha256": "27a65654db2084a875ad14e11c4ea266287fb07515a5c34fd720b783b0bd632a"
+      "sha256": "6ebf4606792388f9985989e7f82b6b0b1507522128bcf6acaeb2500cb406ff41"
     },
     "extras/codex-custom-agents/recruitment-office/aco-career-outreach-writer.toml": {
       "mode": 420,
-      "sha256": "86370985e8d6f61ab71bccc204ed56e825268d22c1cc94e4365c05e22bb4c931"
+      "sha256": "08851414c4ff3f78f1dd1a7aa3e6ae90b70aa24a374888a3ab840c91f7b11fc6"
     },
     "extras/codex-custom-agents/recruitment-office/aco-career-personal-brand-strategist.toml": {
       "mode": 420,
-      "sha256": "4e9a3d6a66872ad1defd7bdde1d3dca3e1c5d2e1829d9a0e75cc2d03a97df739"
+      "sha256": "bdbae2313aed727b964455b0428e3267a249c04a65d3d56daecbcbadbc7d33d5"
     },
     "extras/codex-custom-agents/recruitment-office/aco-career-strategist.toml": {
       "mode": 420,
-      "sha256": "18a0087146490d417415076e9ec57d81dd46181e17135f62d24511de6a9e6ad2"
+      "sha256": "3a0e62fa1f94e01a0f781aa97e2f10cb36912fc00326b961cfca204a29ae2b31"
     },
     "extras/codex-custom-agents/recruitment-office/aco-career-transition-advisor.toml": {
       "mode": 420,
-      "sha256": "ee5a33cf726fe4bfc9bcd25027d319d320f7c76d780e9511b02c422db864defd"
+      "sha256": "5a6831285edaf2278da09bc3ea1e6c4d9b9f291736bbd76135263a248abc3af4"
     },
     "extras/codex-custom-agents/recruitment-office/aco-case-interview-coach.toml": {
       "mode": 420,
-      "sha256": "b7ccd882ec5f5e120668728ba9fcc74cd7485458f9e33c6732e1b095b1dd61ff"
+      "sha256": "0abc737f14af6d07254a59a39cec2b8f754b30b1115d61a3878af01cf62771fa"
     },
     "extras/codex-custom-agents/recruitment-office/aco-compensation-analyst.toml": {
       "mode": 420,
-      "sha256": "c72a522daa05d3026ad9128724360259b90e8ebb829f7dcaa70d797a1ce04e12"
+      "sha256": "6ed2a697e22412976a74ef0d3f666fd58e3bafca8323234fc36f428ea7cd8ca8"
     },
     "extras/codex-custom-agents/recruitment-office/aco-cover-letter-writer.toml": {
       "mode": 420,
-      "sha256": "d496b8611edc77f7f462c12bf04a798231448bbe7f28ea7e9f05f997c6bd0dba"
+      "sha256": "559f7c080cc0bc9405205ff4264da60f4eddcbda030e7224a0bdb3eee8a8ec3c"
     },
     "extras/codex-custom-agents/recruitment-office/aco-executive-search-researcher.toml": {
       "mode": 420,
-      "sha256": "3ca3d691343d1f901ddaee4dedffde4a165f7e29c01ee6298b8f3bf2bc27e3db"
+      "sha256": "66daf07706e86a2235b57b2c0e68b6deaa81ce6808f9170b2af7f4ffb549b6ef"
     },
     "extras/codex-custom-agents/recruitment-office/aco-freelance-consulting-opportunity-scout.toml": {
       "mode": 420,
-      "sha256": "23445c3c0f67ffea20e7712cd44b67d560f9fa8684f59db923d284a3ee536d3f"
+      "sha256": "6143cc44cd20ac959c164e1a49af105a36e9b00e1b73c3e4d535ae08588cf33b"
     },
     "extras/codex-custom-agents/recruitment-office/aco-hiring-team-mapper.toml": {
       "mode": 420,
-      "sha256": "b4af5c43d0356b380e242eb7181638364080b67b868d394cb56852415415659a"
+      "sha256": "072afb91bc7edbed40f6775ea42aa43aefa820d96919f19b8eb660a25314478f"
     },
     "extras/codex-custom-agents/recruitment-office/aco-international-mobility-job-advisor.toml": {
       "mode": 420,
-      "sha256": "b85559649ca7b4a082c4ed03e562cb9887e993c4ac899c47d6c1655775102201"
+      "sha256": "393f90b4abe8fdf82b37b206a4027c2d23a67e9dd663ac7ab5be40b6dea73119"
     },
     "extras/codex-custom-agents/recruitment-office/aco-interview-coach.toml": {
       "mode": 420,
-      "sha256": "3ce025999b31490c9ca4a4fabebe898b79dc908bd1675f9c0e4d794f3e193732"
+      "sha256": "6133ff54bef8e5e24cefbeab632b02f11742977b63b2e368225881dae47e9194"
     },
     "extras/codex-custom-agents/recruitment-office/aco-interview-researcher.toml": {
       "mode": 420,
-      "sha256": "b7f80c952c85eaa9dd7662bdf62a34c5e92f5d4afec73a9eb9b6e8f2790a4d9d"
+      "sha256": "64ee3072d9897351deae879abb93279a97c459c0c4ae7454bb187df3406905c8"
     },
     "extras/codex-custom-agents/recruitment-office/aco-job-fit-analyst.toml": {
       "mode": 420,
-      "sha256": "9f5aec3b48882878769daeb404f489e29e5cbbb0c8ee36689efb29ec8faa421d"
+      "sha256": "f16632801d42cca89c765f9b690643adbfbd9cde0f14c6dac9dc4634abbe3dae"
     },
     "extras/codex-custom-agents/recruitment-office/aco-job-followup-manager.toml": {
       "mode": 420,
-      "sha256": "50f84da4dd488dfce935725aec675f13eeb30d2c85e0c7229611e10c112ff877"
+      "sha256": "3e5a10fb4fdebe722cc572405a679a9bd733cee0327260f519b510cc945df46b"
     },
     "extras/codex-custom-agents/recruitment-office/aco-job-market-researcher.toml": {
       "mode": 420,
-      "sha256": "57c76812a1f4e722bbba3911be88dd0d9a65617b12b5a6c96f99e01ce19d23a7"
+      "sha256": "f1d720e7f31dc4f713d74971a3986c1926cef0e4fb011f5c97b03858562167c4"
     },
     "extras/codex-custom-agents/recruitment-office/aco-job-opportunity-scout.toml": {
       "mode": 420,
-      "sha256": "580e1e0024af993a1257d2a91169c3101b3019b7beea4332603a063d5e49d2e3"
+      "sha256": "dd3e158f818e968a64545ea1cb14ccdc4acc2e4e29eb0f03a9a67226765ab57f"
     },
     "extras/codex-custom-agents/recruitment-office/aco-job-search-chief-of-staff.toml": {
       "mode": 420,
-      "sha256": "b8c4d450ec3a8f94b98b85b75cce5be20ed8a9b5e5ca57daccd18c93113a392d"
+      "sha256": "0c42f7868a286eb6678ce8970712e47f88c39a3303a1c4103134ea7056fbf96d"
     },
     "extras/codex-custom-agents/recruitment-office/aco-linkedin-profile-strategist.toml": {
       "mode": 420,
-      "sha256": "1c74c136cc0e0d44f693077c14f96a9aeac1e87690a0c63a80445cc28ace6d79"
+      "sha256": "5b2e083da602b7868c7551982db0cdf8efc0b8bbdc2dd688e2aaf1b14f98232c"
     },
     "extras/codex-custom-agents/recruitment-office/aco-networking-strategist.toml": {
       "mode": 420,
-      "sha256": "6b6a0d6829bd3a2137c88e350d41f35c1e7d61453452c3305125f1c7d12c6940"
+      "sha256": "e9cc79466151192aa84b35c03a47126d6e1447142cc120559fdd9e8c1cda8965"
     },
     "extras/codex-custom-agents/recruitment-office/aco-offer-negotiation-advisor.toml": {
       "mode": 420,
-      "sha256": "65aa0ea9b6681b6a5772e81973d857e8f292e5dde7dd24aba6ff2c57e68f5777"
+      "sha256": "0a10e703a274d594130319b87534328a764f2b51204dc5d55c1b4cc29a79112b"
     },
     "extras/codex-custom-agents/recruitment-office/aco-portfolio-career-editor.toml": {
       "mode": 420,
-      "sha256": "08a712a91c3f55d7b827acf9ea7b707b6d886c13056219973d9da265d25f7a96"
+      "sha256": "8b4fa8902c6c9939352407f7085d9040d41e6ff87a2bb8dda27040982b997f0c"
     },
     "extras/codex-custom-agents/recruitment-office/aco-professional-reference-manager.toml": {
       "mode": 420,
-      "sha256": "1b06cacf3114a725a8767c987e180946046f874a7176de56f46eb07318e283e3"
+      "sha256": "0627c3cd21f0ad04097fc48dc5ef0bcb1f32ae5897b9aacaa4f7566ed2ff56ee"
     },
     "extras/codex-custom-agents/recruitment-office/aco-recruiter-relations-manager.toml": {
       "mode": 420,
-      "sha256": "94712f0b1260f088b9c40c6a2fa3b8e74540e44ab4a202003ce6941c1b827c35"
+      "sha256": "d8384dc2f3a7999ea7d8706d9610ba2d26824453a3bf96f3a4a3b5c03f5d217d"
     },
     "extras/codex-custom-agents/recruitment-office/aco-recruitment-orchestrator.toml": {
       "mode": 420,
-      "sha256": "ce52ddfbac0c80be2c4aaad4064bcac5bd8c9250538145a30b5648b724fbc817"
+      "sha256": "06a0256c3e1236e418d332f9f8ab96200fdf561136db879100daa3642d05f3ea"
     },
     "extras/codex-custom-agents/recruitment-office/aco-resume-strategist.toml": {
       "mode": 420,
-      "sha256": "1f171d24e3874e13c6f60e716c1f0bba2fd38e822f4eafec53bd24e2d08cfacc"
+      "sha256": "1bd874fb3ea852b3698cb534a959edd0cea96ef82897d602528983dfb53e5a16"
     },
     "extras/codex-custom-agents/recruitment-office/aco-skills-gap-analyst.toml": {
       "mode": 420,
-      "sha256": "41f4ba4b2942aa985de9a64dea677cb165f534617acddeee2db76c905ebcda70"
+      "sha256": "4bf1670e652e52748db97634a8dea45ade4d43b1477d2d4a132f071d9c1989da"
     },
     "extras/codex-custom-agents/recruitment-office/aco-target-company-researcher.toml": {
       "mode": 420,
-      "sha256": "3e161dc4ae6f68ed44855cfeb493511b830952d256d779ddeb9c6286ca0a77d2"
+      "sha256": "5d7c81d7b20b57ad75071fe569db1bc81b447f3c2c502f5d280e41b763320372"
     },
     "extras/codex-custom-agents/shared/aco-art-director.toml": {
       "mode": 420,
-      "sha256": "3166d12dcbf8576d2d59c8493e143fec363329fbc384aec2eced7c3075755f1b"
+      "sha256": "915a19d7c06a1973075ee1a852a8cb8050fa2599c456aea95eeea4c61661e865"
     },
     "extras/codex-custom-agents/shared/aco-art-writer.toml": {
       "mode": 420,
-      "sha256": "fdd702ce10f605649f8cd3408df385a35701a8e1ce2ad1fd3853ac3b7fa33acb"
+      "sha256": "1f65acaf1afa5cae287fbe67301d3b7a67e70d688d06c276e1ad73f48d7612ef"
     },
     "extras/codex-custom-agents/shared/aco-brand-strategist.toml": {
       "mode": 420,
-      "sha256": "f853ba241fcb184b6450d0fadd2e54ab5f9c030a021e242a342a55df8ecd745f"
+      "sha256": "a16566886f41f7c24f7040ea2091616a629245365ff570a8d21110aafaafca25"
     },
     "extras/codex-custom-agents/shared/aco-communications-editor.toml": {
       "mode": 420,
-      "sha256": "65212319fc0e416186a70f2efe822292b3d23849f1ac7070ccf9981d8a4920f8"
+      "sha256": "d7a936b7859548232dd074db7c2c6e6b1127add56cc3444676fe93f33d8de6b8"
     },
     "extras/codex-custom-agents/shared/aco-context-steward.toml": {
       "mode": 420,
-      "sha256": "2f8c30e7fc79564d705a5a3b1f6f1b42fdcf60ae99deb2d954d7e984518fb4cc"
+      "sha256": "72a1818fd97ff0ac6580d874fc443a64f9d0bf8eff0ce8b72271fcbb46d90c46"
     },
     "extras/codex-custom-agents/shared/aco-editor.toml": {
       "mode": 420,
-      "sha256": "ad948e7ad1de28b9a6702f8bd07a54c111c21cae6b3ff3bc657a9305db074208"
+      "sha256": "24ea96d1a95e99476d64c2446ca8efa72ceff7897c19ea90b52dba35499d1395"
     },
     "extras/codex-custom-agents/shared/aco-marketing-strategist.toml": {
       "mode": 420,
-      "sha256": "81f39ac30fab565a7978f1ebd93995ba081ecee1b4e038f1e34199a096c86746"
+      "sha256": "e7ea4973efa70ebef3120510fd58d43870c337f1145179b6cfe73c41800adc1a"
     },
     "extras/codex-custom-agents/shared/aco-office-concierge.toml": {
       "mode": 420,
-      "sha256": "8121a2e9e805e889de79e0a17de61a02bf77a81f5f2bc4e3ae2f58cbbd411ca6"
+      "sha256": "7b6d0fc1025780f62e3546f31788906c05134cb26b105ac4dac5f84354ee6758"
     },
     "extras/codex-custom-agents/shared/aco-studio-finance-manager.toml": {
       "mode": 420,
-      "sha256": "09d05810c2c2611539f63f7f0286e5539427cd1efca1ec60fe59793094ce5902"
+      "sha256": "1eb6efcd2aebe5176f196261fcec299e8f0fb08194268919abf290827c918f1f"
     },
     "extras/codex-custom-agents/shared/aco-studio-manager.toml": {
       "mode": 420,
-      "sha256": "40c8672b66871dedf813516d3bf40236332c6da3ef137ddc5bd356fdefa748bd"
+      "sha256": "ba327f09587e66727d75a0cb3156b0f17e0ce8e6317dbf9659fa8549c06a6c10"
     },
     "extras/install-codex-custom-agents.sh": {
       "mode": 493,
@@ -2191,23 +2191,23 @@
     },
     "registry/bootstrap.json": {
       "mode": 420,
-      "sha256": "b1939c484e1cc399fa4aeb1948ba435046a3bca5bb5c53b66c8d5d750551dde4"
+      "sha256": "77718bb8f840921b0ef702ba05b1adc36ed4391010cf6d2337621d39886a55c3"
     },
     "registry/competences.json": {
       "mode": 420,
-      "sha256": "7d9fa9df8b4d4f965117da25eb8b02c0d5b43964567d2063d6001f68193e6cbb"
+      "sha256": "ae521573641da858ece731ed974c046911b222f99f336eb20314e9b4012aa80d"
     },
     "registry/professional-skills-additions.json": {
       "mode": 420,
-      "sha256": "660b1c7c60e92635915b7ab838d7e0687961024016bc18471ef0b0ca295b6941"
+      "sha256": "6ec656154723fbe495eafe18442e8ebe60c86d65c2e0223e800c883c4ebf4d79"
     },
     "registry/skills.json": {
       "mode": 420,
-      "sha256": "167230b4331714b15011e5d7f48ab8773184f626decdc221f117329e4087ba38"
+      "sha256": "874d0118ca7d2818ff7c074ad0c97783c6903ab0ffdbb3da6b018bd5517b7eaf"
     },
     "release/behavioral-simulation.json": {
       "mode": 420,
-      "sha256": "c2d9c4adfff7f786c16a1921157feb7f8f359d2f0d9e50d18cd455d5b071be3f"
+      "sha256": "99e2db5da2885b7999b73072f81a8d0eec06696dc3c8e526562b829160fb4124"
     },
     "release/build.json": {
       "mode": 420,
@@ -3387,7 +3387,7 @@
     },
     "skills/aco-code-foundations/SKILL.md": {
       "mode": 420,
-      "sha256": "1bc383e11b7f06aeeaf4af477081f0d3f4f2d929ac3184eb0d180e521506eb05"
+      "sha256": "c0b3bd6dd2fee2cb2cd9b107b5a03058bfb46945c6b0c77eb89d2322600c78dd"
     },
     "skills/aco-code-foundations/references/ACO-ENGINEERING-METHODS.md": {
       "mode": 420,
@@ -5915,7 +5915,7 @@
     },
     "skills/aco-interface-skills/SKILL.md": {
       "mode": 420,
-      "sha256": "4bc058be999d08d45c16135f395d37ce1a018480957aac3bb702fa2b2ad1dc30"
+      "sha256": "62e274dd401c1d74acfd0c277d0e00b614787d41b4c947a9acc23130fbecb668"
     },
     "skills/aco-interface-skills/references/ACO-INTERFACE-METHODS.md": {
       "mode": 420,
@@ -6555,7 +6555,7 @@
     },
     "skills/aco-office-concierge/references/CATALOG.json": {
       "mode": 420,
-      "sha256": "62ae28b9e085d0d1c8cbb6b212043ab8939f92330b9878593bc7267d3277c131"
+      "sha256": "6b689fe460330236f1f7c4196cca47ed73263f2098dcb383d311984da8b83b6f"
     },
     "skills/aco-office-concierge/references/ROLE-INDEX.md": {
       "mode": 420,
@@ -7507,11 +7507,11 @@
     },
     "skills/aco-office-concierge/references/resources/INDEX.md": {
       "mode": 420,
-      "sha256": "66c22a5e8f100c96e8006c6c19e843150077319483524f52327ea4c4dc0ecd50"
+      "sha256": "e6dc358ce30cb5e1fdd0260eca64861c65656ef1af19341e06c627086db54bf0"
     },
     "skills/aco-office-concierge/references/resources/REGISTRY.json": {
       "mode": 420,
-      "sha256": "b9f4600c1bf692b7d762636edaca572f851e685f27dff9e98d1ef2d2c40bc4c9"
+      "sha256": "de69bc710e23f111ea2c2abde22280b2816209c3fbd4ecdd8d6f4bf916663d4a"
     },
     "skills/aco-office-concierge/runtime/RUNTIME-ONLY": {
       "mode": 420,
@@ -7519,7 +7519,7 @@
     },
     "skills/aco-office-concierge/runtime/VERSION": {
       "mode": 420,
-      "sha256": "77123b8e4bdbd54505bf6e8021527ac60281602a06fe307564532c4dba39dbca"
+      "sha256": "5dae0c0a5ed3cdaa78704e25bb38d72c31018311e933283d06ed4f93360bfc6c"
     },
     "skills/aco-office-concierge/runtime/assets/context-templates/ACTIVITY-CONTEXT.template.md": {
       "mode": 420,
@@ -7615,15 +7615,15 @@
     },
     "skills/aco-office-concierge/runtime/catalog.json": {
       "mode": 420,
-      "sha256": "62ae28b9e085d0d1c8cbb6b212043ab8939f92330b9878593bc7267d3277c131"
+      "sha256": "6b689fe460330236f1f7c4196cca47ed73263f2098dcb383d311984da8b83b6f"
     },
     "skills/aco-office-concierge/runtime/config/aco-os-benchmark.json": {
       "mode": 420,
-      "sha256": "ebd2c25d5ee7a9c16adccda37dc1f3b5f4dab5037622f66f1bd1c42d612f2163"
+      "sha256": "8f01b5ed3b09396616143c1cce5997bc71eeaf93bedd2822aa8897179f8835b2"
     },
     "skills/aco-office-concierge/runtime/config/aco-os-v100-holdout-2.json": {
       "mode": 420,
-      "sha256": "5e30474d2fbc433ec63a70d14e3fa76a1f7fd21bbda7c91e6f0a0632f1ea708d"
+      "sha256": "55f5ec0a96eaa2d174469c1a0f75ab71955f5d2eb34e48d382d60f57d9051532"
     },
     "skills/aco-office-concierge/runtime/config/aco-os-v100-holdout-4.json": {
       "mode": 420,
@@ -7631,15 +7631,15 @@
     },
     "skills/aco-office-concierge/runtime/config/adapter-contract.json": {
       "mode": 420,
-      "sha256": "1a78cccade09f8d38c8723df6d3abce7b9ac3201787ca5359fdd35e0ae5ae0d3"
+      "sha256": "b735216d3151d2abe2a87164e4bc0646fef28a6c0e613459c2329646f2b03f77"
     },
     "skills/aco-office-concierge/runtime/config/adaptive-benchmark.json": {
       "mode": 420,
-      "sha256": "f823b2dc63ed8ce8c42463b465281464a8e879a5aa6836fa2d74b0e5c9711f32"
+      "sha256": "5570c8e2c99f93532155dd1e413ba2a4f397cf55b183259a8d16c806017cbbcc"
     },
     "skills/aco-office-concierge/runtime/config/adaptive-policy.json": {
       "mode": 420,
-      "sha256": "bcc468acb3006a803a6f95f8d133cc51c64f0d9d7ea48e6a1b1a39ca9b8e6382"
+      "sha256": "54135892f5c0427f2bf34ed7399676ac13e926180a056ddc334237a22e16d707"
     },
     "skills/aco-office-concierge/runtime/config/adaptive-v090-holdout.json": {
       "mode": 420,
@@ -7647,83 +7647,83 @@
     },
     "skills/aco-office-concierge/runtime/config/autonomy-benchmark.json": {
       "mode": 420,
-      "sha256": "2dc92964703fcc36657bb0265ae8325f6f8182ac65e901a94687abba44eb8980"
+      "sha256": "e5ac48a323e0e5ac3fb6febaf0c6b564445c1ef620d8323581060197f45b6ec0"
     },
     "skills/aco-office-concierge/runtime/config/autonomy-policy.json": {
       "mode": 420,
-      "sha256": "24d738b53ffcf668a7ea5e6a5b60f7159d0fc95f4b151c56fc43174d07596003"
+      "sha256": "9b2e35f2ba9a0edaa28c211bbee6aecec7c8f0dc666cb11be53ed12c215ca5a2"
     },
     "skills/aco-office-concierge/runtime/config/capabilities.json": {
       "mode": 420,
-      "sha256": "400063c0c79ec7e8f1aee355fef8250726063fa0f45064388389b25f093accfa"
+      "sha256": "71eda51d8afbb267dd53b9493923cf58c4a0a432c4cb85e1beae8243cb30c422"
     },
     "skills/aco-office-concierge/runtime/config/context-benchmark.json": {
       "mode": 420,
-      "sha256": "1eb3dce27cbd09c25bdb8e69dc36e8effb604c4a0d618c64707125aba31e02f7"
+      "sha256": "2bc6f9f751879b656427823f49e20579d860597b461f9cd3491e350563bc874f"
     },
     "skills/aco-office-concierge/runtime/config/context-engine.json": {
       "mode": 420,
-      "sha256": "2564611c75d8e9ba71594b4e62271303b8388c4cdcf30389df000dea578e5a7f"
+      "sha256": "f75a243e31a63d7a668b31d2c57d6216a86ce36a313f0b4ce9c5c9ec1e7d06c6"
     },
     "skills/aco-office-concierge/runtime/config/delegation-benchmark.json": {
       "mode": 420,
-      "sha256": "4ba1ac091632c2af8e6345040aae67869be2c74afde16288c43c18dffa99dab4"
+      "sha256": "407d93d89102e8d40fdc4f4e0ae3262296b0b4220fef6d1683678813ffbb1111"
     },
     "skills/aco-office-concierge/runtime/config/evals.json": {
       "mode": 420,
-      "sha256": "6d5594b7cb44dbec0cfc93694bfee6a4a114bc923a1e8172c9a3b75e0c53336e"
+      "sha256": "e6c0d9a3c9533787e0661bfb2e13925e0d0d50b34fda87f6f7657d27d3f9759b"
     },
     "skills/aco-office-concierge/runtime/config/execution-benchmark.json": {
       "mode": 420,
-      "sha256": "d86098dd2e3612cc2ada51a568cb5615a9e6db10e2aa5cc731023d8bdd2fb213"
+      "sha256": "79cf10c2d917bb90f86c07fe7d38804ff2134c8ab9d8a1127c71a463e65d4595"
     },
     "skills/aco-office-concierge/runtime/config/goal-graph.json": {
       "mode": 420,
-      "sha256": "8943936e46c3ff3b6a4b46e57888f8bc50776c94dcb06a84c260d86fc6d2f6e0"
+      "sha256": "c008ce5484e97268f2d8c354383629171e18d2a2509249f981e836b3d4b78c57"
     },
     "skills/aco-office-concierge/runtime/config/integration-adapters.json": {
       "mode": 420,
-      "sha256": "c749d1a87d9e20c7176bf57f86866983a520750bfbd9aaac0140070de7811c69"
+      "sha256": "86f9f11af779a8ce582a17ef9c436e06cbeabad426b4891faf5663c97871143d"
     },
     "skills/aco-office-concierge/runtime/config/integration-benchmark.json": {
       "mode": 420,
-      "sha256": "44e2d7f9e8996dc915f174d833d902068f13a5f2b633eef87e13bea4d2fc1257"
+      "sha256": "7be5971ac8bc17e350e4d371a321ff1af938b3bc97475485063cd7e5f517ac99"
     },
     "skills/aco-office-concierge/runtime/config/memory-classes.json": {
       "mode": 420,
-      "sha256": "bed66a38760d15e67b40b23739deadc023232c0da97ec59d2ee78a0d5239354a"
+      "sha256": "21f561399dd6d55074e4ea69e7dece49873fb6cee0f2f76a417b634990b187ad"
     },
     "skills/aco-office-concierge/runtime/config/permission-policy.json": {
       "mode": 420,
-      "sha256": "9d0f2e3e4d059ae588caaba2207a1887716ce06d66bc754e9e1bd992a0d389dc"
+      "sha256": "4ee32e2ddad9f99005ad0f4e6c33a4068348a4276b3265f57fdd4d6d5eb0463a"
     },
     "skills/aco-office-concierge/runtime/config/privacy-policy.json": {
       "mode": 420,
-      "sha256": "67bd9182af3615f9195ab0c1e7d9928b7de4cb7b45b2c5e1f77aa9fdcc31bfee"
+      "sha256": "02f6ff5d200362c23c943b6720bb95fc7f0406ab99479f0e855dfddf0ef96f84"
     },
     "skills/aco-office-concierge/runtime/config/real-world-benchmark-v072.json": {
       "mode": 420,
-      "sha256": "363695eab9d6cbfe8fd2f69835ca8696113ebd7c3683fbc1acfc9be8575d2cee"
+      "sha256": "ccde9dd7facfe1bde4158f9d82787d96bac997fd45c446a1ae2dcd081b2a37d9"
     },
     "skills/aco-office-concierge/runtime/config/real-world-benchmark-v073.json": {
       "mode": 420,
-      "sha256": "e2d76eef3017c00fb1aa663ac051ee784a9495f94e366bdc5a4ff44a11a94e6a"
+      "sha256": "d8be294fb2623bbd7935f2ba86966f4b9f69fb5d6f6d78744e601eb48344f8a3"
     },
     "skills/aco-office-concierge/runtime/config/resources.json": {
       "mode": 420,
-      "sha256": "b9f4600c1bf692b7d762636edaca572f851e685f27dff9e98d1ef2d2c40bc4c9"
+      "sha256": "de69bc710e23f111ea2c2abde22280b2816209c3fbd4ecdd8d6f4bf916663d4a"
     },
     "skills/aco-office-concierge/runtime/config/role-contracts.json": {
       "mode": 420,
-      "sha256": "be328ad42d1027835f19ce3fabf08435da9f8f2a4e3b37db7a722fd4c96d911a"
+      "sha256": "927b7c552d3438273f91c6a4c0e50f54d6fe2e4d56aaecaf363cdd7b424371a5"
     },
     "skills/aco-office-concierge/runtime/config/routing-benchmark.json": {
       "mode": 420,
-      "sha256": "193e629f6360060f7c71536b6194f360924d49ae8805076abdfae12085370389"
+      "sha256": "2d53a94c7f9c648855aee9d1e23a87c20a80fa3ca7b07da60b9f013f79dfcc62"
     },
     "skills/aco-office-concierge/runtime/config/routing-examples.json": {
       "mode": 420,
-      "sha256": "a02c795667ac74a14bb91bb44a67c40d72fb99dd0bc7d01717d11e0f54afc6ef"
+      "sha256": "d8381f26e9a5186409b0def8895d0e3b34f08720d977cf7e6837a840ac156803"
     },
     "skills/aco-office-concierge/runtime/config/routing-final-holdout.json": {
       "mode": 420,
@@ -7731,7 +7731,7 @@
     },
     "skills/aco-office-concierge/runtime/config/routing-hints.json": {
       "mode": 420,
-      "sha256": "97158bb6b0fcf7e81403d7d26a38cbce2296b32159d2600a2f6177774fffda07"
+      "sha256": "be9fa9902b47d38fbfa7545ef611dee34754ba931ff49f0fb5be33c8d41be0e9"
     },
     "skills/aco-office-concierge/runtime/config/routing-v072-holdout-3.json": {
       "mode": 420,
@@ -7747,23 +7747,23 @@
     },
     "skills/aco-office-concierge/runtime/config/scope-boundary-benchmark-v073.json": {
       "mode": 420,
-      "sha256": "d1019cfff0dda8a67ef70fcae95d2e9007c77c4dbb5786990b91435c22d64872"
+      "sha256": "ba296e5a009af0a8d49401338a14b7e400afbeb70d1518a71ba63b90fd1482e2"
     },
     "skills/aco-office-concierge/runtime/config/skill-benchmark.json": {
       "mode": 420,
-      "sha256": "45cece366d20cee1a414d9ace28dce8f994ca9bfc61fceabf7a2e66bcdeede47"
+      "sha256": "c028f1cd89812783eecc433ee1b73c4b7569a0f0282343c5ed1df3c58aca4225"
     },
     "skills/aco-office-concierge/runtime/config/skill-policy.json": {
       "mode": 420,
-      "sha256": "06a90f9fc936b46909a064663c94a428b90597b0155f78c18e8cae8e8b01cc01"
+      "sha256": "f3188c01054a95e9560c1f886f52a3e77251341075495f17ba296fa1e46b2647"
     },
     "skills/aco-office-concierge/runtime/config/token-economy-benchmark.json": {
       "mode": 420,
-      "sha256": "97f1b0b29513f17f78f0e2e46718e363581cc25c60195e1161298064a28b97c4"
+      "sha256": "7e7c16d5e253ab8d397997fdcc0487ac001c912833a64543b0bda1632b50c418"
     },
     "skills/aco-office-concierge/runtime/config/token-economy-v100-holdout-2.json": {
       "mode": 420,
-      "sha256": "228721a36c3d4fd7ae27605ccf692e0d21b778a65a1008e7df353d2a5936f488"
+      "sha256": "068b09dd57deaae6beed72a988bfb57e20b4ad6877b87efc6e60516df454b330"
     },
     "skills/aco-office-concierge/runtime/config/token-economy-v100-holdout-4.json": {
       "mode": 420,
@@ -7771,11 +7771,11 @@
     },
     "skills/aco-office-concierge/runtime/config/token-policy.json": {
       "mode": 420,
-      "sha256": "c9709dcdc5ab02d0fe7d5d8585f61fda8904821d7a5d64171a885734c6f989be"
+      "sha256": "d35b9a313443db657831f7bcd04d16adcf3741bec1004c80f70375afeca0cf1c"
     },
     "skills/aco-office-concierge/runtime/config/workflow-states.json": {
       "mode": 420,
-      "sha256": "ff7b70c69925ff76e0b99319744f57feff770d816b9da5a86ae0fb5d13b6a689"
+      "sha256": "073545f2fa6176be78120baf2bebcb5dcded22b4b983687ec3d21ae81bc6805c"
     },
     "skills/aco-office-concierge/runtime/config/workflows.json": {
       "mode": 420,
@@ -7791,11 +7791,11 @@
     },
     "skills/aco-office-concierge/runtime/registry/bootstrap.json": {
       "mode": 420,
-      "sha256": "b1939c484e1cc399fa4aeb1948ba435046a3bca5bb5c53b66c8d5d750551dde4"
+      "sha256": "77718bb8f840921b0ef702ba05b1adc36ed4391010cf6d2337621d39886a55c3"
     },
     "skills/aco-office-concierge/runtime/registry/skills.json": {
       "mode": 420,
-      "sha256": "167230b4331714b15011e5d7f48ab8773184f626decdc221f117329e4087ba38"
+      "sha256": "874d0118ca7d2818ff7c074ad0c97783c6903ab0ffdbb3da6b018bd5517b7eaf"
     },
     "skills/aco-office-concierge/runtime/scripts/aco/__init__.py": {
       "mode": 420,
@@ -10211,23 +10211,23 @@
     },
     "tests/test_v072.py": {
       "mode": 420,
-      "sha256": "a44261fd90c3439a4b361645ac73d466ac23af698e73050970077ccdbf350690"
+      "sha256": "4123efc01b620187dc120d68a68d05087033206ff05bec5e1b31ce2ec368df28"
     },
     "tests/test_v073.py": {
       "mode": 420,
-      "sha256": "0540df38c89ff570a14587bced82f206cbf825d8c24b251cec83ed5a593d7e55"
+      "sha256": "d2be4e001670b61398d1870f24dd4b610752b75b96531a745e4d3b598aabcd45"
     },
     "tests/test_v080.py": {
       "mode": 420,
-      "sha256": "74f7d656343dd60243a941dc9d9ac0ecbc9b74dc78fa14f5fd0c6b42c43032a3"
+      "sha256": "eee0885512b496850cd13be2a7836dd027ce56f2439768400feaa592bde69653"
     },
     "tests/test_v090.py": {
       "mode": 420,
-      "sha256": "5aa03b2ae22bea164fc3a43ca02c8c4491ab9c690eb4455aae930049cad6b14f"
+      "sha256": "dcdd4acfc786832a331845c538aa7a4fda31472a6e076740d933e5ad53d8675e"
     },
     "tests/test_v100.py": {
       "mode": 420,
-      "sha256": "3ed20d977223eeb6813772867b443fde45e638ddc892d512493e3dde4ff75c5a"
+      "sha256": "6e19093b18b0719edbc6f61b1b2bc8adb73c3d478f44ac5d4dc927961a021406"
     },
     "tests/test_v101.py": {
       "mode": 420,
@@ -10239,7 +10239,7 @@
     },
     "tests/test_v105_evidence.py": {
       "mode": 420,
-      "sha256": "0f9e29245141265844d7978c8cf1c6d4be2c42a7db1a014588c7385f6e127c9b"
+      "sha256": "da75cb4593881c02b6b32cee131da9d4c8be999602ca320fa522d69b5f1a78df"
     },
     "tests/test_v105_routing_freeze.py": {
       "mode": 420,
